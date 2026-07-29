@@ -22,10 +22,15 @@ describe("Worker integration test", () => {
                         getSync: (nativePath) => nativePath
                     },
                     "org.weasis.opencv.natives.NativeLibrary": {
-                        getNativeLibSpecificationSync: () => "macosx-aarch64",
                         loadLibraryFromAbsolutePathSync: () => {}
                     }
                 })[className]
+            };
+            
+            require.cache[require.resolve('${path.resolve(__dirname, "../src/native-library.js").replace(/\\/g, "/")}')] = {
+                exports: {
+                    resolveNativeLibraryPath: () => "mock/path/to/opencv_java.dll"
+                }
             };
             
             const mockGlob = {

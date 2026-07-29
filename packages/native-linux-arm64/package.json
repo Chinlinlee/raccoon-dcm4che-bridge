@@ -1,0 +1,9 @@
+{
+  "name": "raccoon-dcm4che-bridge-native-linux-arm64",
+  "version": "0.8.0",
+  "description": "OpenCV native library for raccoon-dcm4che-bridge on Linux arm64",
+  "os": ["linux"],
+  "cpu": ["arm64"],
+  "files": ["libopencv_java.so"],
+  "license": "MIT"
+}

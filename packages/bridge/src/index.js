@@ -1,6 +1,7 @@
 const java = require('java-bridge');
 const glob = require("glob");
 const path = require("path");
+const { resolveNativeLibraryPath } = require("./native-library");
 
 let jvmInitialized = false;
 let javaInstance = null;
@@ -20,11 +21,6 @@ module.exports.raccoonDcm4cheJavaLoader = function(jvmOptions={}) {
     const hasCustomNativeLibraryPath = Array.isArray(jvmOptions.opts) && jvmOptions.opts.some(
         option => option.startsWith("-Djava.library.path=")
     );
-    const nativeLibraryFilename = {
-        darwin: "libopencv_java.dylib",
-        linux: "libopencv_java.so",
-        win32: "opencv_java.dll"
-    }[process.platform];
 
     try {
         java.ensureJvm({
@@ -41,17 +37,11 @@ module.exports.raccoonDcm4cheJavaLoader = function(jvmOptions={}) {
         
         java.appendClasspath(jarFiles);
 
-        if (!hasCustomNativeLibraryPath && nativeLibraryFilename) {
+        if (!hasCustomNativeLibraryPath) {
             const NativeLibrary = java.importClass(
                 "org.weasis.opencv.natives.NativeLibrary"
             );
-            const nativeLibraryPath = path.join(
-                __dirname,
-                "./javaNode/dcm4chee/lib",
-                NativeLibrary.getNativeLibSpecificationSync(),
-                nativeLibraryFilename
-            );
-
+            const nativeLibraryPath = resolveNativeLibraryPath();
             const Paths = java.importClass("java.nio.file.Paths");
             NativeLibrary.loadLibraryFromAbsolutePathSync(
                 Paths.getSync(nativeLibraryPath, [])

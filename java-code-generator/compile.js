@@ -12,7 +12,7 @@ const execPromise = promisify(exec);
 // --- Configuration ---
 const sourceDir = path.join(__dirname, "java-wrapper"); // Directory with generated .ts files
 const outputDir = path.join(__dirname, "wrapper");     // Directory for compiled .js output
-const finalDestDir = path.join(__dirname, "../src/wrapper");
+const finalDestDir = path.join(__dirname, "../packages/bridge/src/wrapper");
 // --- End Configuration ---
 
 /**

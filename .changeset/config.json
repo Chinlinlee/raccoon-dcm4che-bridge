@@ -1,0 +1,20 @@
+{
+  "$schema": "https://unpkg.com/@changesets/config@3.1.1/schema.json",
+  "changelog": "@changesets/cli/changelog",
+  "commit": false,
+  "fixed": [
+    [
+      "raccoon-dcm4che-bridge",
+      "raccoon-dcm4che-bridge-native-win32-x64",
+      "raccoon-dcm4che-bridge-native-linux-x64",
+      "raccoon-dcm4che-bridge-native-linux-arm64",
+      "raccoon-dcm4che-bridge-native-darwin-x64",
+      "raccoon-dcm4che-bridge-native-darwin-arm64"
+    ]
+  ],
+  "linked": [],
+  "access": "public",
+  "baseBranch": "main",
+  "updateInternalDependencies": "patch",
+  "ignore": []
+}

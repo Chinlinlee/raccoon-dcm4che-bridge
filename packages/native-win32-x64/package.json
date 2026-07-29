@@ -1,0 +1,9 @@
+{
+  "name": "raccoon-dcm4che-bridge-native-win32-x64",
+  "version": "0.8.0",
+  "description": "OpenCV native library for raccoon-dcm4che-bridge on Windows x64",
+  "os": ["win32"],
+  "cpu": ["x64"],
+  "files": ["opencv_java.dll"],
+  "license": "MIT"
+}

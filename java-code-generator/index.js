@@ -98,7 +98,7 @@ async function replaceToString() {
 }
 
 let depJarFiles = glob.sync("**/*.jar", {
-    root: path.join(__dirname, "../src/javaNode")
+    root: path.join(__dirname, "../packages/bridge/src/javaNode")
 });
 
 ensureJvm();

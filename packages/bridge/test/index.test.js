@@ -4,7 +4,6 @@ const mockPaths = {
     getSync: jest.fn(nativePath => nativePath)
 };
 const mockNativeLibrary = {
-    getNativeLibSpecificationSync: jest.fn(() => "macosx-aarch64"),
     loadLibraryFromAbsolutePathSync: jest.fn()
 };
 const mockJava = {
@@ -27,6 +26,9 @@ const mockGlob = {
 
 jest.mock("java-bridge", () => mockJava);
 jest.mock("glob", () => mockGlob);
+jest.mock("../src/native-library", () => ({
+    resolveNativeLibraryPath: jest.fn(() => "mock/path/to/opencv_java.dll")
+}));
 
 describe("raccoonDcm4cheJavaLoader singleton test", () => {
     let raccoonDcm4cheJavaLoader, isJvmInitialized, resetJvmState;
@@ -150,6 +152,14 @@ describe("raccoonDcm4cheJavaLoader singleton test", () => {
                 "mock/path/to/jar3.jar"
             ])
         );
+    });
+
+    test("should load native library from optional package", () => {
+        raccoonDcm4cheJavaLoader();
+
+        const { resolveNativeLibraryPath } = require("../src/native-library");
+        expect(resolveNativeLibraryPath).toHaveBeenCalledTimes(1);
+        expect(mockNativeLibrary.loadLibraryFromAbsolutePathSync).toHaveBeenCalledTimes(1);
     });
 });
 
