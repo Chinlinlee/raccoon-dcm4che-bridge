@@ -60,6 +60,57 @@ pnpm install
 pnpm test
 ```
 
+Run an example from inside the bridge package (requires a local Java runtime):
+
+```bash
+cd packages/bridge
+node example/dcm2img.example.js
+```
+
+### Pre-publish install test
+
+Before publishing, verify the install experience with `pnpm pack`. This installs from `.tgz` tarballs, similar to what users get from npm.
+
+```bash
+# From the repository root
+
+# 1. Pack the native package for your platform (Windows x64 example)
+cd packages/native-win32-x64
+pnpm pack
+cd ../..
+
+# 2. Pack the main package
+cd packages/bridge
+pnpm pack
+cd ../..
+
+# 3. Create a temporary test project
+mkdir ../bridge-test
+cd ../bridge-test
+npm init -y
+
+# 4. Install from the packed tarballs
+npm install ../raccoon-dcm4che-bridge/packages/native-win32-x64/raccoon-dcm4che-bridge-native-win32-x64-0.8.0.tgz
+npm install ../raccoon-dcm4che-bridge/packages/bridge/raccoon-dcm4che-bridge-0.8.0.tgz
+```
+
+Create `test.js`:
+
+```js
+const { raccoonDcm4cheJavaLoader } = require("raccoon-dcm4che-bridge");
+
+raccoonDcm4cheJavaLoader();
+console.log("JVM initialized OK");
+```
+
+Run it:
+
+```bash
+node test.js
+```
+
+Replace `native-win32-x64` and the `.tgz` version suffix with the package for your platform if needed.
+
 Publishing uses [Changesets](https://github.com/changesets/changesets):
 
 ```bash
