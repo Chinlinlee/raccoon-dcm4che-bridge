@@ -566,10 +566,6 @@ export declare class ImageProcessorClass extends JavaClass {
      * @return original return type: 'org.weasis.opencv.data.ImageCV'
      */
     static cropSync(var0: org_opencv_core_Mat | null, var1: java_awt_Rectangle | null): org_weasis_opencv_data_ImageCV | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
-    static readonly UNSUPPORTED_SIZE: string | null;
 }
 declare const ImageProcessor_base: typeof ImageProcessorClass;
 /**

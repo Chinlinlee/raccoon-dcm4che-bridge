@@ -333,32 +333,6 @@ export declare class ImgcodecsClass extends JavaClass {
     static imdecodeSync(var0: org_opencv_core_Mat | null, var1: java_lang_Integer | number): org_opencv_core_Mat | null;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.List'
-     * @return original return type: 'org.opencv.core.Mat'
-     */
-    static imread(var0: string | null, var1: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): Promise<org_opencv_core_Mat | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.List'
-     * @return original return type: 'org.opencv.core.Mat'
-     */
-    static imreadSync(var0: string | null, var1: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): org_opencv_core_Mat | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.List'
-     * @param var2 original type: 'int'
-     * @return original return type: 'org.opencv.core.Mat'
-     */
-    static imread(var0: string | null, var1: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var2: java_lang_Integer | number): Promise<org_opencv_core_Mat | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.List'
-     * @param var2 original type: 'int'
-     * @return original return type: 'org.opencv.core.Mat'
-     */
-    static imreadSync(var0: string | null, var1: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var2: java_lang_Integer | number): org_opencv_core_Mat | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
      * @return original return type: 'boolean'
      */
     static haveImageReader(var0: string | null): Promise<boolean>;
@@ -1312,6 +1286,328 @@ export declare class ImgcodecsClass extends JavaClass {
      * @return original return type: 'org.opencv.imgcodecs.Imgcodecs'
      */
     static newInstanceAsync(): Promise<Imgcodecs>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.MatOfInt'
+     * @param var2 original type: 'java.util.List'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imreadWithMetadata(var0: string | null, var1: org_opencv_core_MatOfInt | null, var2: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): Promise<org_opencv_core_Mat | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.MatOfInt'
+     * @param var2 original type: 'java.util.List'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imreadWithMetadataSync(var0: string | null, var1: org_opencv_core_MatOfInt | null, var2: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): org_opencv_core_Mat | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.MatOfInt'
+     * @param var2 original type: 'java.util.List'
+     * @param var3 original type: 'int'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imreadWithMetadata(var0: string | null, var1: org_opencv_core_MatOfInt | null, var2: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var3: java_lang_Integer | number): Promise<org_opencv_core_Mat | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.MatOfInt'
+     * @param var2 original type: 'java.util.List'
+     * @param var3 original type: 'int'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imreadWithMetadataSync(var0: string | null, var1: org_opencv_core_MatOfInt | null, var2: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var3: java_lang_Integer | number): org_opencv_core_Mat | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.Mat'
+     * @param var2 original type: 'org.opencv.core.MatOfInt'
+     * @param var3 original type: 'java.util.List'
+     * @param var4 original type: 'org.opencv.core.MatOfByte'
+     * @return original return type: 'boolean'
+     */
+    static imencodeWithMetadata(var0: string | null, var1: org_opencv_core_Mat | null, var2: org_opencv_core_MatOfInt | null, var3: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var4: org_opencv_core_MatOfByte | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.Mat'
+     * @param var2 original type: 'org.opencv.core.MatOfInt'
+     * @param var3 original type: 'java.util.List'
+     * @param var4 original type: 'org.opencv.core.MatOfByte'
+     * @return original return type: 'boolean'
+     */
+    static imencodeWithMetadataSync(var0: string | null, var1: org_opencv_core_Mat | null, var2: org_opencv_core_MatOfInt | null, var3: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var4: org_opencv_core_MatOfByte | null): boolean;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.Mat'
+     * @param var2 original type: 'org.opencv.core.MatOfInt'
+     * @param var3 original type: 'java.util.List'
+     * @param var4 original type: 'org.opencv.core.MatOfByte'
+     * @param var5 original type: 'org.opencv.core.MatOfInt'
+     * @return original return type: 'boolean'
+     */
+    static imencodeWithMetadata(var0: string | null, var1: org_opencv_core_Mat | null, var2: org_opencv_core_MatOfInt | null, var3: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var4: org_opencv_core_MatOfByte | null, var5: org_opencv_core_MatOfInt | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.Mat'
+     * @param var2 original type: 'org.opencv.core.MatOfInt'
+     * @param var3 original type: 'java.util.List'
+     * @param var4 original type: 'org.opencv.core.MatOfByte'
+     * @param var5 original type: 'org.opencv.core.MatOfInt'
+     * @return original return type: 'boolean'
+     */
+    static imencodeWithMetadataSync(var0: string | null, var1: org_opencv_core_Mat | null, var2: org_opencv_core_MatOfInt | null, var3: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var4: org_opencv_core_MatOfByte | null, var5: org_opencv_core_MatOfInt | null): boolean;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @param var1 original type: 'org.opencv.core.MatOfInt'
+     * @param var2 original type: 'java.util.List'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imdecodeWithMetadata(var0: org_opencv_core_Mat | null, var1: org_opencv_core_MatOfInt | null, var2: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): Promise<org_opencv_core_Mat | null>;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @param var1 original type: 'org.opencv.core.MatOfInt'
+     * @param var2 original type: 'java.util.List'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imdecodeWithMetadataSync(var0: org_opencv_core_Mat | null, var1: org_opencv_core_MatOfInt | null, var2: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): org_opencv_core_Mat | null;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @param var1 original type: 'org.opencv.core.MatOfInt'
+     * @param var2 original type: 'java.util.List'
+     * @param var3 original type: 'int'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imdecodeWithMetadata(var0: org_opencv_core_Mat | null, var1: org_opencv_core_MatOfInt | null, var2: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var3: java_lang_Integer | number): Promise<org_opencv_core_Mat | null>;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @param var1 original type: 'org.opencv.core.MatOfInt'
+     * @param var2 original type: 'java.util.List'
+     * @param var3 original type: 'int'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imdecodeWithMetadataSync(var0: org_opencv_core_Mat | null, var1: org_opencv_core_MatOfInt | null, var2: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var3: java_lang_Integer | number): org_opencv_core_Mat | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.Mat'
+     * @param var2 original type: 'org.opencv.core.MatOfInt'
+     * @param var3 original type: 'java.util.List'
+     * @return original return type: 'boolean'
+     */
+    static imwriteWithMetadata(var0: string | null, var1: org_opencv_core_Mat | null, var2: org_opencv_core_MatOfInt | null, var3: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.Mat'
+     * @param var2 original type: 'org.opencv.core.MatOfInt'
+     * @param var3 original type: 'java.util.List'
+     * @return original return type: 'boolean'
+     */
+    static imwriteWithMetadataSync(var0: string | null, var1: org_opencv_core_Mat | null, var2: org_opencv_core_MatOfInt | null, var3: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): boolean;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.Mat'
+     * @param var2 original type: 'org.opencv.core.MatOfInt'
+     * @param var3 original type: 'java.util.List'
+     * @param var4 original type: 'org.opencv.core.MatOfInt'
+     * @return original return type: 'boolean'
+     */
+    static imwriteWithMetadata(var0: string | null, var1: org_opencv_core_Mat | null, var2: org_opencv_core_MatOfInt | null, var3: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var4: org_opencv_core_MatOfInt | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.core.Mat'
+     * @param var2 original type: 'org.opencv.core.MatOfInt'
+     * @param var3 original type: 'java.util.List'
+     * @param var4 original type: 'org.opencv.core.MatOfInt'
+     * @return original return type: 'boolean'
+     */
+    static imwriteWithMetadataSync(var0: string | null, var1: org_opencv_core_Mat | null, var2: org_opencv_core_MatOfInt | null, var3: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var4: org_opencv_core_MatOfInt | null): boolean;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imread(var0: string | null, var1: java_lang_Integer | number): Promise<org_opencv_core_Mat | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imreadSync(var0: string | null, var1: java_lang_Integer | number): org_opencv_core_Mat | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imread(var0: string | null): Promise<org_opencv_core_Mat | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'org.opencv.core.Mat'
+     */
+    static imreadSync(var0: string | null): org_opencv_core_Mat | null;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @param var1 original type: 'org.opencv.imgcodecs.Animation'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    static imdecodeanimation(var0: org_opencv_core_Mat | null, var1: org_opencv_imgcodecs_Animation | null, var2: java_lang_Integer | number, var3: java_lang_Integer | number): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @param var1 original type: 'org.opencv.imgcodecs.Animation'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    static imdecodeanimationSync(var0: org_opencv_core_Mat | null, var1: org_opencv_imgcodecs_Animation | null, var2: java_lang_Integer | number, var3: java_lang_Integer | number): boolean;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @param var1 original type: 'org.opencv.imgcodecs.Animation'
+     * @return original return type: 'boolean'
+     */
+    static imdecodeanimation(var0: org_opencv_core_Mat | null, var1: org_opencv_imgcodecs_Animation | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @param var1 original type: 'org.opencv.imgcodecs.Animation'
+     * @return original return type: 'boolean'
+     */
+    static imdecodeanimationSync(var0: org_opencv_core_Mat | null, var1: org_opencv_imgcodecs_Animation | null): boolean;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @param var1 original type: 'org.opencv.imgcodecs.Animation'
+     * @param var2 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    static imdecodeanimation(var0: org_opencv_core_Mat | null, var1: org_opencv_imgcodecs_Animation | null, var2: java_lang_Integer | number): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @param var1 original type: 'org.opencv.imgcodecs.Animation'
+     * @param var2 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    static imdecodeanimationSync(var0: org_opencv_core_Mat | null, var1: org_opencv_imgcodecs_Animation | null, var2: java_lang_Integer | number): boolean;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.imgcodecs.Animation'
+     * @param var2 original type: 'org.opencv.core.MatOfByte'
+     * @return original return type: 'boolean'
+     */
+    static imencodeanimation(var0: string | null, var1: org_opencv_imgcodecs_Animation | null, var2: org_opencv_core_MatOfByte | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.imgcodecs.Animation'
+     * @param var2 original type: 'org.opencv.core.MatOfByte'
+     * @return original return type: 'boolean'
+     */
+    static imencodeanimationSync(var0: string | null, var1: org_opencv_imgcodecs_Animation | null, var2: org_opencv_core_MatOfByte | null): boolean;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.imgcodecs.Animation'
+     * @param var2 original type: 'org.opencv.core.MatOfByte'
+     * @param var3 original type: 'org.opencv.core.MatOfInt'
+     * @return original return type: 'boolean'
+     */
+    static imencodeanimation(var0: string | null, var1: org_opencv_imgcodecs_Animation | null, var2: org_opencv_core_MatOfByte | null, var3: org_opencv_core_MatOfInt | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'org.opencv.imgcodecs.Animation'
+     * @param var2 original type: 'org.opencv.core.MatOfByte'
+     * @param var3 original type: 'org.opencv.core.MatOfInt'
+     * @return original return type: 'boolean'
+     */
+    static imencodeanimationSync(var0: string | null, var1: org_opencv_imgcodecs_Animation | null, var2: org_opencv_core_MatOfByte | null, var3: org_opencv_core_MatOfInt | null): boolean;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMAGE_METADATA_PARSE_EXIF: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_PNG_FAST_FILTERS: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_PNG_FILTER_UP: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_BMP_COMPRESSION: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_PNG_ALL_FILTERS: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMAGE_METADATA_MAX: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_PNG_ZLIBBUFFER_SIZE: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly DICOM_PARAM_JXL_EFFORT: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_PNG_FILTER_AVG: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_BMP_COMPRESSION_RGB: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMAGE_METADATA_UNKNOWN: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_TIFF_RESOLUTION_UNIT_NONE: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_PNG_FILTER: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly DICOM_PARAM_JXL_DECODING_SPEED: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_TIFF_RESOLUTION_UNIT_CENTIMETER: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMAGE_METADATA_XMP: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_TIFF_RESOLUTION_UNIT_INCH: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_PNG_FILTER_PAETH: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_BMP_COMPRESSION_BITFIELDS: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMAGE_METADATA_ICCP: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMAGE_METADATA_EXIF: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_PNG_FILTER_NONE: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMWRITE_PNG_FILTER_SUB: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly IMAGE_METADATA_CICP: java_lang_Integer | number;
 }
 declare const Imgcodecs_base: typeof ImgcodecsClass;
 /**

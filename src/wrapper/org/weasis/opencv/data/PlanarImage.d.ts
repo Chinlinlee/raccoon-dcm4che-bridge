@@ -243,6 +243,14 @@ export declare class PlanarImageClass extends JavaClass {
      * @return original return type: 'int'
      */
     heightSync(): number;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isReleased(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isReleasedSync(): boolean;
 }
 /**
  * This interface just defines types for creating proxies,
@@ -371,6 +379,10 @@ export interface PlanarImageInterface {
      * @return original return type: 'int'
      */
     height(): number;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isReleased(): boolean;
 }
 /**
  * Create a proxy for the {@link PlanarImage} interface.

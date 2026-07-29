@@ -416,6 +416,14 @@ export declare class TranscoderClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.imageio.codec.Transcoder'
      */
     static newInstanceAsync(var0: java_io_File | null): Promise<Transcoder>;
+    /**
+     * @return original return type: 'long'
+     */
+    getEncapsulatedPixelDataValueTotalLength(): Promise<number>;
+    /**
+     * @return original return type: 'long'
+     */
+    getEncapsulatedPixelDataValueTotalLengthSync(): number;
 }
 declare const Transcoder_base: typeof TranscoderClass;
 /**

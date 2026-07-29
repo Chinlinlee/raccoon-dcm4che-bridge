@@ -21597,6 +21597,30 @@ export declare class TagClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Tag'
      */
     static newInstanceAsync(): Promise<Tag>;
+    /**
+     * Original type: 'int'
+     */
+    static readonly RTDoseInterpretedTypeCodeModifierSequence: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly RTDoseIntentCodeSequence: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly DoseRadiobiologicalInterpretationSequence: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly DoseUnitCodeSequence: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly RTDoseInterpretedTypeCodeSequence: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly SensitiveContentCodeSequence: java_lang_Integer | number;
 }
 declare const Tag_base: typeof TagClass;
 /**

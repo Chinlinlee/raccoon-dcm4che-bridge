@@ -21,11 +21,11 @@ export declare class LutParametersClass extends JavaClass {
     /**
      * @return original return type: 'int'
      */
-    getBitsStored(): Promise<number>;
+    bitsStored(): Promise<number>;
     /**
      * @return original return type: 'int'
      */
-    getBitsStoredSync(): number;
+    bitsStoredSync(): number;
     /**
      * @param var0 original type: 'long'
      * @return original return type: 'void'
@@ -59,19 +59,19 @@ export declare class LutParametersClass extends JavaClass {
     /**
      * @return original return type: 'boolean'
      */
-    isSigned(): Promise<boolean>;
+    signed(): Promise<boolean>;
     /**
      * @return original return type: 'boolean'
      */
-    isSignedSync(): boolean;
+    signedSync(): boolean;
     /**
      * @return original return type: 'int'
      */
-    getBitsOutput(): Promise<number>;
+    bitsOutput(): Promise<number>;
     /**
      * @return original return type: 'int'
      */
-    getBitsOutputSync(): number;
+    bitsOutputSync(): number;
     /**
      * @return original return type: 'void'
      */
@@ -83,11 +83,11 @@ export declare class LutParametersClass extends JavaClass {
     /**
      * @return original return type: 'double'
      */
-    getIntercept(): Promise<number>;
+    intercept(): Promise<number>;
     /**
      * @return original return type: 'double'
      */
-    getInterceptSync(): number;
+    interceptSync(): number;
     /**
      * @return original return type: 'void'
      */
@@ -99,27 +99,27 @@ export declare class LutParametersClass extends JavaClass {
     /**
      * @return original return type: 'java.lang.Integer'
      */
-    getPaddingMaxValue(): Promise<number | null>;
+    paddingMaxValue(): Promise<number | null>;
     /**
      * @return original return type: 'java.lang.Integer'
      */
-    getPaddingMaxValueSync(): number | null;
+    paddingMaxValueSync(): number | null;
     /**
      * @return original return type: 'double'
      */
-    getSlope(): Promise<number>;
+    slope(): Promise<number>;
     /**
      * @return original return type: 'double'
      */
-    getSlopeSync(): number;
+    slopeSync(): number;
     /**
      * @return original return type: 'java.lang.Integer'
      */
-    getPaddingMinValue(): Promise<number | null>;
+    paddingMinValue(): Promise<number | null>;
     /**
      * @return original return type: 'java.lang.Integer'
      */
-    getPaddingMinValueSync(): number | null;
+    paddingMinValueSync(): number | null;
     /**
      * @return original return type: 'int'
      */
@@ -141,27 +141,27 @@ export declare class LutParametersClass extends JavaClass {
     /**
      * @return original return type: 'boolean'
      */
-    isApplyPadding(): Promise<boolean>;
+    applyPadding(): Promise<boolean>;
     /**
      * @return original return type: 'boolean'
      */
-    isApplyPaddingSync(): boolean;
+    applyPaddingSync(): boolean;
     /**
      * @return original return type: 'boolean'
      */
-    isInversePaddingMLUT(): Promise<boolean>;
+    inversePaddingMLUT(): Promise<boolean>;
     /**
      * @return original return type: 'boolean'
      */
-    isInversePaddingMLUTSync(): boolean;
+    inversePaddingMLUTSync(): boolean;
     /**
      * @return original return type: 'boolean'
      */
-    isOutputSigned(): Promise<boolean>;
+    outputSigned(): Promise<boolean>;
     /**
      * @return original return type: 'boolean'
      */
-    isOutputSignedSync(): boolean;
+    outputSignedSync(): boolean;
     /**
      * @param var0 original type: 'double'
      * @param var1 original type: 'double'

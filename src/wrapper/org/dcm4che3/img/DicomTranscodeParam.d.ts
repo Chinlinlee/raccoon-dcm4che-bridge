@@ -187,6 +187,58 @@ export declare class DicomTranscodeParamClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.img.DicomTranscodeParam'
      */
     static newInstanceAsync(var0: org_dcm4che3_img_DicomImageReadParam | null, var1: string | null): Promise<DicomTranscodeParam>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
+     */
+    hasMask(var0: string | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
+     */
+    hasMaskSync(var0: string | null): boolean;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
+     */
+    removeMask(var0: string | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
+     */
+    removeMaskSync(var0: string | null): boolean;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isCompressionEnabled(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isCompressionEnabledSync(): boolean;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasMasks(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasMasksSync(): boolean;
+    /**
+     * @return original return type: 'void'
+     */
+    clearMasks(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    clearMasksSync(): void;
+    /**
+     * @return original return type: 'org.dcm4che3.img.DicomTranscodeParam'
+     */
+    copy(): Promise<DicomTranscodeParam | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.img.DicomTranscodeParam'
+     */
+    copySync(): DicomTranscodeParam | null;
 }
 declare const DicomTranscodeParam_base: typeof DicomTranscodeParamClass;
 /**

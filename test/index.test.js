@@ -1,9 +1,19 @@
 const path = require("node:path");
 
+const mockPaths = {
+    getSync: jest.fn(nativePath => nativePath)
+};
+const mockNativeLibrary = {
+    getNativeLibSpecificationSync: jest.fn(() => "macosx-aarch64"),
+    loadLibraryFromAbsolutePathSync: jest.fn()
+};
 const mockJava = {
     ensureJvm: jest.fn(),
     appendClasspath: jest.fn(),
-    importClass: jest.fn(),
+    importClass: jest.fn(className => ({
+        "java.nio.file.Paths": mockPaths,
+        "org.weasis.opencv.natives.NativeLibrary": mockNativeLibrary
+    })[className]),
     importClassAsync: jest.fn()
 };
 

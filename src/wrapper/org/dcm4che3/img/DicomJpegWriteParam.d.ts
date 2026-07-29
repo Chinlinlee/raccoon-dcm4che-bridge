@@ -268,6 +268,18 @@ export declare class DicomJpegWriteParamClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getTransferSyntaxUidSync(): string | null;
+    /**
+     * Original type: 'int'
+     */
+    static readonly DEFAULT_NEAR_LOSSLESS_ERROR: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly DEFAULT_LOSSY_COMPRESSION_RATIO: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly DEFAULT_COMPRESSION_QUALITY: java_lang_Integer | number;
 }
 declare const DicomJpegWriteParam_base: typeof DicomJpegWriteParamClass;
 /**

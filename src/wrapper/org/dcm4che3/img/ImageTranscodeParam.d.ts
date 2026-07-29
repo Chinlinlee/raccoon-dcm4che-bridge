@@ -157,6 +157,14 @@ export declare class ImageTranscodeParamClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.img.ImageTranscodeParam'
      */
     static newInstanceAsync(var0: org_dcm4che3_img_DicomImageReadParam | null, var1: org_dcm4che3_img_Transcoder$Format | null): Promise<ImageTranscodeParam>;
+    /**
+     * @return original return type: 'org.dcm4che3.img.ImageTranscodeParam'
+     */
+    copy(): Promise<ImageTranscodeParam | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.img.ImageTranscodeParam'
+     */
+    copySync(): ImageTranscodeParam | null;
 }
 declare const ImageTranscodeParam_base: typeof ImageTranscodeParamClass;
 /**
