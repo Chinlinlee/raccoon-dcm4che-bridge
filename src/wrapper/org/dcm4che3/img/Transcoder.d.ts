@@ -144,11 +144,6 @@ export declare class TranscoderClass extends JavaClass {
      * Original type: 'org.dcm4che3.img.DicomImageReaderSpi'
      */
     static readonly dicomImageReaderSpi: org_dcm4che3_img_DicomImageReaderSpi | null;
-    constructor();
-    /**
-     * @return original return type: 'org.dcm4che3.img.Transcoder'
-     */
-    static newInstanceAsync(): Promise<Transcoder>;
 }
 declare const Transcoder_base: typeof TranscoderClass;
 /**

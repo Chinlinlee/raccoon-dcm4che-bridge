@@ -87,16 +87,6 @@ export declare class CodingSchemeClass extends JavaClass {
      */
     notifyAllSync(): void;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'org.weasis.dicom.ref.CodingScheme'
-     */
-    static getSchemeFromDesignator(var0: string | null): Promise<CodingScheme | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'org.weasis.dicom.ref.CodingScheme'
-     */
-    static getSchemeFromDesignatorSync(var0: string | null): CodingScheme | null;
-    /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'int'
      */
@@ -190,16 +180,6 @@ export declare class CodingSchemeClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     nameSync(): string | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'org.weasis.dicom.ref.CodingScheme'
-     */
-    static getSchemeFromUid(var0: string | null): Promise<CodingScheme | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'org.weasis.dicom.ref.CodingScheme'
-     */
-    static getSchemeFromUidSync(var0: string | null): CodingScheme | null;
     /**
      * @return original return type: 'int'
      */
@@ -371,10 +351,6 @@ export declare class CodingSchemeClass extends JavaClass {
     /**
      * Original type: 'org.weasis.dicom.ref.CodingScheme'
      */
-    static readonly SRT: CodingSchemeClass | null;
-    /**
-     * Original type: 'org.weasis.dicom.ref.CodingScheme'
-     */
     static readonly FMA: CodingSchemeClass | null;
     /**
      * Original type: 'org.weasis.dicom.ref.CodingScheme'
@@ -420,6 +396,30 @@ export declare class CodingSchemeClass extends JavaClass {
      * Original type: 'org.weasis.dicom.ref.CodingScheme'
      */
     static readonly NEU: CodingSchemeClass | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.util.Optional'
+     */
+    static fromDesignator(var0: string | null): Promise<java_util_Optional | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.util.Optional'
+     */
+    static fromDesignatorSync(var0: string | null): java_util_Optional | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.util.Optional'
+     */
+    static fromUid(var0: string | null): Promise<java_util_Optional | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.util.Optional'
+     */
+    static fromUidSync(var0: string | null): java_util_Optional | null;
+    /**
+     * Original type: 'org.weasis.dicom.ref.CodingScheme'
+     */
+    static readonly UNKNOWN: CodingSchemeClass | null;
 }
 declare const CodingScheme_base: typeof CodingSchemeClass;
 /**

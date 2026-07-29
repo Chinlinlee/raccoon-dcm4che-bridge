@@ -389,16 +389,6 @@ export declare class DicomImageReaderClass extends JavaClass {
      */
     disposeSync(): void;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    static removeSeriesToFloatImages(var0: string | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    static removeSeriesToFloatImagesSync(var0: string | null): void;
-    /**
      * @param var0 original type: 'java.util.Locale'
      * @return original return type: 'void'
      */
@@ -489,16 +479,6 @@ export declare class DicomImageReaderClass extends JavaClass {
      */
     notifyAllSync(): void;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.Boolean'
-     */
-    static getForceToFloatImages(var0: string | null): Promise<boolean | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.Boolean'
-     */
-    static getForceToFloatImagesSync(var0: string | null): boolean | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.img.DicomImageReadParam'
      * @param var1 original type: 'org.dcm4che3.img.util.Editable'
      * @return original return type: 'java.util.List'
@@ -588,18 +568,6 @@ export declare class DicomImageReaderClass extends JavaClass {
      * @return original return type: 'int'
      */
     getHeightSync(var0: java_lang_Integer | number): number;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Boolean'
-     * @return original return type: 'void'
-     */
-    static addSeriesToFloatImages(var0: string | null, var1: java_lang_Boolean | boolean | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Boolean'
-     * @return original return type: 'void'
-     */
-    static addSeriesToFloatImagesSync(var0: string | null, var1: java_lang_Boolean | boolean | null): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -817,7 +785,7 @@ export declare class DicomImageReaderClass extends JavaClass {
     /**
      * Original type: 'java.util.Set'
      */
-    static BULK_TAGS: java_util_Set | JavaInterfaceProxy<java_util_SetInterface> | null;
+    static readonly BULK_TAGS: java_util_Set | JavaInterfaceProxy<java_util_SetInterface> | null;
     /**
      * Original type: 'org.dcm4che3.io.BulkDataDescriptor'
      */

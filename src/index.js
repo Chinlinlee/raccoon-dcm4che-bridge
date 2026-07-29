@@ -17,6 +17,14 @@ module.exports.raccoonDcm4cheJavaLoader = function(jvmOptions={}) {
     }
 
     let imageApiOpts = ["--add-opens=java.desktop/javax.imageio.stream=ALL-UNNAMED", "--add-opens=java.base/java.io=ALL-UNNAMED"];
+    const hasCustomNativeLibraryPath = Array.isArray(jvmOptions.opts) && jvmOptions.opts.some(
+        option => option.startsWith("-Djava.library.path=")
+    );
+    const nativeLibraryFilename = {
+        darwin: "libopencv_java.dylib",
+        linux: "libopencv_java.so",
+        win32: "opencv_java.dll"
+    }[process.platform];
 
     try {
         java.ensureJvm({
@@ -32,6 +40,23 @@ module.exports.raccoonDcm4cheJavaLoader = function(jvmOptions={}) {
         });
         
         java.appendClasspath(jarFiles);
+
+        if (!hasCustomNativeLibraryPath && nativeLibraryFilename) {
+            const NativeLibrary = java.importClass(
+                "org.weasis.opencv.natives.NativeLibrary"
+            );
+            const nativeLibraryPath = path.join(
+                __dirname,
+                "./javaNode/dcm4chee/lib",
+                NativeLibrary.getNativeLibSpecificationSync(),
+                nativeLibraryFilename
+            );
+
+            const Paths = java.importClass("java.nio.file.Paths");
+            NativeLibrary.loadLibraryFromAbsolutePathSync(
+                Paths.getSync(nativeLibraryPath, [])
+            );
+        }
 
         javaInstance = java;
         jvmInitialized = true;

@@ -98,16 +98,6 @@ export declare class ModalityLutModuleClass extends JavaClass {
      */
     getLutTypeSync(): java_util_Optional | null;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'void'
-     */
-    adaptWithOverlayBitMask(var0: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'void'
-     */
-    adaptWithOverlayBitMaskSync(var0: java_lang_Integer | number): void;
-    /**
      * @return original return type: 'int'
      */
     hashCode(): Promise<number>;
@@ -150,6 +140,40 @@ export declare class ModalityLutModuleClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
      */
     static newInstanceAsync(var0: org_dcm4che3_data_Attributes | null): Promise<ModalityLutModule>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
+     */
+    withOverlayBitMask(var0: java_lang_Integer | number): Promise<ModalityLutModule | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
+     */
+    withOverlayBitMaskSync(var0: java_lang_Integer | number): ModalityLutModule | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isOverlayBitMaskApplied(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isOverlayBitMaskAppliedSync(): boolean;
+    /**
+     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
+     */
+    static getResetInstance(): Promise<ModalityLutModule | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
+     */
+    static getResetInstanceSync(): ModalityLutModule | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isReset(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isResetSync(): boolean;
 }
 declare const ModalityLutModule_base: typeof ModalityLutModuleClass;
 /**

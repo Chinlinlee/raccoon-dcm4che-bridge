@@ -92,18 +92,6 @@ export declare class FileUtilClass extends JavaClass {
     static unzipSync(var0: java_io_InputStream | null, var1: java_io_File | null): void;
     /**
      * @param var0 original type: 'java.io.File'
-     * @param var1 original type: 'java.io.File'
-     * @return original return type: 'void'
-     */
-    static unzip(var0: java_io_File | null, var1: java_io_File | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.io.File'
-     * @param var1 original type: 'java.io.File'
-     * @return original return type: 'void'
-     */
-    static unzipSync(var0: java_io_File | null, var1: java_io_File | null): void;
-    /**
-     * @param var0 original type: 'java.io.File'
      * @return original return type: 'boolean'
      */
     static delete(var0: java_io_File | null): Promise<boolean>;
@@ -192,16 +180,16 @@ export declare class FileUtilClass extends JavaClass {
      * @param var0 original type: 'java.io.InputStream'
      * @param var1 original type: 'java.nio.file.Path'
      * @param var2 original type: 'boolean'
-     * @return original return type: 'boolean'
+     * @return original return type: 'int'
      */
-    static writeStream(var0: java_io_InputStream | null, var1: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var2: java_lang_Boolean | boolean): Promise<boolean>;
+    static writeStream(var0: java_io_InputStream | null, var1: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var2: java_lang_Boolean | boolean): Promise<number>;
     /**
      * @param var0 original type: 'java.io.InputStream'
      * @param var1 original type: 'java.nio.file.Path'
      * @param var2 original type: 'boolean'
-     * @return original return type: 'boolean'
+     * @return original return type: 'int'
      */
-    static writeStreamSync(var0: java_io_InputStream | null, var1: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var2: java_lang_Boolean | boolean): boolean;
+    static writeStreamSync(var0: java_io_InputStream | null, var1: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var2: java_lang_Boolean | boolean): number;
     /**
      * @param var0 original type: 'java.io.InputStream'
      * @param var1 original type: 'java.io.File'
@@ -495,13 +483,139 @@ export declare class FileUtilClass extends JavaClass {
      */
     static createTempDirSync(var0: java_io_File | null): java_io_File | null;
     /**
-     * Original type: 'java.lang.String'
-     */
-    static readonly CANNOT_DELETE: string | null;
-    /**
      * Original type: 'int'
      */
     static readonly FILE_BUFFER: java_lang_Integer | number;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @return original return type: 'void'
+     */
+    static prepareToWriteFile(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @return original return type: 'void'
+     */
+    static prepareToWriteFileSync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): void;
+    /**
+     * @param var0 original type: 'java.io.InputStream'
+     * @param var1 original type: 'java.nio.file.Path'
+     * @return original return type: 'int'
+     */
+    static writeStream(var0: java_io_InputStream | null, var1: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): Promise<number>;
+    /**
+     * @param var0 original type: 'java.io.InputStream'
+     * @param var1 original type: 'java.nio.file.Path'
+     * @return original return type: 'int'
+     */
+    static writeStreamSync(var0: java_io_InputStream | null, var1: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): number;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @param var1 original type: 'boolean'
+     * @return original return type: 'void'
+     */
+    static recursiveDelete(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_lang_Boolean | boolean): Promise<void>;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @param var1 original type: 'boolean'
+     * @return original return type: 'void'
+     */
+    static recursiveDeleteSync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_lang_Boolean | boolean): void;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @return original return type: 'void'
+     */
+    static recursiveDelete(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @return original return type: 'void'
+     */
+    static recursiveDeleteSync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): void;
+    /**
+     * @param var0 original type: 'javax.imageio.stream.ImageInputStream'
+     * @param var1 original type: 'java.nio.file.Path'
+     * @return original return type: 'int'
+     */
+    static writeFile(var0: javax_imageio_stream_ImageInputStream | JavaInterfaceProxy<javax_imageio_stream_ImageInputStreamInterface> | null, var1: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): Promise<number>;
+    /**
+     * @param var0 original type: 'javax.imageio.stream.ImageInputStream'
+     * @param var1 original type: 'java.nio.file.Path'
+     * @return original return type: 'int'
+     */
+    static writeFileSync(var0: javax_imageio_stream_ImageInputStream | JavaInterfaceProxy<javax_imageio_stream_ImageInputStreamInterface> | null, var1: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): number;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @param var1 original type: 'java.util.List'
+     * @param var2 original type: 'boolean'
+     * @return original return type: 'void'
+     */
+    static getAllFilesInDirectory(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var2: java_lang_Boolean | boolean): Promise<void>;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @param var1 original type: 'java.util.List'
+     * @param var2 original type: 'boolean'
+     * @return original return type: 'void'
+     */
+    static getAllFilesInDirectorySync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var2: java_lang_Boolean | boolean): void;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @param var1 original type: 'java.util.List'
+     * @return original return type: 'void'
+     */
+    static getAllFilesInDirectory(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @param var1 original type: 'java.util.List'
+     * @return original return type: 'void'
+     */
+    static getAllFilesInDirectorySync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): void;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @param var1 original type: 'java.lang.String[]'
+     * @return original return type: 'boolean'
+     */
+    static isFileExtensionMatching(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: (string | null)[] | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @param var1 original type: 'java.lang.String[]'
+     * @return original return type: 'boolean'
+     */
+    static isFileExtensionMatchingSync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: (string | null)[] | null): boolean;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @return original return type: 'void'
+     */
+    static deleteDirectoryContents(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @return original return type: 'void'
+     */
+    static deleteDirectoryContentsSync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): void;
+    /**
+     * @param var0 original type: 'java.io.InputStream'
+     * @param var1 original type: 'java.nio.file.Path'
+     * @return original return type: 'void'
+     */
+    static writeStreamWithIOException(var0: java_io_InputStream | null, var1: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.io.InputStream'
+     * @param var1 original type: 'java.nio.file.Path'
+     * @return original return type: 'void'
+     */
+    static writeStreamWithIOExceptionSync(var0: java_io_InputStream | null, var1: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): void;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @return original return type: 'java.nio.file.Path'
+     */
+    static createTempDir(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): Promise<java_nio_file_Path | null>;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @return original return type: 'java.nio.file.Path'
+     */
+    static createTempDirSync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): java_nio_file_Path | null;
 }
 declare const FileUtil_base: typeof FileUtilClass;
 /**

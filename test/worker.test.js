@@ -16,7 +16,16 @@ describe("Worker integration test", () => {
                 appendClasspath: () => {
                     // 模擬添加 classpath
                     return true;
-                }
+                },
+                importClass: (className) => ({
+                    "java.nio.file.Paths": {
+                        getSync: (nativePath) => nativePath
+                    },
+                    "org.weasis.opencv.natives.NativeLibrary": {
+                        getNativeLibSpecificationSync: () => "macosx-aarch64",
+                        loadLibraryFromAbsolutePathSync: () => {}
+                    }
+                })[className]
             };
             
             const mockGlob = {

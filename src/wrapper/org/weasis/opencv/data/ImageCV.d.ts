@@ -1318,7 +1318,7 @@ export declare class ImageCVClass extends JavaClass {
     /**
      * Original type: 'java.lang.ref.Cleaner'
      */
-    static readonly cleaner: java_lang_ref_Cleaner | null;
+    static cleaner: java_lang_ref_Cleaner | null;
     /**
      * Original type: 'long'
      */
@@ -1415,6 +1415,24 @@ export declare class ImageCVClass extends JavaClass {
      * @return original return type: 'org.weasis.opencv.data.ImageCV'
      */
     static newInstanceAsync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: org_opencv_core_Scalar | null): Promise<ImageCV>;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @return original return type: 'org.weasis.opencv.data.ImageCV'
+     */
+    static fromMat(var0: org_opencv_core_Mat | null): Promise<ImageCV | null>;
+    /**
+     * @param var0 original type: 'org.opencv.core.Mat'
+     * @return original return type: 'org.weasis.opencv.data.ImageCV'
+     */
+    static fromMatSync(var0: org_opencv_core_Mat | null): ImageCV | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isReleased(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isReleasedSync(): boolean;
 }
 declare const ImageCV_base: typeof ImageCVClass;
 /**

@@ -306,6 +306,10 @@ export declare class LookupTableCVClass extends JavaClass {
      * @return original return type: 'org.weasis.opencv.data.LookupTableCV'
      */
     static newInstanceAsync(var0: (Buffer | null)[] | null, var1: (java_lang_Integer | number)[] | null): Promise<LookupTableCV>;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly NULL_DATA_ARRAY_MESSAGE: string | null;
 }
 declare const LookupTableCV_base: typeof LookupTableCVClass;
 /**

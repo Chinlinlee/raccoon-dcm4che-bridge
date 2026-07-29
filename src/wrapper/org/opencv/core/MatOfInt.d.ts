@@ -1296,7 +1296,7 @@ export declare class MatOfIntClass extends JavaClass {
     /**
      * Original type: 'java.lang.ref.Cleaner'
      */
-    static readonly cleaner: java_lang_ref_Cleaner | null;
+    static cleaner: java_lang_ref_Cleaner | null;
     /**
      * Original type: 'long'
      */

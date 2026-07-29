@@ -181,6 +181,14 @@ export declare class AuditMessages$ParticipantObjectTypeCodeRoleClass extends Ja
      * @return original return type: 'org.dcm4che3.audit.AuditMessages$ParticipantObjectTypeCodeRole'
      */
     static newInstanceAsync(): Promise<AuditMessages$ParticipantObjectTypeCodeRole>;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly ProcessingElement: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly DataSource: string | null;
 }
 declare const AuditMessages$ParticipantObjectTypeCodeRole_base: typeof AuditMessages$ParticipantObjectTypeCodeRoleClass;
 /**
