@@ -1,0 +1,49 @@
+name: Release
+
+# Publishes the fixed changeset group to npm via Trusted Publishing (OIDC).
+# No npm token is stored: each package on npmjs.com must configure this
+# repository + workflow file as a Trusted Publisher (see readme).
+#
+# Flow: bump versions locally (`changeset version`, commit, push), then
+# dispatch this workflow. Already-published versions are skipped, so a
+# re-run after a partial failure is safe.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write # push the release tags created by changeset publish
+  id-token: write # OIDC token exchange for npm Trusted Publishing
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: pnpm
+          # Required for Trusted Publishing. Do NOT set NODE_AUTH_TOKEN:
+          # an empty/static token disables the OIDC exchange.
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Publish packages
+        run: ./node_modules/.bin/changeset publish
+
+      - name: Push release tags
+        run: git push --tags
