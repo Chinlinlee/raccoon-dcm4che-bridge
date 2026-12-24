@@ -12,16 +12,6 @@ import { KeycloakClient$GrantType as org_dcm4che3_net_KeycloakClient$GrantType }
  */
 export declare class KeycloakClientClass extends JavaClass {
     /**
-     * @param var0 original type: 'boolean'
-     * @return original return type: 'void'
-     */
-    setTLSAllowAnyHostname(var0: java_lang_Boolean | boolean): Promise<void>;
-    /**
-     * @param var0 original type: 'boolean'
-     * @return original return type: 'void'
-     */
-    setTLSAllowAnyHostnameSync(var0: java_lang_Boolean | boolean): void;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -32,6 +22,16 @@ export declare class KeycloakClientClass extends JavaClass {
      */
     setPasswordSync(var0: string | null): void;
     /**
+     * @param var0 original type: 'boolean'
+     * @return original return type: 'void'
+     */
+    setTLSAllowAnyHostname(var0: java_lang_Boolean | boolean): Promise<void>;
+    /**
+     * @param var0 original type: 'boolean'
+     * @return original return type: 'void'
+     */
+    setTLSAllowAnyHostnameSync(var0: java_lang_Boolean | boolean): void;
+    /**
      * @return original return type: 'java.lang.Class'
      */
     getClass(): Promise<java_lang_Class>;
@@ -39,16 +39,6 @@ export declare class KeycloakClientClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -69,6 +59,16 @@ export declare class KeycloakClientClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'void'
      */
@@ -112,14 +112,6 @@ export declare class KeycloakClientClass extends JavaClass {
      */
     notifySync(): void;
     /**
-     * @return original return type: 'java.lang.String'
-     */
-    getKeycloakClientSecret(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getKeycloakClientSecretSync(): string | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.net.KeycloakClient$GrantType'
      * @return original return type: 'void'
      */
@@ -129,6 +121,14 @@ export declare class KeycloakClientClass extends JavaClass {
      * @return original return type: 'void'
      */
     setKeycloakGrantTypeSync(var0: org_dcm4che3_net_KeycloakClient$GrantType | null): void;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getKeycloakClientSecret(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getKeycloakClientSecretSync(): string | null;
     /**
      * @return original return type: 'int'
      */
@@ -279,11 +279,6 @@ export declare class KeycloakClientClass extends JavaClass {
      * @return original return type: 'void'
      */
     setKeycloakClientIDSync(var0: string | null): void;
-    constructor();
-    /**
-     * @return original return type: 'org.dcm4che3.net.KeycloakClient'
-     */
-    static newInstanceAsync(): Promise<KeycloakClient>;
     /**
      * @param var0 original type: 'java.lang.String'
      */
@@ -293,6 +288,11 @@ export declare class KeycloakClientClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.KeycloakClient'
      */
     static newInstanceAsync(var0: string | null): Promise<KeycloakClient>;
+    constructor();
+    /**
+     * @return original return type: 'org.dcm4che3.net.KeycloakClient'
+     */
+    static newInstanceAsync(): Promise<KeycloakClient>;
 }
 declare const KeycloakClient_base: typeof KeycloakClientClass;
 /**

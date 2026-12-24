@@ -42,16 +42,6 @@ export declare class VRClass extends JavaClass {
     toggleEndianSync(var0: Buffer | null, var1: java_lang_Boolean | boolean): Buffer | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -70,6 +60,16 @@ export declare class VRClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'int'
      */
@@ -264,22 +264,6 @@ export declare class VRClass extends JavaClass {
     isIntTypeSync(): boolean;
     /**
      * @param var0 original type: 'java.lang.Object'
-     * @param var1 original type: 'java.util.TimeZone'
-     * @param var2 original type: 'boolean'
-     * @param var3 original type: 'org.dcm4che3.data.DatePrecisions'
-     * @return original return type: 'java.util.Date[]'
-     */
-    toDates(var0: BasicOrJavaType | null, var1: java_util_TimeZone | null, var2: java_lang_Boolean | boolean, var3: org_dcm4che3_data_DatePrecisions | null): Promise<(java_util_Date | null)[] | null>;
-    /**
-     * @param var0 original type: 'java.lang.Object'
-     * @param var1 original type: 'java.util.TimeZone'
-     * @param var2 original type: 'boolean'
-     * @param var3 original type: 'org.dcm4che3.data.DatePrecisions'
-     * @return original return type: 'java.util.Date[]'
-     */
-    toDatesSync(var0: BasicOrJavaType | null, var1: java_util_TimeZone | null, var2: java_lang_Boolean | boolean, var3: org_dcm4che3_data_DatePrecisions | null): (java_util_Date | null)[] | null;
-    /**
-     * @param var0 original type: 'java.lang.Object'
      * @param var1 original type: 'boolean'
      * @param var2 original type: 'int'
      * @param var3 original type: 'int'
@@ -294,6 +278,22 @@ export declare class VRClass extends JavaClass {
      * @return original return type: 'int'
      */
     toIntSync(var0: BasicOrJavaType | null, var1: java_lang_Boolean | boolean, var2: java_lang_Integer | number, var3: java_lang_Integer | number): number;
+    /**
+     * @param var0 original type: 'java.lang.Object'
+     * @param var1 original type: 'java.util.TimeZone'
+     * @param var2 original type: 'boolean'
+     * @param var3 original type: 'org.dcm4che3.data.DatePrecisions'
+     * @return original return type: 'java.util.Date[]'
+     */
+    toDates(var0: BasicOrJavaType | null, var1: java_util_TimeZone | null, var2: java_lang_Boolean | boolean, var3: org_dcm4che3_data_DatePrecisions | null): Promise<(java_util_Date | null)[] | null>;
+    /**
+     * @param var0 original type: 'java.lang.Object'
+     * @param var1 original type: 'java.util.TimeZone'
+     * @param var2 original type: 'boolean'
+     * @param var3 original type: 'org.dcm4che3.data.DatePrecisions'
+     * @return original return type: 'java.util.Date[]'
+     */
+    toDatesSync(var0: BasicOrJavaType | null, var1: java_util_TimeZone | null, var2: java_lang_Boolean | boolean, var3: org_dcm4che3_data_DatePrecisions | null): (java_util_Date | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @param var1 original type: 'boolean'
@@ -323,16 +323,6 @@ export declare class VRClass extends JavaClass {
      */
     toLongSync(var0: BasicOrJavaType | null, var1: java_lang_Boolean | boolean, var2: java_lang_Integer | number, var3: java_lang_Long | bigint | number): number;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.VR'
-     */
-    static valueOf(var0: java_lang_Integer | number): Promise<VR | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.VR'
-     */
-    static valueOfSync(var0: java_lang_Integer | number): VR | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.data.VR'
      */
@@ -342,6 +332,16 @@ export declare class VRClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.VR'
      */
     static valueOfSync(var0: string | null): VR | null;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.VR'
+     */
+    static valueOf(var0: java_lang_Integer | number): Promise<VR | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.VR'
+     */
+    static valueOfSync(var0: java_lang_Integer | number): VR | null;
     /**
      * @param var0 original type: 'java.lang.Class'
      * @param var1 original type: 'java.lang.String'

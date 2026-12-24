@@ -16,14 +16,6 @@ import { Cursor as java_awt_Cursor } from "./../../java/awt/Cursor";
  */
 export declare class AccessibleComponentClass extends JavaClass {
     /**
-     * @return original return type: 'java.awt.Point'
-     */
-    getLocation(): Promise<java_awt_Point | null>;
-    /**
-     * @return original return type: 'java.awt.Point'
-     */
-    getLocationSync(): java_awt_Point | null;
-    /**
      * @return original return type: 'void'
      */
     requestFocus(): Promise<void>;
@@ -31,6 +23,14 @@ export declare class AccessibleComponentClass extends JavaClass {
      * @return original return type: 'void'
      */
     requestFocusSync(): void;
+    /**
+     * @return original return type: 'java.awt.Point'
+     */
+    getLocation(): Promise<java_awt_Point | null>;
+    /**
+     * @return original return type: 'java.awt.Point'
+     */
+    getLocationSync(): java_awt_Point | null;
     /**
      * @param var0 original type: 'java.awt.event.FocusListener'
      * @return original return type: 'void'
@@ -273,13 +273,13 @@ export declare class AccessibleComponentClass extends JavaClass {
  */
 export interface AccessibleComponentInterface {
     /**
-     * @return original return type: 'java.awt.Point'
-     */
-    getLocation(): java_awt_Point | null;
-    /**
      * @return original return type: 'void'
      */
     requestFocus(): void;
+    /**
+     * @return original return type: 'java.awt.Point'
+     */
+    getLocation(): java_awt_Point | null;
     /**
      * @param var0 original type: 'java.awt.event.FocusListener'
      * @return original return type: 'void'

@@ -22,16 +22,14 @@ export declare class AffineTransformClass extends JavaClass {
     setToIdentitySync(): void;
     /**
      * @param var0 original type: 'double'
-     * @param var1 original type: 'double'
      * @return original return type: 'void'
      */
-    rotate(var0: java_lang_Double | number, var1: java_lang_Double | number): Promise<void>;
+    rotate(var0: java_lang_Double | number): Promise<void>;
     /**
      * @param var0 original type: 'double'
-     * @param var1 original type: 'double'
      * @return original return type: 'void'
      */
-    rotateSync(var0: java_lang_Double | number, var1: java_lang_Double | number): void;
+    rotateSync(var0: java_lang_Double | number): void;
     /**
      * @param var0 original type: 'double'
      * @param var1 original type: 'double'
@@ -50,16 +48,6 @@ export declare class AffineTransformClass extends JavaClass {
     rotateSync(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): void;
     /**
      * @param var0 original type: 'double'
-     * @return original return type: 'void'
-     */
-    rotate(var0: java_lang_Double | number): Promise<void>;
-    /**
-     * @param var0 original type: 'double'
-     * @return original return type: 'void'
-     */
-    rotateSync(var0: java_lang_Double | number): void;
-    /**
-     * @param var0 original type: 'double'
      * @param var1 original type: 'double'
      * @param var2 original type: 'double'
      * @return original return type: 'void'
@@ -73,6 +61,18 @@ export declare class AffineTransformClass extends JavaClass {
      */
     rotateSync(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number): void;
     /**
+     * @param var0 original type: 'double'
+     * @param var1 original type: 'double'
+     * @return original return type: 'void'
+     */
+    rotate(var0: java_lang_Double | number, var1: java_lang_Double | number): Promise<void>;
+    /**
+     * @param var0 original type: 'double'
+     * @param var1 original type: 'double'
+     * @return original return type: 'void'
+     */
+    rotateSync(var0: java_lang_Double | number, var1: java_lang_Double | number): void;
+    /**
      * @return original return type: 'java.lang.Class'
      */
     getClass(): Promise<java_lang_Class>;
@@ -80,16 +80,6 @@ export declare class AffineTransformClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -110,6 +100,16 @@ export declare class AffineTransformClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.awt.geom.AffineTransform'
      * @return original return type: 'void'
@@ -164,20 +164,14 @@ export declare class AffineTransformClass extends JavaClass {
     static getScaleInstanceSync(var0: java_lang_Double | number, var1: java_lang_Double | number): AffineTransform | null;
     /**
      * @param var0 original type: 'double'
-     * @param var1 original type: 'double'
-     * @param var2 original type: 'double'
-     * @param var3 original type: 'double'
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
-    static getRotateInstance(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): Promise<AffineTransform | null>;
+    static getRotateInstance(var0: java_lang_Double | number): Promise<AffineTransform | null>;
     /**
      * @param var0 original type: 'double'
-     * @param var1 original type: 'double'
-     * @param var2 original type: 'double'
-     * @param var3 original type: 'double'
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
-    static getRotateInstanceSync(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): AffineTransform | null;
+    static getRotateInstanceSync(var0: java_lang_Double | number): AffineTransform | null;
     /**
      * @param var0 original type: 'double'
      * @param var1 original type: 'double'
@@ -192,14 +186,20 @@ export declare class AffineTransformClass extends JavaClass {
     static getRotateInstanceSync(var0: java_lang_Double | number, var1: java_lang_Double | number): AffineTransform | null;
     /**
      * @param var0 original type: 'double'
+     * @param var1 original type: 'double'
+     * @param var2 original type: 'double'
+     * @param var3 original type: 'double'
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
-    static getRotateInstance(var0: java_lang_Double | number): Promise<AffineTransform | null>;
+    static getRotateInstance(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): Promise<AffineTransform | null>;
     /**
      * @param var0 original type: 'double'
+     * @param var1 original type: 'double'
+     * @param var2 original type: 'double'
+     * @param var3 original type: 'double'
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
-    static getRotateInstanceSync(var0: java_lang_Double | number): AffineTransform | null;
+    static getRotateInstanceSync(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): AffineTransform | null;
     /**
      * @param var0 original type: 'double'
      * @param var1 original type: 'double'
@@ -236,6 +236,16 @@ export declare class AffineTransformClass extends JavaClass {
     notifySync(): void;
     /**
      * @param var0 original type: 'int'
+     * @return original return type: 'void'
+     */
+    setToQuadrantRotation(var0: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'void'
+     */
+    setToQuadrantRotationSync(var0: java_lang_Integer | number): void;
+    /**
+     * @param var0 original type: 'int'
      * @param var1 original type: 'double'
      * @param var2 original type: 'double'
      * @return original return type: 'void'
@@ -249,16 +259,6 @@ export declare class AffineTransformClass extends JavaClass {
      */
     setToQuadrantRotationSync(var0: java_lang_Integer | number, var1: java_lang_Double | number, var2: java_lang_Double | number): void;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'void'
-     */
-    setToQuadrantRotation(var0: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'void'
-     */
-    setToQuadrantRotationSync(var0: java_lang_Integer | number): void;
-    /**
      * @param var0 original type: 'double'
      * @param var1 original type: 'double'
      * @return original return type: 'void'
@@ -270,16 +270,6 @@ export declare class AffineTransformClass extends JavaClass {
      * @return original return type: 'void'
      */
     setToRotationSync(var0: java_lang_Double | number, var1: java_lang_Double | number): void;
-    /**
-     * @param var0 original type: 'double'
-     * @return original return type: 'void'
-     */
-    setToRotation(var0: java_lang_Double | number): Promise<void>;
-    /**
-     * @param var0 original type: 'double'
-     * @return original return type: 'void'
-     */
-    setToRotationSync(var0: java_lang_Double | number): void;
     /**
      * @param var0 original type: 'double'
      * @param var1 original type: 'double'
@@ -311,23 +301,27 @@ export declare class AffineTransformClass extends JavaClass {
      */
     setToRotationSync(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number): void;
     /**
-     * @param var0 original type: 'java.awt.geom.Point2D[]'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.awt.geom.Point2D[]'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
+     * @param var0 original type: 'double'
      * @return original return type: 'void'
      */
-    transform(var0: (java_awt_geom_Point2D | null)[] | null, var1: java_lang_Integer | number, var2: (java_awt_geom_Point2D | null)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): Promise<void>;
+    setToRotation(var0: java_lang_Double | number): Promise<void>;
     /**
-     * @param var0 original type: 'java.awt.geom.Point2D[]'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.awt.geom.Point2D[]'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
+     * @param var0 original type: 'double'
      * @return original return type: 'void'
      */
-    transformSync(var0: (java_awt_geom_Point2D | null)[] | null, var1: java_lang_Integer | number, var2: (java_awt_geom_Point2D | null)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
+    setToRotationSync(var0: java_lang_Double | number): void;
+    /**
+     * @param var0 original type: 'java.awt.geom.Point2D'
+     * @param var1 original type: 'java.awt.geom.Point2D'
+     * @return original return type: 'java.awt.geom.Point2D'
+     */
+    transform(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): Promise<java_awt_geom_Point2D | null>;
+    /**
+     * @param var0 original type: 'java.awt.geom.Point2D'
+     * @param var1 original type: 'java.awt.geom.Point2D'
+     * @return original return type: 'java.awt.geom.Point2D'
+     */
+    transformSync(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): java_awt_geom_Point2D | null;
     /**
      * @param var0 original type: 'double[]'
      * @param var1 original type: 'int'
@@ -347,23 +341,23 @@ export declare class AffineTransformClass extends JavaClass {
      */
     transformSync(var0: (java_lang_Double | number)[] | null, var1: java_lang_Integer | number, var2: (java_lang_Float | number)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
     /**
-     * @param var0 original type: 'float[]'
+     * @param var0 original type: 'java.awt.geom.Point2D[]'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'double[]'
+     * @param var2 original type: 'java.awt.geom.Point2D[]'
      * @param var3 original type: 'int'
      * @param var4 original type: 'int'
      * @return original return type: 'void'
      */
-    transform(var0: (java_lang_Float | number)[] | null, var1: java_lang_Integer | number, var2: (java_lang_Double | number)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): Promise<void>;
+    transform(var0: (java_awt_geom_Point2D | null)[] | null, var1: java_lang_Integer | number, var2: (java_awt_geom_Point2D | null)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): Promise<void>;
     /**
-     * @param var0 original type: 'float[]'
+     * @param var0 original type: 'java.awt.geom.Point2D[]'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'double[]'
+     * @param var2 original type: 'java.awt.geom.Point2D[]'
      * @param var3 original type: 'int'
      * @param var4 original type: 'int'
      * @return original return type: 'void'
      */
-    transformSync(var0: (java_lang_Float | number)[] | null, var1: java_lang_Integer | number, var2: (java_lang_Double | number)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
+    transformSync(var0: (java_awt_geom_Point2D | null)[] | null, var1: java_lang_Integer | number, var2: (java_awt_geom_Point2D | null)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'double[]'
      * @param var1 original type: 'int'
@@ -401,17 +395,23 @@ export declare class AffineTransformClass extends JavaClass {
      */
     transformSync(var0: (java_lang_Float | number)[] | null, var1: java_lang_Integer | number, var2: (java_lang_Float | number)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
     /**
-     * @param var0 original type: 'java.awt.geom.Point2D'
-     * @param var1 original type: 'java.awt.geom.Point2D'
-     * @return original return type: 'java.awt.geom.Point2D'
+     * @param var0 original type: 'float[]'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'double[]'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @return original return type: 'void'
      */
-    transform(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): Promise<java_awt_geom_Point2D | null>;
+    transform(var0: (java_lang_Float | number)[] | null, var1: java_lang_Integer | number, var2: (java_lang_Double | number)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): Promise<void>;
     /**
-     * @param var0 original type: 'java.awt.geom.Point2D'
-     * @param var1 original type: 'java.awt.geom.Point2D'
-     * @return original return type: 'java.awt.geom.Point2D'
+     * @param var0 original type: 'float[]'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'double[]'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @return original return type: 'void'
      */
-    transformSync(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): java_awt_geom_Point2D | null;
+    transformSync(var0: (java_lang_Float | number)[] | null, var1: java_lang_Integer | number, var2: (java_lang_Double | number)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'double[]'
      * @return original return type: 'void'
@@ -422,6 +422,16 @@ export declare class AffineTransformClass extends JavaClass {
      * @return original return type: 'void'
      */
     getMatrixSync(var0: (java_lang_Double | number)[] | null): void;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'void'
+     */
+    quadrantRotate(var0: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'void'
+     */
+    quadrantRotateSync(var0: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'double'
@@ -436,16 +446,6 @@ export declare class AffineTransformClass extends JavaClass {
      * @return original return type: 'void'
      */
     quadrantRotateSync(var0: java_lang_Integer | number, var1: java_lang_Double | number, var2: java_lang_Double | number): void;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'void'
-     */
-    quadrantRotate(var0: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'void'
-     */
-    quadrantRotateSync(var0: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'double'
      * @param var1 original type: 'double'
@@ -477,13 +477,17 @@ export declare class AffineTransformClass extends JavaClass {
      */
     setTransformSync(var0: AffineTransformClass | null): void;
     /**
-     * @return original return type: 'int'
+     * @param var0 original type: 'java.awt.geom.Point2D'
+     * @param var1 original type: 'java.awt.geom.Point2D'
+     * @return original return type: 'java.awt.geom.Point2D'
      */
-    hashCode(): Promise<number>;
+    inverseTransform(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): Promise<java_awt_geom_Point2D | null>;
     /**
-     * @return original return type: 'int'
+     * @param var0 original type: 'java.awt.geom.Point2D'
+     * @param var1 original type: 'java.awt.geom.Point2D'
+     * @return original return type: 'java.awt.geom.Point2D'
      */
-    hashCodeSync(): number;
+    inverseTransformSync(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): java_awt_geom_Point2D | null;
     /**
      * @param var0 original type: 'double[]'
      * @param var1 original type: 'int'
@@ -503,17 +507,13 @@ export declare class AffineTransformClass extends JavaClass {
      */
     inverseTransformSync(var0: (java_lang_Double | number)[] | null, var1: java_lang_Integer | number, var2: (java_lang_Double | number)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
     /**
-     * @param var0 original type: 'java.awt.geom.Point2D'
-     * @param var1 original type: 'java.awt.geom.Point2D'
-     * @return original return type: 'java.awt.geom.Point2D'
+     * @return original return type: 'int'
      */
-    inverseTransform(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): Promise<java_awt_geom_Point2D | null>;
+    hashCode(): Promise<number>;
     /**
-     * @param var0 original type: 'java.awt.geom.Point2D'
-     * @param var1 original type: 'java.awt.geom.Point2D'
-     * @return original return type: 'java.awt.geom.Point2D'
+     * @return original return type: 'int'
      */
-    inverseTransformSync(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): java_awt_geom_Point2D | null;
+    hashCodeSync(): number;
     /**
      * @param var0 original type: 'double'
      * @param var1 original type: 'double'
@@ -572,6 +572,16 @@ export declare class AffineTransformClass extends JavaClass {
     invertSync(): void;
     /**
      * @param var0 original type: 'int'
+     * @return original return type: 'java.awt.geom.AffineTransform'
+     */
+    static getQuadrantRotateInstance(var0: java_lang_Integer | number): Promise<AffineTransform | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.awt.geom.AffineTransform'
+     */
+    static getQuadrantRotateInstanceSync(var0: java_lang_Integer | number): AffineTransform | null;
+    /**
+     * @param var0 original type: 'int'
      * @param var1 original type: 'double'
      * @param var2 original type: 'double'
      * @return original return type: 'java.awt.geom.AffineTransform'
@@ -584,16 +594,6 @@ export declare class AffineTransformClass extends JavaClass {
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
     static getQuadrantRotateInstanceSync(var0: java_lang_Integer | number, var1: java_lang_Double | number, var2: java_lang_Double | number): AffineTransform | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.awt.geom.AffineTransform'
-     */
-    static getQuadrantRotateInstance(var0: java_lang_Integer | number): Promise<AffineTransform | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.awt.geom.AffineTransform'
-     */
-    static getQuadrantRotateInstanceSync(var0: java_lang_Integer | number): AffineTransform | null;
     /**
      * @return original return type: 'boolean'
      */
@@ -727,6 +727,18 @@ export declare class AffineTransformClass extends JavaClass {
      */
     static getShearInstanceSync(var0: java_lang_Double | number, var1: java_lang_Double | number): AffineTransform | null;
     /**
+     * @param var0 original type: 'java.awt.geom.Point2D'
+     * @param var1 original type: 'java.awt.geom.Point2D'
+     * @return original return type: 'java.awt.geom.Point2D'
+     */
+    deltaTransform(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): Promise<java_awt_geom_Point2D | null>;
+    /**
+     * @param var0 original type: 'java.awt.geom.Point2D'
+     * @param var1 original type: 'java.awt.geom.Point2D'
+     * @return original return type: 'java.awt.geom.Point2D'
+     */
+    deltaTransformSync(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): java_awt_geom_Point2D | null;
+    /**
      * @param var0 original type: 'double[]'
      * @param var1 original type: 'int'
      * @param var2 original type: 'double[]'
@@ -744,18 +756,6 @@ export declare class AffineTransformClass extends JavaClass {
      * @return original return type: 'void'
      */
     deltaTransformSync(var0: (java_lang_Double | number)[] | null, var1: java_lang_Integer | number, var2: (java_lang_Double | number)[] | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
-    /**
-     * @param var0 original type: 'java.awt.geom.Point2D'
-     * @param var1 original type: 'java.awt.geom.Point2D'
-     * @return original return type: 'java.awt.geom.Point2D'
-     */
-    deltaTransform(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): Promise<java_awt_geom_Point2D | null>;
-    /**
-     * @param var0 original type: 'java.awt.geom.Point2D'
-     * @param var1 original type: 'java.awt.geom.Point2D'
-     * @return original return type: 'java.awt.geom.Point2D'
-     */
-    deltaTransformSync(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): java_awt_geom_Point2D | null;
     /**
      * Original type: 'int'
      */
@@ -797,6 +797,15 @@ export declare class AffineTransformClass extends JavaClass {
      */
     static readonly TYPE_GENERAL_TRANSFORM: java_lang_Integer | number;
     /**
+     * @param var0 original type: 'java.awt.geom.AffineTransform'
+     */
+    constructor(var0: AffineTransformClass | null);
+    /**
+     * @param var0 original type: 'java.awt.geom.AffineTransform'
+     * @return original return type: 'java.awt.geom.AffineTransform'
+     */
+    static newInstanceAsync(var0: AffineTransformClass | null): Promise<AffineTransform>;
+    /**
      * @param var0 original type: 'float'
      * @param var1 original type: 'float'
      * @param var2 original type: 'float'
@@ -815,6 +824,11 @@ export declare class AffineTransformClass extends JavaClass {
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
     static newInstanceAsync(var0: java_lang_Float | number, var1: java_lang_Float | number, var2: java_lang_Float | number, var3: java_lang_Float | number, var4: java_lang_Float | number, var5: java_lang_Float | number): Promise<AffineTransform>;
+    constructor();
+    /**
+     * @return original return type: 'java.awt.geom.AffineTransform'
+     */
+    static newInstanceAsync(): Promise<AffineTransform>;
     /**
      * @param var0 original type: 'float[]'
      */
@@ -852,20 +866,6 @@ export declare class AffineTransformClass extends JavaClass {
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
     static newInstanceAsync(var0: (java_lang_Double | number)[] | null): Promise<AffineTransform>;
-    constructor();
-    /**
-     * @return original return type: 'java.awt.geom.AffineTransform'
-     */
-    static newInstanceAsync(): Promise<AffineTransform>;
-    /**
-     * @param var0 original type: 'java.awt.geom.AffineTransform'
-     */
-    constructor(var0: AffineTransformClass | null);
-    /**
-     * @param var0 original type: 'java.awt.geom.AffineTransform'
-     * @return original return type: 'java.awt.geom.AffineTransform'
-     */
-    static newInstanceAsync(var0: AffineTransformClass | null): Promise<AffineTransform>;
 }
 declare const AffineTransform_base: typeof AffineTransformClass;
 /**

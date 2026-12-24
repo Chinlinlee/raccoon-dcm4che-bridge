@@ -4,7 +4,6 @@ import { Long as java_lang_Long } from "./../../lang/Long";
 import { Integer as java_lang_Integer } from "./../../lang/Integer";
 import { Boolean as java_lang_Boolean } from "./../../lang/Boolean";
 import { Pattern as java_util_regex_Pattern } from "./Pattern";
-import { Map as java_util_Map } from "./../Map";
 import { Function as java_util_function_Function, FunctionInterface as java_util_function_FunctionInterface } from "./../function/Function";
 import { MatchResult as java_util_regex_MatchResult } from "./MatchResult";
 import { Stream as java_util_stream_Stream } from "./../stream/Stream";
@@ -43,16 +42,6 @@ export declare class MatcherClass extends JavaClass {
     hasTransparentBoundsSync(): boolean;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -71,6 +60,16 @@ export declare class MatcherClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'java.util.regex.Matcher'
@@ -97,14 +96,6 @@ export declare class MatcherClass extends JavaClass {
      * @return original return type: 'java.util.regex.Pattern'
      */
     patternSync(): java_util_regex_Pattern | null;
-    /**
-     * @return original return type: 'java.util.Map'
-     */
-    namedGroups(): Promise<java_util_Map | null>;
-    /**
-     * @return original return type: 'java.util.Map'
-     */
-    namedGroupsSync(): java_util_Map | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
@@ -178,14 +169,6 @@ export declare class MatcherClass extends JavaClass {
      */
     toMatchResultSync(): java_util_regex_MatchResult | null;
     /**
-     * @return original return type: 'boolean'
-     */
-    hasMatch(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasMatchSync(): boolean;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
      */
@@ -222,24 +205,6 @@ export declare class MatcherClass extends JavaClass {
      */
     hashCodeSync(): number;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    end(var0: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    endSync(var0: java_lang_Integer | number): number;
-    /**
-     * @return original return type: 'int'
-     */
-    end(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    endSync(): number;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'int'
      */
@@ -249,6 +214,24 @@ export declare class MatcherClass extends JavaClass {
      * @return original return type: 'int'
      */
     endSync(var0: string | null): number;
+    /**
+     * @return original return type: 'int'
+     */
+    end(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    endSync(): number;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    end(var0: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    endSync(var0: java_lang_Integer | number): number;
     /**
      * @return original return type: 'java.util.stream.Stream'
      */
@@ -286,15 +269,13 @@ export declare class MatcherClass extends JavaClass {
      */
     groupSync(var0: string | null): string | null;
     /**
-     * @param var0 original type: 'int'
      * @return original return type: 'int'
      */
-    start(var0: java_lang_Integer | number): Promise<number>;
+    start(): Promise<number>;
     /**
-     * @param var0 original type: 'int'
      * @return original return type: 'int'
      */
-    startSync(var0: java_lang_Integer | number): number;
+    startSync(): number;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'int'
@@ -306,13 +287,15 @@ export declare class MatcherClass extends JavaClass {
      */
     startSync(var0: string | null): number;
     /**
+     * @param var0 original type: 'int'
      * @return original return type: 'int'
      */
-    start(): Promise<number>;
+    start(var0: java_lang_Integer | number): Promise<number>;
     /**
+     * @param var0 original type: 'int'
      * @return original return type: 'int'
      */
-    startSync(): number;
+    startSync(var0: java_lang_Integer | number): number;
     /**
      * @return original return type: 'int'
      */
@@ -362,16 +345,6 @@ export declare class MatcherClass extends JavaClass {
      */
     appendReplacementSync(var0: java_lang_StringBuilder | null, var1: string | null): Matcher | null;
     /**
-     * @param var0 original type: 'java.lang.StringBuffer'
-     * @return original return type: 'java.lang.StringBuffer'
-     */
-    appendTail(var0: java_lang_StringBuffer | null): Promise<java_lang_StringBuffer | null>;
-    /**
-     * @param var0 original type: 'java.lang.StringBuffer'
-     * @return original return type: 'java.lang.StringBuffer'
-     */
-    appendTailSync(var0: java_lang_StringBuffer | null): java_lang_StringBuffer | null;
-    /**
      * @param var0 original type: 'java.lang.StringBuilder'
      * @return original return type: 'java.lang.StringBuilder'
      */
@@ -381,6 +354,16 @@ export declare class MatcherClass extends JavaClass {
      * @return original return type: 'java.lang.StringBuilder'
      */
     appendTailSync(var0: java_lang_StringBuilder | null): java_lang_StringBuilder | null;
+    /**
+     * @param var0 original type: 'java.lang.StringBuffer'
+     * @return original return type: 'java.lang.StringBuffer'
+     */
+    appendTail(var0: java_lang_StringBuffer | null): Promise<java_lang_StringBuffer | null>;
+    /**
+     * @param var0 original type: 'java.lang.StringBuffer'
+     * @return original return type: 'java.lang.StringBuffer'
+     */
+    appendTailSync(var0: java_lang_StringBuffer | null): java_lang_StringBuffer | null;
     /**
      * @return original return type: 'int'
      */
@@ -400,6 +383,14 @@ export declare class MatcherClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
+     * @return original return type: 'java.util.regex.Matcher'
+     */
+    reset(): Promise<Matcher | null>;
+    /**
+     * @return original return type: 'java.util.regex.Matcher'
+     */
+    resetSync(): Matcher | null;
+    /**
      * @param var0 original type: 'java.lang.CharSequence'
      * @return original return type: 'java.util.regex.Matcher'
      */
@@ -409,14 +400,6 @@ export declare class MatcherClass extends JavaClass {
      * @return original return type: 'java.util.regex.Matcher'
      */
     resetSync(var0: java_lang_CharSequence | JavaInterfaceProxy<java_lang_CharSequenceInterface> | null): Matcher | null;
-    /**
-     * @return original return type: 'java.util.regex.Matcher'
-     */
-    reset(): Promise<Matcher | null>;
-    /**
-     * @return original return type: 'java.util.regex.Matcher'
-     */
-    resetSync(): Matcher | null;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'

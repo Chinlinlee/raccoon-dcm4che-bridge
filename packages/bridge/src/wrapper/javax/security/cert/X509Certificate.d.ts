@@ -39,16 +39,6 @@ export declare class X509CertificateClass extends JavaClass {
     getSerialNumberSync(): java_math_BigInteger | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -67,6 +57,16 @@ export declare class X509CertificateClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.security.Principal'
      */
@@ -206,16 +206,6 @@ export declare class X509CertificateClass extends JavaClass {
      */
     getNotAfterSync(): java_util_Date | null;
     /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'javax.security.cert.X509Certificate'
-     */
-    static getInstance(var0: Buffer | null): Promise<X509Certificate | null>;
-    /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'javax.security.cert.X509Certificate'
-     */
-    static getInstanceSync(var0: Buffer | null): X509Certificate | null;
-    /**
      * @param var0 original type: 'java.io.InputStream'
      * @return original return type: 'javax.security.cert.X509Certificate'
      */
@@ -225,6 +215,16 @@ export declare class X509CertificateClass extends JavaClass {
      * @return original return type: 'javax.security.cert.X509Certificate'
      */
     static getInstanceSync(var0: java_io_InputStream | null): X509Certificate | null;
+    /**
+     * @param var0 original type: 'byte[]'
+     * @return original return type: 'javax.security.cert.X509Certificate'
+     */
+    static getInstance(var0: Buffer | null): Promise<X509Certificate | null>;
+    /**
+     * @param var0 original type: 'byte[]'
+     * @return original return type: 'javax.security.cert.X509Certificate'
+     */
+    static getInstanceSync(var0: Buffer | null): X509Certificate | null;
     /**
      * @return original return type: 'java.lang.String'
      */

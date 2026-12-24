@@ -4,6 +4,7 @@ import { Long as java_lang_Long } from "./../../../../java/lang/Long";
 import { Integer as java_lang_Integer } from "./../../../../java/lang/Integer";
 import { Optional as java_util_Optional } from "./../../../../java/util/Optional";
 import { OptionalDouble as java_util_OptionalDouble } from "./../../../../java/util/OptionalDouble";
+import { Double as java_lang_Double } from "./../../../../java/lang/Double";
 import { Attributes as org_dcm4che3_data_Attributes } from "./../../data/Attributes";
 /**
  * This class just defines types, you should import {@link ModalityLutModule} instead of this.
@@ -19,16 +20,6 @@ export declare class ModalityLutModuleClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -49,6 +40,16 @@ export declare class ModalityLutModuleClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.util.Optional'
      */
@@ -74,6 +75,16 @@ export declare class ModalityLutModuleClass extends JavaClass {
      */
     notifyAllSync(): void;
     /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
+     */
+    withOverlayBitMask(var0: java_lang_Integer | number): Promise<ModalityLutModule | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
+     */
+    withOverlayBitMaskSync(var0: java_lang_Integer | number): ModalityLutModule | null;
+    /**
      * @return original return type: 'java.util.Optional'
      */
     getLutExplanation(): Promise<java_util_Optional | null>;
@@ -97,6 +108,36 @@ export declare class ModalityLutModuleClass extends JavaClass {
      * @return original return type: 'java.util.Optional'
      */
     getLutTypeSync(): java_util_Optional | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isOverlayBitMaskApplied(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isOverlayBitMaskAppliedSync(): boolean;
+    /**
+     * @param var0 original type: 'java.lang.Double'
+     * @param var1 original type: 'java.lang.Double'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
+     */
+    static getResetInstance(var0: java_lang_Double | number | null, var1: java_lang_Double | number | null, var2: string | null): Promise<ModalityLutModule | null>;
+    /**
+     * @param var0 original type: 'java.lang.Double'
+     * @param var1 original type: 'java.lang.Double'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
+     */
+    static getResetInstanceSync(var0: java_lang_Double | number | null, var1: java_lang_Double | number | null, var2: string | null): ModalityLutModule | null;
+    /**
+     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
+     */
+    static getResetInstance(): Promise<ModalityLutModule | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
+     */
+    static getResetInstanceSync(): ModalityLutModule | null;
     /**
      * @return original return type: 'int'
      */
@@ -124,6 +165,14 @@ export declare class ModalityLutModuleClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
+     * @return original return type: 'boolean'
+     */
+    isReset(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isResetSync(): boolean;
+    /**
      * @return original return type: 'java.util.Optional'
      */
     getLut(): Promise<java_util_Optional | null>;
@@ -140,40 +189,6 @@ export declare class ModalityLutModuleClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
      */
     static newInstanceAsync(var0: org_dcm4che3_data_Attributes | null): Promise<ModalityLutModule>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
-     */
-    withOverlayBitMask(var0: java_lang_Integer | number): Promise<ModalityLutModule | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
-     */
-    withOverlayBitMaskSync(var0: java_lang_Integer | number): ModalityLutModule | null;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isOverlayBitMaskApplied(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isOverlayBitMaskAppliedSync(): boolean;
-    /**
-     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
-     */
-    static getResetInstance(): Promise<ModalityLutModule | null>;
-    /**
-     * @return original return type: 'org.dcm4che3.img.lut.ModalityLutModule'
-     */
-    static getResetInstanceSync(): ModalityLutModule | null;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isReset(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isResetSync(): boolean;
 }
 declare const ModalityLutModule_base: typeof ModalityLutModuleClass;
 /**

@@ -21,16 +21,6 @@ export declare class EventQueueClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -49,6 +39,16 @@ export declare class EventQueueClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.awt.AWTEvent'
      */
@@ -74,14 +74,6 @@ export declare class EventQueueClass extends JavaClass {
      */
     notifyAllSync(): void;
     /**
-     * @return original return type: 'java.awt.AWTEvent'
-     */
-    peekEvent(): Promise<java_awt_AWTEvent | null>;
-    /**
-     * @return original return type: 'java.awt.AWTEvent'
-     */
-    peekEventSync(): java_awt_AWTEvent | null;
-    /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.awt.AWTEvent'
      */
@@ -92,15 +84,13 @@ export declare class EventQueueClass extends JavaClass {
      */
     peekEventSync(var0: java_lang_Integer | number): java_awt_AWTEvent | null;
     /**
-     * @param var0 original type: 'java.awt.EventQueue'
-     * @return original return type: 'void'
+     * @return original return type: 'java.awt.AWTEvent'
      */
-    push(var0: EventQueueClass | null): Promise<void>;
+    peekEvent(): Promise<java_awt_AWTEvent | null>;
     /**
-     * @param var0 original type: 'java.awt.EventQueue'
-     * @return original return type: 'void'
+     * @return original return type: 'java.awt.AWTEvent'
      */
-    pushSync(var0: EventQueueClass | null): void;
+    peekEventSync(): java_awt_AWTEvent | null;
     /**
      * @return original return type: 'boolean'
      */
@@ -129,6 +119,16 @@ export declare class EventQueueClass extends JavaClass {
      * @return original return type: 'void'
      */
     static invokeLaterSync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null): void;
+    /**
+     * @param var0 original type: 'java.awt.EventQueue'
+     * @return original return type: 'void'
+     */
+    push(var0: EventQueueClass | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.awt.EventQueue'
+     * @return original return type: 'void'
+     */
+    pushSync(var0: EventQueueClass | null): void;
     /**
      * @return original return type: 'void'
      */

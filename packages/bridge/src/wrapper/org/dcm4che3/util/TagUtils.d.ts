@@ -28,16 +28,6 @@ export declare class TagUtilsClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -56,6 +46,16 @@ export declare class TagUtilsClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'void'
      */
@@ -208,22 +208,22 @@ export declare class TagUtilsClass extends JavaClass {
      * @param var0 original type: 'int'
      * @return original return type: 'int'
      */
-    static groupNumber(var0: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    static groupNumberSync(var0: java_lang_Integer | number): number;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
     static groupLengthTagOf(var0: java_lang_Integer | number): Promise<number>;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'int'
      */
     static groupLengthTagOfSync(var0: java_lang_Integer | number): number;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    static groupNumber(var0: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    static groupNumberSync(var0: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'int[]'
      * @return original return type: 'java.lang.String[]'
@@ -278,22 +278,22 @@ export declare class TagUtilsClass extends JavaClass {
      * @param var0 original type: 'int'
      * @return original return type: 'boolean'
      */
-    static isItem(var0: java_lang_Integer | number): Promise<boolean>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    static isItemSync(var0: java_lang_Integer | number): boolean;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'boolean'
-     */
     static isPrivateTag(var0: java_lang_Integer | number): Promise<boolean>;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'boolean'
      */
     static isPrivateTagSync(var0: java_lang_Integer | number): boolean;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    static isItem(var0: java_lang_Integer | number): Promise<boolean>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    static isItemSync(var0: java_lang_Integer | number): boolean;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.lang.String'

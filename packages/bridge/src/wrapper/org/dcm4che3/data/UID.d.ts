@@ -18,16 +18,6 @@ export declare class UIDClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -46,6 +36,16 @@ export declare class UIDClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
@@ -156,6 +156,10 @@ export declare class UIDClass extends JavaClass {
      * Original type: 'java.lang.String'
      */
     static readonly ThermographyImageStorage: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly EnhancedCTImageStorageForProcessing: string | null;
     /**
      * Original type: 'java.lang.String'
      */
@@ -560,6 +564,10 @@ export declare class UIDClass extends JavaClass {
      * Original type: 'java.lang.String'
      */
     static readonly HardcopyColorImageStorage: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly CTImageStorageForProcessing: string | null;
     /**
      * Original type: 'java.lang.String'
      */
@@ -2184,6 +2192,10 @@ export declare class UIDClass extends JavaClass {
      * Original type: 'java.lang.String'
      */
     static readonly EncapsulatedPDFStorage: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly LegacyConvertedEnhancedCTImageStorageForProcessing: string | null;
     /**
      * Original type: 'java.lang.String'
      */

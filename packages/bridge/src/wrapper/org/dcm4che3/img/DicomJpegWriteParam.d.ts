@@ -40,16 +40,6 @@ export declare class DicomJpegWriteParamClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -68,6 +58,16 @@ export declare class DicomJpegWriteParamClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'int'
      */
@@ -185,11 +185,11 @@ export declare class DicomJpegWriteParamClass extends JavaClass {
     /**
      * @return original return type: 'int'
      */
-    getCompressionQuality(): Promise<number>;
+    getPrediction(): Promise<number>;
     /**
      * @return original return type: 'int'
      */
-    getCompressionQualitySync(): number;
+    getPredictionSync(): number;
     /**
      * @return original return type: 'boolean'
      */
@@ -201,11 +201,11 @@ export declare class DicomJpegWriteParamClass extends JavaClass {
     /**
      * @return original return type: 'int'
      */
-    getPrediction(): Promise<number>;
+    getCompressionQuality(): Promise<number>;
     /**
      * @return original return type: 'int'
      */
-    getPredictionSync(): number;
+    getCompressionQualitySync(): number;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'

@@ -35,6 +35,20 @@ import { VR$Holder as org_dcm4che3_data_VR$Holder } from "./VR$Holder";
  */
 export declare class AttributesClass extends JavaClass {
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Sequence'
+     */
+    ensureSequence(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<org_dcm4che3_data_Sequence | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Sequence'
+     */
+    ensureSequenceSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): org_dcm4che3_data_Sequence | null;
+    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'org.dcm4che3.data.Sequence'
@@ -49,17 +63,17 @@ export declare class AttributesClass extends JavaClass {
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Sequence'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @return original return type: 'long[]'
      */
-    ensureSequence(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<org_dcm4che3_data_Sequence | null>;
+    getLongs(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<(number)[] | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Sequence'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @return original return type: 'long[]'
      */
-    ensureSequenceSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): org_dcm4che3_data_Sequence | null;
+    getLongsSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): (number)[] | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'long[]'
@@ -84,32 +98,6 @@ export declare class AttributesClass extends JavaClass {
     getLongsSync(var0: string | null, var1: java_lang_Integer | number): (number)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @return original return type: 'long[]'
-     */
-    getLongs(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<(number)[] | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @return original return type: 'long[]'
-     */
-    getLongsSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): (number)[] | null;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'int[]'
-     * @return original return type: 'void'
-     */
-    replaceSelected(var0: AttributesClass | null, var1: (java_lang_Integer | number)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'int[]'
-     * @return original return type: 'void'
-     */
-    replaceSelectedSync(var0: AttributesClass | null, var1: (java_lang_Integer | number)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.util.Date'
      * @param var2 original type: 'java.lang.String'
      * @param var3 original type: 'java.lang.String'
@@ -126,6 +114,18 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     addOriginalAttributesSync(var0: string | null, var1: java_util_Date | null, var2: string | null, var3: string | null, var4: AttributesClass | null): Attributes | null;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'int[]'
+     * @return original return type: 'void'
+     */
+    replaceSelected(var0: AttributesClass | null, var1: (java_lang_Integer | number)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'int[]'
+     * @return original return type: 'void'
+     */
+    replaceSelectedSync(var0: AttributesClass | null, var1: (java_lang_Integer | number)[] | null): void;
     /**
      * @param var0 original type: 'java.util.Map'
      * @return original return type: 'void'
@@ -171,16 +171,6 @@ export declare class AttributesClass extends JavaClass {
      */
     toStringBuilderSync(var0: java_lang_StringBuilder | null): java_lang_StringBuilder | null;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    containsValue(var0: java_lang_Integer | number): Promise<boolean>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    containsValueSync(var0: java_lang_Integer | number): boolean;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @return original return type: 'boolean'
@@ -192,6 +182,16 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     containsValueSync(var0: string | null, var1: java_lang_Integer | number): boolean;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    containsValue(var0: java_lang_Integer | number): Promise<boolean>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    containsValueSync(var0: java_lang_Integer | number): boolean;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.lang.String'
@@ -239,14 +239,6 @@ export declare class AttributesClass extends JavaClass {
      */
     getPropertiesSync(): java_util_Map | null;
     /**
-     * @return original return type: 'long'
-     */
-    getItemPosition(): Promise<number>;
-    /**
-     * @return original return type: 'long'
-     */
-    getItemPositionSync(): number;
-    /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'int[]'
      * @return original return type: 'boolean'
@@ -274,6 +266,14 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     addNotSelectedSync(var0: AttributesClass | null, var1: (java_lang_Integer | number)[] | null, var2: java_lang_Integer | number, var3: java_lang_Integer | number): boolean;
+    /**
+     * @return original return type: 'long'
+     */
+    getItemPosition(): Promise<number>;
+    /**
+     * @return original return type: 'long'
+     */
+    getItemPositionSync(): number;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'int[]'
@@ -343,20 +343,6 @@ export declare class AttributesClass extends JavaClass {
      */
     acceptSync(var0: org_dcm4che3_data_Attributes$Visitor | JavaInterfaceProxy<org_dcm4che3_data_Attributes$VisitorInterface> | null, var1: java_lang_Boolean | boolean): boolean;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'int[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setInt(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_lang_Integer | number)[] | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'int[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setIntSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_lang_Integer | number)[] | null): BasicOrJavaType | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
@@ -373,6 +359,20 @@ export declare class AttributesClass extends JavaClass {
      */
     setIntSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: (java_lang_Integer | number)[] | null): BasicOrJavaType | null;
     /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'int[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setInt(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_lang_Integer | number)[] | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'int[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setIntSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_lang_Integer | number)[] | null): BasicOrJavaType | null;
+    /**
      * @return original return type: 'int[]'
      */
     tags(): Promise<(number)[] | null>;
@@ -381,19 +381,51 @@ export declare class AttributesClass extends JavaClass {
      */
     tagsSync(): (number)[] | null;
     /**
-     * @param var0 original type: 'int'
+     * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
      * @return original return type: 'int'
      */
-    getInt(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<number>;
+    getInt(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): Promise<number>;
     /**
-     * @param var0 original type: 'int'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getIntSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): number;
+    /**
+     * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
      * @return original return type: 'int'
      */
-    getIntSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): number;
+    getInt(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getIntSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): number;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getInt(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getIntSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
@@ -425,51 +457,19 @@ export declare class AttributesClass extends JavaClass {
      */
     getIntSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_lang_Integer | number): number;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getInt(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getIntSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): number;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getInt(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getIntSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): number;
-    /**
-     * @param var0 original type: 'java.lang.String'
+     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
      * @return original return type: 'int'
      */
-    getInt(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<number>;
+    getInt(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<number>;
     /**
-     * @param var0 original type: 'java.lang.String'
+     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
      * @return original return type: 'int'
      */
-    getIntSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): number;
+    getIntSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'org.dcm4che3.io.DicomOutputStream'
      * @return original return type: 'void'
@@ -496,66 +496,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     testUpdateNotSelectedSync(var0: org_dcm4che3_data_Attributes$UpdatePolicy | null, var1: AttributesClass | null, var2: AttributesClass | null, var3: (java_lang_Integer | number)[] | null): boolean;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.Object'
-     */
-    setString(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: string | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.Object'
-     */
-    setStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: string | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'java.lang.String[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setString(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (string | null)[] | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'java.lang.String[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setStringSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (string | null)[] | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.Object'
-     */
-    setString(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: string | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.Object'
-     */
-    setStringSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: string | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'java.lang.String[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setString(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: (string | null)[] | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'java.lang.String[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: (string | null)[] | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'boolean'
@@ -589,17 +529,17 @@ export declare class AttributesClass extends JavaClass {
      */
     getNestedDatasetSync(var0: java_lang_Integer | number): Attributes | null;
     /**
-     * @param var0 original type: 'java.lang.String'
+     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
-    getNestedDataset(var0: string | null, var1: java_lang_Integer | number): Promise<Attributes | null>;
+    getNestedDataset(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<Attributes | null>;
     /**
-     * @param var0 original type: 'java.lang.String'
+     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
-    getNestedDatasetSync(var0: string | null, var1: java_lang_Integer | number): Attributes | null;
+    getNestedDatasetSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Attributes | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -625,6 +565,18 @@ export declare class AttributesClass extends JavaClass {
      */
     getNestedDatasetSync(var0: (org_dcm4che3_data_ItemPointer | null)[] | null): Attributes | null;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    getNestedDataset(var0: string | null, var1: java_lang_Integer | number): Promise<Attributes | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    getNestedDatasetSync(var0: string | null, var1: java_lang_Integer | number): Attributes | null;
+    /**
      * @param var0 original type: 'java.util.List'
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
@@ -636,16 +588,64 @@ export declare class AttributesClass extends JavaClass {
     getNestedDatasetSync(var0: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null): Attributes | null;
     /**
      * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.Object'
      */
-    getNestedDataset(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<Attributes | null>;
+    setString(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: string | null): Promise<BasicOrJavaType | null>;
     /**
      * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.Object'
      */
-    getNestedDatasetSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Attributes | null;
+    setStringSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: string | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setString(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: (string | null)[] | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: (string | null)[] | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setString(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (string | null)[] | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setStringSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (string | null)[] | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.Object'
+     */
+    setString(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: string | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.Object'
+     */
+    setStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: string | null): BasicOrJavaType | null;
     /**
      * @return original return type: 'int'
      */
@@ -694,16 +694,6 @@ export declare class AttributesClass extends JavaClass {
     setReadOnlySync(): void;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -723,6 +713,28 @@ export declare class AttributesClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @return original return type: 'java.lang.Object'
+     */
+    setNull(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @return original return type: 'java.lang.Object'
+     */
+    setNullSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null): BasicOrJavaType | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
@@ -736,18 +748,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     setNullSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @return original return type: 'java.lang.Object'
-     */
-    setNull(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @return original return type: 'java.lang.Object'
-     */
-    setNullSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -771,6 +771,16 @@ export declare class AttributesClass extends JavaClass {
      */
     getSafeBytesSync(var0: java_lang_Integer | number): Buffer | null;
     /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.VR'
+     */
+    getVR(var0: java_lang_Integer | number): Promise<org_dcm4che3_data_VR | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.VR'
+     */
+    getVRSync(var0: java_lang_Integer | number): org_dcm4che3_data_VR | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @return original return type: 'org.dcm4che3.data.VR'
@@ -784,16 +794,6 @@ export declare class AttributesClass extends JavaClass {
     getVRSync(var0: string | null, var1: java_lang_Integer | number): org_dcm4che3_data_VR | null;
     /**
      * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.VR'
-     */
-    getVR(var0: java_lang_Integer | number): Promise<org_dcm4che3_data_VR | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.VR'
-     */
-    getVRSync(var0: java_lang_Integer | number): org_dcm4che3_data_VR | null;
-    /**
-     * @param var0 original type: 'int'
      * @return original return type: 'double[]'
      */
     getDoubles(var0: java_lang_Integer | number): Promise<(number)[] | null>;
@@ -802,6 +802,18 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'double[]'
      */
     getDoublesSync(var0: java_lang_Integer | number): (number)[] | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'double[]'
+     */
+    getDoubles(var0: string | null, var1: java_lang_Integer | number): Promise<(number)[] | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'double[]'
+     */
+    getDoublesSync(var0: string | null, var1: java_lang_Integer | number): (number)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -816,18 +828,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'double[]'
      */
     getDoublesSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): (number)[] | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @return original return type: 'double[]'
-     */
-    getDoubles(var0: string | null, var1: java_lang_Integer | number): Promise<(number)[] | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @return original return type: 'double[]'
-     */
-    getDoublesSync(var0: string | null, var1: java_lang_Integer | number): (number)[] | null;
     /**
      * @return original return type: 'java.time.ZoneId'
      */
@@ -886,112 +886,84 @@ export declare class AttributesClass extends JavaClass {
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @return original return type: 'int[]'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
      */
-    getInts(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<(number)[] | null>;
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @return original return type: 'int[]'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
      */
-    getIntsSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): (number)[] | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @return original return type: 'int[]'
-     */
-    getInts(var0: string | null, var1: java_lang_Integer | number): Promise<(number)[] | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @return original return type: 'int[]'
-     */
-    getIntsSync(var0: string | null, var1: java_lang_Integer | number): (number)[] | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int[]'
-     */
-    getInts(var0: java_lang_Integer | number): Promise<(number)[] | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int[]'
-     */
-    getIntsSync(var0: java_lang_Integer | number): (number)[] | null;
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'java.util.Date'
      * @return original return type: 'java.util.Date'
      */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_util_Date | null): Promise<java_util_Date | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'java.util.Date'
      * @return original return type: 'java.util.Date'
      */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_util_Date | null): java_util_Date | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'java.util.Date'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'java.util.Date'
+     * @param var5 original type: 'org.dcm4che3.data.DatePrecision'
      * @return original return type: 'java.util.Date'
      */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_util_Date | null): Promise<java_util_Date | null>;
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_util_Date | null, var5: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'java.util.Date'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'java.util.Date'
+     * @param var5 original type: 'org.dcm4che3.data.DatePrecision'
      * @return original return type: 'java.util.Date'
      */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_util_Date | null): java_util_Date | null;
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_util_Date | null, var5: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var0 original type: 'long'
      * @return original return type: 'java.util.Date'
      */
-    getDate(var0: java_lang_Integer | number, var1: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    getDate(var0: java_lang_Long | bigint | number): Promise<java_util_Date | null>;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var0 original type: 'long'
      * @return original return type: 'java.util.Date'
      */
-    getDateSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<java_util_Date | null>;
+    getDateSync(var0: java_lang_Long | bigint | number): java_util_Date | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'int'
      * @return original return type: 'java.util.Date'
      */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): java_util_Date | null;
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): Promise<java_util_Date | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'java.util.Date'
-     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'int'
      * @return original return type: 'java.util.Date'
      */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: java_util_Date | null, var3: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.util.Date'
-     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: java_util_Date | null, var3: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): java_util_Date | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -1028,152 +1000,16 @@ export declare class AttributesClass extends JavaClass {
     getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_util_Date | null): java_util_Date | null;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var1 original type: 'long'
      * @return original return type: 'java.util.Date'
      */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    getDate(var0: string | null, var1: java_lang_Long | bigint | number): Promise<java_util_Date | null>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var1 original type: 'long'
      * @return original return type: 'java.util.Date'
      */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): java_util_Date | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_util_Date | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'java.util.Date'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Integer | number, var1: java_util_Date | null, var2: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'java.util.Date'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Integer | number, var1: java_util_Date | null, var2: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'java.util.Date'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Integer | number, var1: java_util_Date | null): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'java.util.Date'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Integer | number, var1: java_util_Date | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Integer | number): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Integer | number): java_util_Date | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: string | null, var1: java_lang_Integer | number): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number): java_util_Date | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.util.Date'
-     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_util_Date | null, var3: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.util.Date'
-     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_util_Date | null, var3: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.util.Date'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_util_Date | null): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.util.Date'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_util_Date | null): java_util_Date | null;
+    getDateSync(var0: string | null, var1: java_lang_Long | bigint | number): java_util_Date | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'long'
@@ -1188,44 +1024,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'java.util.Date'
      */
     getDateSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: string | null, var1: java_lang_Long | bigint | number): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: string | null, var1: java_lang_Long | bigint | number): java_util_Date | null;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.util.Date'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Long | bigint | number, var1: java_util_Date | null, var2: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.util.Date'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Long | bigint | number, var1: java_util_Date | null, var2: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.util.Date'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Long | bigint | number, var1: java_util_Date | null): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.util.Date'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Long | bigint | number, var1: java_util_Date | null): java_util_Date | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'long'
@@ -1257,6 +1055,176 @@ export declare class AttributesClass extends JavaClass {
      */
     getDateSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: java_util_Date | null, var3: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
     /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.util.Date'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Long | bigint | number, var1: java_util_Date | null, var2: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.util.Date'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Long | bigint | number, var1: java_util_Date | null, var2: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.util.Date'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Long | bigint | number, var1: java_util_Date | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.util.Date'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Long | bigint | number, var1: java_util_Date | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_util_Date | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.util.Date'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_util_Date | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.util.Date'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_util_Date | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.util.Date'
+     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_util_Date | null, var3: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.util.Date'
+     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_util_Date | null, var3: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: string | null, var1: java_lang_Integer | number): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: string | null, var1: java_lang_Integer | number): java_util_Date | null;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Integer | number): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Integer | number): java_util_Date | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Integer | number, var1: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'java.util.Date'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Integer | number, var1: java_util_Date | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'java.util.Date'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Integer | number, var1: java_util_Date | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'java.util.Date'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: java_lang_Integer | number, var1: java_util_Date | null, var2: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'java.util.Date'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: java_lang_Integer | number, var1: java_util_Date | null, var2: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'java.util.Date'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_util_Date | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'java.util.Date'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_util_Date | null): java_util_Date | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
@@ -1277,97 +1245,129 @@ export declare class AttributesClass extends JavaClass {
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var2 original type: 'int'
      * @return original return type: 'java.util.Date'
      */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): java_util_Date | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.util.Date'
+     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: java_util_Date | null, var3: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.util.Date'
+     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
+     * @return original return type: 'java.util.Date'
+     */
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: java_util_Date | null, var3: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'org.dcm4che3.data.DatePrecision'
      * @return original return type: 'java.util.Date'
      */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<java_util_Date | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
      * @return original return type: 'java.util.Date'
      */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): Promise<java_util_Date | null>;
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): java_util_Date | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
+     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
      * @return original return type: 'java.util.Date'
      */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): java_util_Date | null;
+    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'java.util.Date'
+     * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
      * @return original return type: 'java.util.Date'
      */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_util_Date | null): Promise<java_util_Date | null>;
+    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'int[]'
+     */
+    getInts(var0: string | null, var1: java_lang_Integer | number): Promise<(number)[] | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'int[]'
+     */
+    getIntsSync(var0: string | null, var1: java_lang_Integer | number): (number)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'java.util.Date'
-     * @return original return type: 'java.util.Date'
+     * @return original return type: 'int[]'
      */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_util_Date | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'java.util.Date'
-     */
-    getDate(var0: java_lang_Long | bigint | number): Promise<java_util_Date | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'java.util.Date'
-     */
-    getDateSync(var0: java_lang_Long | bigint | number): java_util_Date | null;
+    getInts(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<(number)[] | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'java.util.Date'
-     * @param var5 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
+     * @return original return type: 'int[]'
      */
-    getDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_util_Date | null, var5: org_dcm4che3_data_DatePrecision | null): Promise<java_util_Date | null>;
+    getIntsSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): (number)[] | null;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'java.util.Date'
-     * @param var5 original type: 'org.dcm4che3.data.DatePrecision'
-     * @return original return type: 'java.util.Date'
+     * @param var0 original type: 'int'
+     * @return original return type: 'int[]'
      */
-    getDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_util_Date | null, var5: org_dcm4che3_data_DatePrecision | null): java_util_Date | null;
+    getInts(var0: java_lang_Integer | number): Promise<(number)[] | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int[]'
+     */
+    getIntsSync(var0: java_lang_Integer | number): (number)[] | null;
     /**
      * @param var0 original type: 'org.dcm4che3.data.IOD'
      * @return original return type: 'org.dcm4che3.data.ValidationResult'
@@ -1429,6 +1429,16 @@ export declare class AttributesClass extends JavaClass {
      */
     trimToSizeSync(var0: java_lang_Boolean | boolean): void;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    setTimezoneOffsetFromUTC(var0: string | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    setTimezoneOffsetFromUTCSync(var0: string | null): void;
+    /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes$UpdatePolicy'
      * @param var1 original type: 'org.dcm4che3.data.Attributes'
      * @param var2 original type: 'org.dcm4che3.data.Attributes'
@@ -1444,16 +1454,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     updateSelectedSync(var0: org_dcm4che3_data_Attributes$UpdatePolicy | null, var1: AttributesClass | null, var2: AttributesClass | null, var3: (java_lang_Integer | number)[] | null): boolean;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    setTimezoneOffsetFromUTC(var0: string | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    setTimezoneOffsetFromUTCSync(var0: string | null): void;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.lang.String'
@@ -1508,6 +1508,18 @@ export declare class AttributesClass extends JavaClass {
     getLongSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Long | bigint | number): number;
     /**
      * @param var0 original type: 'int'
+     * @param var1 original type: 'long'
+     * @return original return type: 'long'
+     */
+    getLong(var0: java_lang_Integer | number, var1: java_lang_Long | bigint | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'long'
+     * @return original return type: 'long'
+     */
+    getLongSync(var0: java_lang_Integer | number, var1: java_lang_Long | bigint | number): number;
+    /**
+     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'long'
      * @return original return type: 'long'
@@ -1520,6 +1532,20 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'long'
      */
     getLongSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number): number;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'long'
+     * @return original return type: 'long'
+     */
+    getLong(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number): Promise<number>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'long'
+     * @return original return type: 'long'
+     */
+    getLongSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number): number;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -1537,32 +1563,6 @@ export declare class AttributesClass extends JavaClass {
      */
     getLongSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Long | bigint | number): number;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'long'
-     * @return original return type: 'long'
-     */
-    getLong(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number): Promise<number>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'long'
-     * @return original return type: 'long'
-     */
-    getLongSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number): number;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'long'
-     * @return original return type: 'long'
-     */
-    getLong(var0: java_lang_Integer | number, var1: java_lang_Long | bigint | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'long'
-     * @return original return type: 'long'
-     */
-    getLongSync(var0: java_lang_Integer | number, var1: java_lang_Long | bigint | number): number;
-    /**
      * @return original return type: 'int'
      */
     getLevel(): Promise<number>;
@@ -1572,14 +1572,18 @@ export declare class AttributesClass extends JavaClass {
     getLevelSync(): number;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'boolean'
+     * @param var2 original type: 'boolean'
      * @return original return type: 'boolean'
      */
-    addAll(var0: AttributesClass | null): Promise<boolean>;
+    addAll(var0: AttributesClass | null, var1: java_lang_Boolean | boolean, var2: java_lang_Boolean | boolean): Promise<boolean>;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'boolean'
+     * @param var2 original type: 'boolean'
      * @return original return type: 'boolean'
      */
-    addAllSync(var0: AttributesClass | null): boolean;
+    addAllSync(var0: AttributesClass | null, var1: java_lang_Boolean | boolean, var2: java_lang_Boolean | boolean): boolean;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'boolean'
@@ -1593,6 +1597,16 @@ export declare class AttributesClass extends JavaClass {
      */
     addAllSync(var0: AttributesClass | null, var1: java_lang_Boolean | boolean): boolean;
     /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'boolean'
+     */
+    addAll(var0: AttributesClass | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'boolean'
+     */
+    addAllSync(var0: AttributesClass | null): boolean;
+    /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
      */
@@ -1603,21 +1617,69 @@ export declare class AttributesClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'boolean'
-     * @param var3 original type: 'java.util.Date[]'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'boolean'
+     * @param var4 original type: 'java.util.Date[]'
      * @return original return type: 'java.lang.Object'
      */
-    setDate(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: java_lang_Boolean | boolean, var3: (java_util_Date | null)[] | null): Promise<BasicOrJavaType | null>;
+    setDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Boolean | boolean, var4: (java_util_Date | null)[] | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'boolean'
+     * @param var4 original type: 'java.util.Date[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Boolean | boolean, var4: (java_util_Date | null)[] | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'boolean'
+     * @param var2 original type: 'java.util.Date[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setDate(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_util_Date | null)[] | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'java.util.Date[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setDateSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_util_Date | null)[] | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
      * @param var3 original type: 'java.util.Date[]'
      * @return original return type: 'java.lang.Object'
      */
-    setDateSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: java_lang_Boolean | boolean, var3: (java_util_Date | null)[] | null): BasicOrJavaType | null;
+    setDate(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: org_dcm4che3_data_DatePrecision | null, var3: (java_util_Date | null)[] | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var3 original type: 'java.util.Date[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setDateSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: org_dcm4che3_data_DatePrecision | null, var3: (java_util_Date | null)[] | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'java.util.Date[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: (java_util_Date | null)[] | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'java.util.Date[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: (java_util_Date | null)[] | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -1640,6 +1702,22 @@ export declare class AttributesClass extends JavaClass {
      * @param var0 original type: 'int'
      * @param var1 original type: 'org.dcm4che3.data.VR'
      * @param var2 original type: 'boolean'
+     * @param var3 original type: 'java.util.Date[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setDate(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: java_lang_Boolean | boolean, var3: (java_util_Date | null)[] | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'boolean'
+     * @param var3 original type: 'java.util.Date[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setDateSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: java_lang_Boolean | boolean, var3: (java_util_Date | null)[] | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'boolean'
      * @param var3 original type: 'org.dcm4che3.data.DatePrecision'
      * @param var4 original type: 'java.util.Date[]'
      * @return original return type: 'java.lang.Object'
@@ -1656,60 +1734,34 @@ export declare class AttributesClass extends JavaClass {
     setDateSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: java_lang_Boolean | boolean, var3: org_dcm4che3_data_DatePrecision | null, var4: (java_util_Date | null)[] | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var1 original type: 'long'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
      * @param var3 original type: 'java.util.Date[]'
-     * @return original return type: 'java.lang.Object'
+     * @return original return type: 'void'
      */
-    setDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: (java_util_Date | null)[] | null): Promise<BasicOrJavaType | null>;
+    setDate(var0: string | null, var1: java_lang_Long | bigint | number, var2: org_dcm4che3_data_DatePrecision | null, var3: (java_util_Date | null)[] | null): Promise<void>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var1 original type: 'long'
+     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
      * @param var3 original type: 'java.util.Date[]'
-     * @return original return type: 'java.lang.Object'
+     * @return original return type: 'void'
      */
-    setDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: (java_util_Date | null)[] | null): BasicOrJavaType | null;
+    setDateSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: org_dcm4che3_data_DatePrecision | null, var3: (java_util_Date | null)[] | null): void;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'java.util.Date[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setDate(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_util_Date | null)[] | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'java.util.Date[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setDateSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_util_Date | null)[] | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'long'
      * @param var2 original type: 'java.util.Date[]'
      * @return original return type: 'void'
      */
-    setDate(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecision | null, var2: (java_util_Date | null)[] | null): Promise<void>;
+    setDate(var0: string | null, var1: java_lang_Long | bigint | number, var2: (java_util_Date | null)[] | null): Promise<void>;
     /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'long'
      * @param var2 original type: 'java.util.Date[]'
      * @return original return type: 'void'
      */
-    setDateSync(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecision | null, var2: (java_util_Date | null)[] | null): void;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.util.Date[]'
-     * @return original return type: 'void'
-     */
-    setDate(var0: java_lang_Long | bigint | number, var1: (java_util_Date | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.util.Date[]'
-     * @return original return type: 'void'
-     */
-    setDateSync(var0: java_lang_Long | bigint | number, var1: (java_util_Date | null)[] | null): void;
+    setDateSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: (java_util_Date | null)[] | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -1731,83 +1783,43 @@ export declare class AttributesClass extends JavaClass {
      */
     setDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Boolean | boolean, var4: org_dcm4che3_data_DatePrecision | null, var5: (java_util_Date | null)[] | null): BasicOrJavaType | null;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.util.Date[]'
+     * @return original return type: 'void'
+     */
+    setDate(var0: java_lang_Long | bigint | number, var1: (java_util_Date | null)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.util.Date[]'
+     * @return original return type: 'void'
+     */
+    setDateSync(var0: java_lang_Long | bigint | number, var1: (java_util_Date | null)[] | null): void;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
      * @param var2 original type: 'java.util.Date[]'
      * @return original return type: 'void'
      */
-    setDate(var0: string | null, var1: java_lang_Long | bigint | number, var2: (java_util_Date | null)[] | null): Promise<void>;
+    setDate(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecision | null, var2: (java_util_Date | null)[] | null): Promise<void>;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'org.dcm4che3.data.DatePrecision'
      * @param var2 original type: 'java.util.Date[]'
      * @return original return type: 'void'
      */
-    setDateSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: (java_util_Date | null)[] | null): void;
+    setDateSync(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecision | null, var2: (java_util_Date | null)[] | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @param var3 original type: 'java.util.Date[]'
-     * @return original return type: 'void'
-     */
-    setDate(var0: string | null, var1: java_lang_Long | bigint | number, var2: org_dcm4che3_data_DatePrecision | null, var3: (java_util_Date | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @param var3 original type: 'java.util.Date[]'
-     * @return original return type: 'void'
-     */
-    setDateSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: org_dcm4che3_data_DatePrecision | null, var3: (java_util_Date | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'boolean'
-     * @param var4 original type: 'java.util.Date[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setDate(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Boolean | boolean, var4: (java_util_Date | null)[] | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'boolean'
-     * @param var4 original type: 'java.util.Date[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setDateSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Boolean | boolean, var4: (java_util_Date | null)[] | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @param var3 original type: 'java.util.Date[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setDate(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: org_dcm4che3_data_DatePrecision | null, var3: (java_util_Date | null)[] | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'org.dcm4che3.data.DatePrecision'
-     * @param var3 original type: 'java.util.Date[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setDateSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: org_dcm4che3_data_DatePrecision | null, var3: (java_util_Date | null)[] | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.String'
+     * @param var1 original type: 'boolean'
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
-    static createFileMetaInformation(var0: string | null, var1: string | null, var2: string | null): Promise<Attributes | null>;
+    createFileMetaInformation(var0: string | null, var1: java_lang_Boolean | boolean): Promise<Attributes | null>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.String'
+     * @param var1 original type: 'boolean'
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
-    static createFileMetaInformationSync(var0: string | null, var1: string | null, var2: string | null): Attributes | null;
+    createFileMetaInformationSync(var0: string | null, var1: java_lang_Boolean | boolean): Attributes | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -1826,6 +1838,20 @@ export declare class AttributesClass extends JavaClass {
     static createFileMetaInformationSync(var0: string | null, var1: string | null, var2: string | null, var3: java_lang_Boolean | boolean): Attributes | null;
     /**
      * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    static createFileMetaInformation(var0: string | null, var1: string | null, var2: string | null): Promise<Attributes | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    static createFileMetaInformationSync(var0: string | null, var1: string | null, var2: string | null): Attributes | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     createFileMetaInformation(var0: string | null): Promise<Attributes | null>;
@@ -1834,28 +1860,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     createFileMetaInformationSync(var0: string | null): Attributes | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'boolean'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    createFileMetaInformation(var0: string | null, var1: java_lang_Boolean | boolean): Promise<Attributes | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'boolean'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    createFileMetaInformationSync(var0: string | null, var1: java_lang_Boolean | boolean): Attributes | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Sequence'
-     */
-    getSequence(var0: java_lang_Integer | number): Promise<org_dcm4che3_data_Sequence | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Sequence'
-     */
-    getSequenceSync(var0: java_lang_Integer | number): org_dcm4che3_data_Sequence | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -1868,6 +1872,16 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Sequence'
      */
     getSequenceSync(var0: string | null, var1: java_lang_Integer | number): org_dcm4che3_data_Sequence | null;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Sequence'
+     */
+    getSequence(var0: java_lang_Integer | number): Promise<org_dcm4che3_data_Sequence | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Sequence'
+     */
+    getSequenceSync(var0: java_lang_Integer | number): org_dcm4che3_data_Sequence | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -1889,41 +1903,39 @@ export declare class AttributesClass extends JavaClass {
      */
     getClassSync(): java_lang_Class;
     /**
-     * @param var0 original type: 'int'
+     * @param var0 original type: 'long'
      * @return original return type: 'java.util.Date[]'
      */
-    getDates(var0: java_lang_Integer | number): Promise<(java_util_Date | null)[] | null>;
+    getDates(var0: java_lang_Long | bigint | number): Promise<(java_util_Date | null)[] | null>;
     /**
-     * @param var0 original type: 'int'
+     * @param var0 original type: 'long'
      * @return original return type: 'java.util.Date[]'
      */
-    getDatesSync(var0: java_lang_Integer | number): (java_util_Date | null)[] | null;
+    getDatesSync(var0: java_lang_Long | bigint | number): (java_util_Date | null)[] | null;
     /**
-     * @param var0 original type: 'int'
+     * @param var0 original type: 'long'
      * @param var1 original type: 'org.dcm4che3.data.DatePrecisions'
      * @return original return type: 'java.util.Date[]'
      */
-    getDates(var0: java_lang_Integer | number, var1: org_dcm4che3_data_DatePrecisions | null): Promise<(java_util_Date | null)[] | null>;
+    getDates(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecisions | null): Promise<(java_util_Date | null)[] | null>;
     /**
-     * @param var0 original type: 'int'
+     * @param var0 original type: 'long'
      * @param var1 original type: 'org.dcm4che3.data.DatePrecisions'
      * @return original return type: 'java.util.Date[]'
      */
-    getDatesSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_DatePrecisions | null): (java_util_Date | null)[] | null;
+    getDatesSync(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecisions | null): (java_util_Date | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var1 original type: 'long'
      * @return original return type: 'java.util.Date[]'
      */
-    getDates(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<(java_util_Date | null)[] | null>;
+    getDates(var0: string | null, var1: java_lang_Long | bigint | number): Promise<(java_util_Date | null)[] | null>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var1 original type: 'long'
      * @return original return type: 'java.util.Date[]'
      */
-    getDatesSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): (java_util_Date | null)[] | null;
+    getDatesSync(var0: string | null, var1: java_lang_Long | bigint | number): (java_util_Date | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'long'
@@ -1955,39 +1967,39 @@ export declare class AttributesClass extends JavaClass {
      */
     getDatesSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DatePrecisions | null): (java_util_Date | null)[] | null;
     /**
-     * @param var0 original type: 'long'
+     * @param var0 original type: 'int'
      * @return original return type: 'java.util.Date[]'
      */
-    getDates(var0: java_lang_Long | bigint | number): Promise<(java_util_Date | null)[] | null>;
+    getDates(var0: java_lang_Integer | number): Promise<(java_util_Date | null)[] | null>;
     /**
-     * @param var0 original type: 'long'
+     * @param var0 original type: 'int'
      * @return original return type: 'java.util.Date[]'
      */
-    getDatesSync(var0: java_lang_Long | bigint | number): (java_util_Date | null)[] | null;
+    getDatesSync(var0: java_lang_Integer | number): (java_util_Date | null)[] | null;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
-     * @return original return type: 'java.util.Date[]'
-     */
-    getDates(var0: string | null, var1: java_lang_Long | bigint | number): Promise<(java_util_Date | null)[] | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
-     * @return original return type: 'java.util.Date[]'
-     */
-    getDatesSync(var0: string | null, var1: java_lang_Long | bigint | number): (java_util_Date | null)[] | null;
-    /**
-     * @param var0 original type: 'long'
+     * @param var0 original type: 'int'
      * @param var1 original type: 'org.dcm4che3.data.DatePrecisions'
      * @return original return type: 'java.util.Date[]'
      */
-    getDates(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecisions | null): Promise<(java_util_Date | null)[] | null>;
+    getDates(var0: java_lang_Integer | number, var1: org_dcm4che3_data_DatePrecisions | null): Promise<(java_util_Date | null)[] | null>;
     /**
-     * @param var0 original type: 'long'
+     * @param var0 original type: 'int'
      * @param var1 original type: 'org.dcm4che3.data.DatePrecisions'
      * @return original return type: 'java.util.Date[]'
      */
-    getDatesSync(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DatePrecisions | null): (java_util_Date | null)[] | null;
+    getDatesSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_DatePrecisions | null): (java_util_Date | null)[] | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.util.Date[]'
+     */
+    getDates(var0: string | null, var1: java_lang_Integer | number): Promise<(java_util_Date | null)[] | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.util.Date[]'
+     */
+    getDatesSync(var0: string | null, var1: java_lang_Integer | number): (java_util_Date | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -2005,15 +2017,17 @@ export declare class AttributesClass extends JavaClass {
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
      * @return original return type: 'java.util.Date[]'
      */
-    getDates(var0: string | null, var1: java_lang_Integer | number): Promise<(java_util_Date | null)[] | null>;
+    getDates(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<(java_util_Date | null)[] | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
      * @return original return type: 'java.util.Date[]'
      */
-    getDatesSync(var0: string | null, var1: java_lang_Integer | number): (java_util_Date | null)[] | null;
+    getDatesSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): (java_util_Date | null)[] | null;
     /**
      * @return original return type: 'boolean'
      */
@@ -2067,6 +2081,16 @@ export declare class AttributesClass extends JavaClass {
      */
     getRemovedOrModifiedSync(var0: AttributesClass | null): Attributes | null;
     /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'byte[]'
+     */
+    getBytes(var0: java_lang_Integer | number): Promise<Buffer | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'byte[]'
+     */
+    getBytesSync(var0: java_lang_Integer | number): Buffer | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @return original return type: 'byte[]'
@@ -2079,15 +2103,25 @@ export declare class AttributesClass extends JavaClass {
      */
     getBytesSync(var0: string | null, var1: java_lang_Integer | number): Buffer | null;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'byte[]'
+     * @param var0 original type: 'long'
+     * @return original return type: 'java.time.temporal.Temporal'
      */
-    getBytes(var0: java_lang_Integer | number): Promise<Buffer | null>;
+    getTemporal(var0: java_lang_Long | bigint | number): Promise<java_time_temporal_Temporal | null>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'java.time.temporal.Temporal'
+     */
+    getTemporalSync(var0: java_lang_Long | bigint | number): java_time_temporal_Temporal | null;
     /**
      * @param var0 original type: 'int'
-     * @return original return type: 'byte[]'
+     * @return original return type: 'java.time.temporal.Temporal'
      */
-    getBytesSync(var0: java_lang_Integer | number): Buffer | null;
+    getTemporal(var0: java_lang_Integer | number): Promise<java_time_temporal_Temporal | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.time.temporal.Temporal'
+     */
+    getTemporalSync(var0: java_lang_Integer | number): java_time_temporal_Temporal | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -2124,26 +2158,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'java.time.temporal.Temporal'
      */
     getTemporalSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: java_time_temporal_Temporal | JavaInterfaceProxy<java_time_temporal_TemporalInterface> | null, var3: org_dcm4che3_data_DatePrecision | null): java_time_temporal_Temporal | null;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    getTemporal(var0: java_lang_Long | bigint | number): Promise<java_time_temporal_Temporal | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    getTemporalSync(var0: java_lang_Long | bigint | number): java_time_temporal_Temporal | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    getTemporal(var0: java_lang_Integer | number): Promise<java_time_temporal_Temporal | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    getTemporalSync(var0: java_lang_Integer | number): java_time_temporal_Temporal | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.Object'
@@ -2219,15 +2233,69 @@ export declare class AttributesClass extends JavaClass {
      */
     getParentSequencePrivateCreatorSync(): string | null;
     /**
-     * @param var0 original type: 'int[]'
-     * @return original return type: 'void'
+     * @param var0 original type: 'long'
+     * @return original return type: 'org.dcm4che3.data.DateRange'
      */
-    replaceUIDSelected(var0: (java_lang_Integer | number)[] | null): Promise<void>;
+    getDateRange(var0: java_lang_Long | bigint | number): Promise<org_dcm4che3_data_DateRange | null>;
     /**
-     * @param var0 original type: 'int[]'
-     * @return original return type: 'void'
+     * @param var0 original type: 'long'
+     * @return original return type: 'org.dcm4che3.data.DateRange'
      */
-    replaceUIDSelectedSync(var0: (java_lang_Integer | number)[] | null): void;
+    getDateRangeSync(var0: java_lang_Long | bigint | number): org_dcm4che3_data_DateRange | null;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'org.dcm4che3.data.DateRange'
+     */
+    getDateRange(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DateRange | null): Promise<org_dcm4che3_data_DateRange | null>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'org.dcm4che3.data.DateRange'
+     */
+    getDateRangeSync(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DateRange | null): org_dcm4che3_data_DateRange | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'org.dcm4che3.data.DateRange'
+     */
+    getDateRange(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DateRange | null): Promise<org_dcm4che3_data_DateRange | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'org.dcm4che3.data.DateRange'
+     */
+    getDateRangeSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DateRange | null): org_dcm4che3_data_DateRange | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'long'
+     * @return original return type: 'org.dcm4che3.data.DateRange'
+     */
+    getDateRange(var0: string | null, var1: java_lang_Long | bigint | number): Promise<org_dcm4che3_data_DateRange | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'long'
+     * @return original return type: 'org.dcm4che3.data.DateRange'
+     */
+    getDateRangeSync(var0: string | null, var1: java_lang_Long | bigint | number): org_dcm4che3_data_DateRange | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'long'
+     * @param var2 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'org.dcm4che3.data.DateRange'
+     */
+    getDateRange(var0: string | null, var1: java_lang_Long | bigint | number, var2: org_dcm4che3_data_DateRange | null): Promise<org_dcm4che3_data_DateRange | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'long'
+     * @param var2 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'org.dcm4che3.data.DateRange'
+     */
+    getDateRangeSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: org_dcm4che3_data_DateRange | null): org_dcm4che3_data_DateRange | null;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'org.dcm4che3.data.DateRange'
@@ -2250,28 +2318,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.DateRange'
      */
     getDateRangeSync(var0: java_lang_Integer | number): org_dcm4che3_data_DateRange | null;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'org.dcm4che3.data.DateRange'
-     */
-    getDateRange(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DateRange | null): Promise<org_dcm4che3_data_DateRange | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'org.dcm4che3.data.DateRange'
-     */
-    getDateRangeSync(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DateRange | null): org_dcm4che3_data_DateRange | null;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'org.dcm4che3.data.DateRange'
-     */
-    getDateRange(var0: java_lang_Long | bigint | number): Promise<org_dcm4che3_data_DateRange | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'org.dcm4che3.data.DateRange'
-     */
-    getDateRangeSync(var0: java_lang_Long | bigint | number): org_dcm4che3_data_DateRange | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -2303,48 +2349,6 @@ export declare class AttributesClass extends JavaClass {
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'org.dcm4che3.data.DateRange'
-     */
-    getDateRange(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DateRange | null): Promise<org_dcm4che3_data_DateRange | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'org.dcm4che3.data.DateRange'
-     */
-    getDateRangeSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DateRange | null): org_dcm4che3_data_DateRange | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
-     * @param var2 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'org.dcm4che3.data.DateRange'
-     */
-    getDateRange(var0: string | null, var1: java_lang_Long | bigint | number, var2: org_dcm4che3_data_DateRange | null): Promise<org_dcm4che3_data_DateRange | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
-     * @param var2 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'org.dcm4che3.data.DateRange'
-     */
-    getDateRangeSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: org_dcm4che3_data_DateRange | null): org_dcm4che3_data_DateRange | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
-     * @return original return type: 'org.dcm4che3.data.DateRange'
-     */
-    getDateRange(var0: string | null, var1: java_lang_Long | bigint | number): Promise<org_dcm4che3_data_DateRange | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'long'
-     * @return original return type: 'org.dcm4che3.data.DateRange'
-     */
-    getDateRangeSync(var0: string | null, var1: java_lang_Long | bigint | number): org_dcm4che3_data_DateRange | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
      * @return original return type: 'org.dcm4che3.data.DateRange'
      */
     getDateRange(var0: string | null, var1: java_lang_Integer | number): Promise<org_dcm4che3_data_DateRange | null>;
@@ -2354,6 +2358,16 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.DateRange'
      */
     getDateRangeSync(var0: string | null, var1: java_lang_Integer | number): org_dcm4che3_data_DateRange | null;
+    /**
+     * @param var0 original type: 'int[]'
+     * @return original return type: 'void'
+     */
+    replaceUIDSelected(var0: (java_lang_Integer | number)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'int[]'
+     * @return original return type: 'void'
+     */
+    replaceUIDSelectedSync(var0: (java_lang_Integer | number)[] | null): void;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
@@ -2378,6 +2392,18 @@ export declare class AttributesClass extends JavaClass {
     setTimezoneSync(var0: java_util_TimeZone | null): void;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'boolean'
+     */
+    addSelected(var0: AttributesClass | null, var1: AttributesClass | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'boolean'
+     */
+    addSelectedSync(var0: AttributesClass | null, var1: AttributesClass | null): boolean;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'int[]'
      * @param var2 original type: 'int'
      * @param var3 original type: 'int'
@@ -2392,18 +2418,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     addSelectedSync(var0: AttributesClass | null, var1: (java_lang_Integer | number)[] | null, var2: java_lang_Integer | number, var3: java_lang_Integer | number): boolean;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'boolean'
-     */
-    addSelected(var0: AttributesClass | null, var1: AttributesClass | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'boolean'
-     */
-    addSelectedSync(var0: AttributesClass | null, var1: AttributesClass | null): boolean;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'java.lang.String'
@@ -2537,17 +2551,13 @@ export declare class AttributesClass extends JavaClass {
      */
     newFragmentsSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: java_lang_Integer | number): org_dcm4che3_data_Fragments | null;
     /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'void'
+     * @return original return type: 'java.time.ZoneId'
      */
-    setDateRange(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DateRange | null): Promise<void>;
+    getDefaultZoneId(): Promise<java_time_ZoneId | null>;
     /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'void'
+     * @return original return type: 'java.time.ZoneId'
      */
-    setDateRangeSync(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DateRange | null): void;
+    getDefaultZoneIdSync(): java_time_ZoneId | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'long'
@@ -2562,6 +2572,32 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'void'
      */
     setDateRangeSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: org_dcm4che3_data_DateRange | null): void;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'void'
+     */
+    setDateRange(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DateRange | null): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'void'
+     */
+    setDateRangeSync(var0: java_lang_Long | bigint | number, var1: org_dcm4che3_data_DateRange | null): void;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'java.lang.Object'
+     */
+    setDateRange(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: org_dcm4che3_data_DateRange | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'java.lang.Object'
+     */
+    setDateRangeSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: org_dcm4che3_data_DateRange | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'org.dcm4che3.data.VR'
@@ -2578,36 +2614,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     setDateRangeSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: org_dcm4che3_data_DatePrecision | null, var3: org_dcm4che3_data_DateRange | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'java.lang.Object'
-     */
-    setDateRange(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: org_dcm4che3_data_DateRange | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'java.lang.Object'
-     */
-    setDateRangeSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: org_dcm4che3_data_DateRange | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'java.lang.Object'
-     */
-    setDateRange(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DateRange | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'org.dcm4che3.data.DateRange'
-     * @return original return type: 'java.lang.Object'
-     */
-    setDateRangeSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DateRange | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -2627,13 +2633,21 @@ export declare class AttributesClass extends JavaClass {
      */
     setDateRangeSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DatePrecision | null, var4: org_dcm4che3_data_DateRange | null): BasicOrJavaType | null;
     /**
-     * @return original return type: 'java.time.ZoneId'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'java.lang.Object'
      */
-    getDefaultZoneId(): Promise<java_time_ZoneId | null>;
+    setDateRange(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DateRange | null): Promise<BasicOrJavaType | null>;
     /**
-     * @return original return type: 'java.time.ZoneId'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'org.dcm4che3.data.DateRange'
+     * @return original return type: 'java.lang.Object'
      */
-    getDefaultZoneIdSync(): java_time_ZoneId | null;
+    setDateRangeSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: org_dcm4che3_data_DateRange | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'int[]'
      * @return original return type: 'void'
@@ -2710,20 +2724,6 @@ export declare class AttributesClass extends JavaClass {
     removePrivateAttributesSync(): number;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes$UpdatePolicy'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @param var2 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'boolean'
-     */
-    update(var0: org_dcm4che3_data_Attributes$UpdatePolicy | null, var1: AttributesClass | null, var2: AttributesClass | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes$UpdatePolicy'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @param var2 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'boolean'
-     */
-    updateSync(var0: org_dcm4che3_data_Attributes$UpdatePolicy | null, var1: AttributesClass | null, var2: AttributesClass | null): boolean;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes$UpdatePolicy'
      * @param var1 original type: 'boolean'
      * @param var2 original type: 'org.dcm4che3.data.Attributes'
      * @param var3 original type: 'org.dcm4che3.data.Attributes'
@@ -2738,6 +2738,50 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     updateSync(var0: org_dcm4che3_data_Attributes$UpdatePolicy | null, var1: java_lang_Boolean | boolean, var2: AttributesClass | null, var3: AttributesClass | null): boolean;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes$UpdatePolicy'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @param var2 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'boolean'
+     */
+    update(var0: org_dcm4che3_data_Attributes$UpdatePolicy | null, var1: AttributesClass | null, var2: AttributesClass | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes$UpdatePolicy'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @param var2 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'boolean'
+     */
+    updateSync(var0: org_dcm4che3_data_Attributes$UpdatePolicy | null, var1: AttributesClass | null, var2: AttributesClass | null): boolean;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'double'
+     * @return original return type: 'double'
+     */
+    getDouble(var0: java_lang_Integer | number, var1: java_lang_Double | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'double'
+     * @return original return type: 'double'
+     */
+    getDoubleSync(var0: java_lang_Integer | number, var1: java_lang_Double | number): number;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'double'
+     * @return original return type: 'double'
+     */
+    getDouble(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_lang_Double | number): Promise<number>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'double'
+     * @return original return type: 'double'
+     */
+    getDoubleSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_lang_Double | number): number;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -2771,20 +2815,6 @@ export declare class AttributesClass extends JavaClass {
      */
     getDoubleSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Double | number): number;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'double'
-     * @return original return type: 'double'
-     */
-    getDouble(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Double | number): Promise<number>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'double'
-     * @return original return type: 'double'
-     */
-    getDoubleSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Double | number): number;
-    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'double'
@@ -2799,49 +2829,19 @@ export declare class AttributesClass extends JavaClass {
      */
     getDoubleSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Double | number): number;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'double'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'double'
      * @return original return type: 'double'
      */
-    getDouble(var0: java_lang_Integer | number, var1: java_lang_Double | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'double'
-     * @return original return type: 'double'
-     */
-    getDoubleSync(var0: java_lang_Integer | number, var1: java_lang_Double | number): number;
+    getDouble(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Double | number): Promise<number>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'double'
+     * @param var2 original type: 'double'
      * @return original return type: 'double'
      */
-    getDouble(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_lang_Double | number): Promise<number>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'double'
-     * @return original return type: 'double'
-     */
-    getDoubleSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: java_lang_Double | number): number;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'float'
-     * @return original return type: 'float'
-     */
-    getFloat(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Float | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'float'
-     * @return original return type: 'float'
-     */
-    getFloatSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Float | number): number;
+    getDoubleSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Double | number): number;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -2856,6 +2856,22 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'float'
      */
     getFloatSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Float | number): number;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'float'
+     * @return original return type: 'float'
+     */
+    getFloat(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Float | number): Promise<number>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'float'
+     * @return original return type: 'float'
+     */
+    getFloatSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Float | number): number;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -2903,21 +2919,29 @@ export declare class AttributesClass extends JavaClass {
      */
     getFloatSync(var0: java_lang_Integer | number, var1: java_lang_Float | number): number;
     /**
-     * @param var0 original type: 'java.lang.String'
+     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'float'
+     * @param var2 original type: 'float'
      * @return original return type: 'float'
      */
-    getFloat(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Float | number): Promise<number>;
+    getFloat(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Float | number): Promise<number>;
     /**
-     * @param var0 original type: 'java.lang.String'
+     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'float'
+     * @param var2 original type: 'float'
      * @return original return type: 'float'
      */
-    getFloatSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Float | number): number;
+    getFloatSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Float | number): number;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.lang.Object'
+     */
+    remove(var0: java_lang_Integer | number): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.lang.Object'
+     */
+    removeSync(var0: java_lang_Integer | number): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -2930,16 +2954,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     removeSync(var0: string | null, var1: java_lang_Integer | number): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.lang.Object'
-     */
-    remove(var0: java_lang_Integer | number): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.lang.Object'
-     */
-    removeSync(var0: java_lang_Integer | number): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'void'
@@ -2967,18 +2981,6 @@ export declare class AttributesClass extends JavaClass {
      */
     containsTimezoneOffsetFromUTCSync(): boolean;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Sequence'
-     */
-    newSequence(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<org_dcm4che3_data_Sequence | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Sequence'
-     */
-    newSequenceSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): org_dcm4che3_data_Sequence | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -2992,6 +2994,18 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Sequence'
      */
     newSequenceSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): org_dcm4che3_data_Sequence | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Sequence'
+     */
+    newSequence(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<org_dcm4che3_data_Sequence | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Sequence'
+     */
+    newSequenceSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): org_dcm4che3_data_Sequence | null;
     /**
      * @return original return type: 'int'
      */
@@ -3024,6 +3038,18 @@ export declare class AttributesClass extends JavaClass {
     testUpdateSync(var0: org_dcm4che3_data_Attributes$UpdatePolicy | null, var1: AttributesClass | null, var2: AttributesClass | null): boolean;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    equalValues(var0: AttributesClass | null, var1: java_lang_Integer | number): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    equalValuesSync(var0: AttributesClass | null, var1: java_lang_Integer | number): boolean;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'int'
      * @return original return type: 'boolean'
@@ -3036,18 +3062,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     equalValuesSync(var0: AttributesClass | null, var1: string | null, var2: java_lang_Integer | number): boolean;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    equalValues(var0: AttributesClass | null, var1: java_lang_Integer | number): Promise<boolean>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    equalValuesSync(var0: AttributesClass | null, var1: java_lang_Integer | number): boolean;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'org.dcm4che3.data.VR'
@@ -3079,6 +3093,20 @@ export declare class AttributesClass extends JavaClass {
      */
     setBytesSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: Buffer | null): BasicOrJavaType | null;
     /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'float[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setFloat(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_lang_Float | number)[] | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'float[]'
+     * @return original return type: 'java.lang.Object'
+     */
+    setFloatSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_lang_Float | number)[] | null): BasicOrJavaType | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.VR'
@@ -3094,20 +3122,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     setFloatSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: (java_lang_Float | number)[] | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'float[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setFloat(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_lang_Float | number)[] | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'org.dcm4che3.data.VR'
-     * @param var2 original type: 'float[]'
-     * @return original return type: 'java.lang.Object'
-     */
-    setFloatSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR | null, var2: (java_lang_Float | number)[] | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.Object'
@@ -3137,19 +3151,41 @@ export declare class AttributesClass extends JavaClass {
      */
     isEmptySync(): boolean;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var0 original type: 'int'
      * @return original return type: 'java.lang.String'
      */
-    getString(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<string | null>;
+    getString(var0: java_lang_Integer | number): Promise<string | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.lang.String'
+     */
+    getStringSync(var0: java_lang_Integer | number): string | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getString(var0: java_lang_Integer | number, var1: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getStringSync(var0: java_lang_Integer | number, var1: string | null): string | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var2 original type: 'int'
      * @return original return type: 'java.lang.String'
      */
-    getStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): string | null;
+    getString(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<string | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @return original return type: 'java.lang.String'
+     */
+    getStringSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): string | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -3164,90 +3200,6 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getStringSync(var0: string | null, var1: java_lang_Integer | number, var2: string | null): string | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getString(var0: java_lang_Integer | number, var1: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getStringSync(var0: java_lang_Integer | number, var1: string | null): string | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'java.lang.String'
-     */
-    getString(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<string | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'java.lang.String'
-     */
-    getStringSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): string | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getString(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getStringSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: string | null): string | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @return original return type: 'java.lang.String'
-     */
-    getString(var0: string | null, var1: java_lang_Integer | number): Promise<string | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @return original return type: 'java.lang.String'
-     */
-    getStringSync(var0: string | null, var1: java_lang_Integer | number): string | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getString(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: string | null): string | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @return original return type: 'java.lang.String'
-     */
-    getString(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): Promise<string | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @param var3 original type: 'int'
-     * @return original return type: 'java.lang.String'
-     */
-    getStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): string | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -3267,17 +3219,63 @@ export declare class AttributesClass extends JavaClass {
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'int'
      * @return original return type: 'java.lang.String'
      */
-    getString(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<string | null>;
+    getString(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): Promise<string | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'int'
      * @return original return type: 'java.lang.String'
      */
-    getStringSync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): string | null;
+    getStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number): string | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @return original return type: 'java.lang.String'
+     */
+    getString(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @return original return type: 'java.lang.String'
+     */
+    getStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): string | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getString(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: java_lang_Integer | number, var4: string | null): string | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.lang.String'
+     */
+    getString(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<string | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.lang.String'
+     */
+    getStringSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): string | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -3295,15 +3293,31 @@ export declare class AttributesClass extends JavaClass {
      */
     getStringSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null, var3: string | null): string | null;
     /**
-     * @param var0 original type: 'int'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
      * @return original return type: 'java.lang.String'
      */
-    getString(var0: java_lang_Integer | number): Promise<string | null>;
+    getString(var0: string | null, var1: java_lang_Integer | number): Promise<string | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.lang.String'
+     */
+    getStringSync(var0: string | null, var1: java_lang_Integer | number): string | null;
     /**
      * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
      */
-    getStringSync(var0: java_lang_Integer | number): string | null;
+    getString(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getStringSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: string | null): string | null;
     /**
      * @return original return type: 'java.util.TimeZone'
      */
@@ -3312,6 +3326,20 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'java.util.TimeZone'
      */
     getDefaultTimeZoneSync(): java_util_TimeZone | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @return original return type: 'java.lang.String[]'
+     */
+    getStrings(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<(string | null)[] | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.VR'
+     * @return original return type: 'java.lang.String[]'
+     */
+    getStringsSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): (string | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -3337,27 +3365,15 @@ export declare class AttributesClass extends JavaClass {
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @return original return type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.Object'
      */
-    getStrings(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): Promise<(string | null)[] | null>;
+    getValue(var0: string | null, var1: java_lang_Integer | number): Promise<BasicOrJavaType | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.VR'
-     * @return original return type: 'java.lang.String[]'
-     */
-    getStringsSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_VR | null): (string | null)[] | null;
-    /**
-     * @param var0 original type: 'int'
      * @return original return type: 'java.lang.Object'
      */
-    getValue(var0: java_lang_Integer | number): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.lang.Object'
-     */
-    getValueSync(var0: java_lang_Integer | number): BasicOrJavaType | null;
+    getValueSync(var0: string | null, var1: java_lang_Integer | number): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'org.dcm4che3.data.VR$Holder'
@@ -3371,17 +3387,15 @@ export declare class AttributesClass extends JavaClass {
      */
     getValueSync(var0: java_lang_Integer | number, var1: org_dcm4che3_data_VR$Holder | null): BasicOrJavaType | null;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
+     * @param var0 original type: 'int'
      * @return original return type: 'java.lang.Object'
      */
-    getValue(var0: string | null, var1: java_lang_Integer | number): Promise<BasicOrJavaType | null>;
+    getValue(var0: java_lang_Integer | number): Promise<BasicOrJavaType | null>;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
+     * @param var0 original type: 'int'
      * @return original return type: 'java.lang.Object'
      */
-    getValueSync(var0: string | null, var1: java_lang_Integer | number): BasicOrJavaType | null;
+    getValueSync(var0: java_lang_Integer | number): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -3442,53 +3456,6 @@ export declare class AttributesClass extends JavaClass {
      * Original type: 'java.lang.String'
      */
     static readonly COERCE: string | null;
-    constructor();
-    /**
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    static newInstanceAsync(): Promise<Attributes>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'boolean'
-     * @param var2 original type: 'int[]'
-     */
-    constructor(var0: AttributesClass | null, var1: java_lang_Boolean | boolean, var2: (java_lang_Integer | number)[] | null);
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'boolean'
-     * @param var2 original type: 'int[]'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    static newInstanceAsync(var0: AttributesClass | null, var1: java_lang_Boolean | boolean, var2: (java_lang_Integer | number)[] | null): Promise<Attributes>;
-    /**
-     * @param var0 original type: 'boolean'
-     * @param var1 original type: 'int'
-     */
-    constructor(var0: java_lang_Boolean | boolean, var1: java_lang_Integer | number);
-    /**
-     * @param var0 original type: 'boolean'
-     * @param var1 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    static newInstanceAsync(var0: java_lang_Boolean | boolean, var1: java_lang_Integer | number): Promise<Attributes>;
-    /**
-     * @param var0 original type: 'int'
-     */
-    constructor(var0: java_lang_Integer | number);
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    static newInstanceAsync(var0: java_lang_Integer | number): Promise<Attributes>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     */
-    constructor(var0: AttributesClass | null);
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    static newInstanceAsync(var0: AttributesClass | null): Promise<Attributes>;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'boolean'
@@ -3503,14 +3470,14 @@ export declare class AttributesClass extends JavaClass {
      */
     static newInstanceAsync(var0: AttributesClass | null, var1: java_lang_Boolean | boolean, var2: AttributesClass | null): Promise<Attributes>;
     /**
-     * @param var0 original type: 'boolean'
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
      */
-    constructor(var0: java_lang_Boolean | boolean);
+    constructor(var0: AttributesClass | null);
     /**
-     * @param var0 original type: 'boolean'
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
-    static newInstanceAsync(var0: java_lang_Boolean | boolean): Promise<Attributes>;
+    static newInstanceAsync(var0: AttributesClass | null): Promise<Attributes>;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'boolean'
@@ -3533,6 +3500,53 @@ export declare class AttributesClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     static newInstanceAsync(var0: AttributesClass | null, var1: (java_lang_Integer | number)[] | null): Promise<Attributes>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'boolean'
+     * @param var2 original type: 'int[]'
+     */
+    constructor(var0: AttributesClass | null, var1: java_lang_Boolean | boolean, var2: (java_lang_Integer | number)[] | null);
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'boolean'
+     * @param var2 original type: 'int[]'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    static newInstanceAsync(var0: AttributesClass | null, var1: java_lang_Boolean | boolean, var2: (java_lang_Integer | number)[] | null): Promise<Attributes>;
+    /**
+     * @param var0 original type: 'boolean'
+     */
+    constructor(var0: java_lang_Boolean | boolean);
+    /**
+     * @param var0 original type: 'boolean'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    static newInstanceAsync(var0: java_lang_Boolean | boolean): Promise<Attributes>;
+    constructor();
+    /**
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    static newInstanceAsync(): Promise<Attributes>;
+    /**
+     * @param var0 original type: 'boolean'
+     * @param var1 original type: 'int'
+     */
+    constructor(var0: java_lang_Boolean | boolean, var1: java_lang_Integer | number);
+    /**
+     * @param var0 original type: 'boolean'
+     * @param var1 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    static newInstanceAsync(var0: java_lang_Boolean | boolean, var1: java_lang_Integer | number): Promise<Attributes>;
+    /**
+     * @param var0 original type: 'int'
+     */
+    constructor(var0: java_lang_Integer | number);
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    static newInstanceAsync(var0: java_lang_Integer | number): Promise<Attributes>;
 }
 declare const Attributes_base: typeof AttributesClass;
 /**

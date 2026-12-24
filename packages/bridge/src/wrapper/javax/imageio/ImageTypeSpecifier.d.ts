@@ -36,16 +36,6 @@ export declare class ImageTypeSpecifierClass extends JavaClass {
     createBufferedImageSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_awt_image_BufferedImage | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -64,6 +54,16 @@ export declare class ImageTypeSpecifierClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'int'
      */
@@ -264,20 +264,6 @@ export declare class ImageTypeSpecifierClass extends JavaClass {
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'boolean'
-     * @return original return type: 'javax.imageio.ImageTypeSpecifier'
-     */
-    static createGrayscale(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Boolean | boolean): Promise<ImageTypeSpecifier | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'boolean'
-     * @return original return type: 'javax.imageio.ImageTypeSpecifier'
-     */
-    static createGrayscaleSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Boolean | boolean): ImageTypeSpecifier | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'boolean'
      * @param var3 original type: 'boolean'
      * @return original return type: 'javax.imageio.ImageTypeSpecifier'
      */
@@ -290,6 +276,20 @@ export declare class ImageTypeSpecifierClass extends JavaClass {
      * @return original return type: 'javax.imageio.ImageTypeSpecifier'
      */
     static createGrayscaleSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Boolean | boolean, var3: java_lang_Boolean | boolean): ImageTypeSpecifier | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'boolean'
+     * @return original return type: 'javax.imageio.ImageTypeSpecifier'
+     */
+    static createGrayscale(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Boolean | boolean): Promise<ImageTypeSpecifier | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'boolean'
+     * @return original return type: 'javax.imageio.ImageTypeSpecifier'
+     */
+    static createGrayscaleSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Boolean | boolean): ImageTypeSpecifier | null;
     /**
      * @param var0 original type: 'java.awt.image.RenderedImage'
      */

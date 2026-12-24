@@ -19,9 +19,9 @@ import { Connection as org_dcm4che3_net_Connection } from "./Connection";
 import { Integer as java_lang_Integer } from "./../../../java/lang/Integer";
 import { Boolean as java_lang_Boolean } from "./../../../java/lang/Boolean";
 import { StringBuilder as java_lang_StringBuilder } from "./../../../java/lang/StringBuilder";
+import { AssociationHandler as org_dcm4che3_net_AssociationHandler } from "./AssociationHandler";
 import { DeviceExtension as org_dcm4che3_net_DeviceExtension } from "./DeviceExtension";
 import { Class as java_lang_Class } from "./../../../java/lang/Class";
-import { AssociationHandler as org_dcm4che3_net_AssociationHandler } from "./AssociationHandler";
 import { DimseRQHandler as org_dcm4che3_net_DimseRQHandler, DimseRQHandlerInterface as org_dcm4che3_net_DimseRQHandlerInterface } from "./DimseRQHandler";
 import { ApplicationEntity as org_dcm4che3_net_ApplicationEntity } from "./ApplicationEntity";
 import { TimeZone as java_util_TimeZone } from "./../../../java/util/TimeZone";
@@ -37,22 +37,6 @@ import { WebApplication$ServiceClass as org_dcm4che3_net_WebApplication$ServiceC
  */
 export declare class DeviceClass extends JavaClass {
     /**
-     * @return original return type: 'void'
-     */
-    bindConnections(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    bindConnectionsSync(): void;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getTrustStoreURL(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getTrustStoreURLSync(): string | null;
-    /**
      * @return original return type: 'java.lang.String[]'
      */
     getInstitutionalDepartmentNames(): Promise<(string | null)[] | null>;
@@ -63,11 +47,27 @@ export declare class DeviceClass extends JavaClass {
     /**
      * @return original return type: 'java.lang.String'
      */
+    getTrustStoreURL(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getTrustStoreURLSync(): string | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
     getKeyStorePinProperty(): Promise<string | null>;
     /**
      * @return original return type: 'java.lang.String'
      */
     getKeyStorePinPropertySync(): string | null;
+    /**
+     * @return original return type: 'void'
+     */
+    bindConnections(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    bindConnectionsSync(): void;
     /**
      * @return original return type: 'org.dcm4che3.data.Code[]'
      */
@@ -237,14 +237,6 @@ export declare class DeviceClass extends JavaClass {
      */
     scheduleAtFixedRateSync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_lang_Long | bigint | number, var3: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
     /**
-     * @return original return type: 'java.lang.String'
-     */
-    getTrustStorePin(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getTrustStorePinSync(): string | null;
-    /**
      * @param var0 original type: 'java.lang.String[]'
      * @return original return type: 'void'
      */
@@ -255,6 +247,22 @@ export declare class DeviceClass extends JavaClass {
      */
     setInstitutionalDepartmentNamesSync(var0: (string | null)[] | null): void;
     /**
+     * @return original return type: 'java.lang.String'
+     */
+    getTrustStorePin(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getTrustStorePinSync(): string | null;
+    /**
+     * @return original return type: 'org.dcm4che3.data.Issuer'
+     */
+    getOrderFillerIdentifier(): Promise<org_dcm4che3_data_Issuer | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.data.Issuer'
+     */
+    getOrderFillerIdentifierSync(): org_dcm4che3_data_Issuer | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.net.WebApplication'
      */
@@ -264,14 +272,6 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.WebApplication'
      */
     getWebApplicationSync(var0: string | null): org_dcm4che3_net_WebApplication | null;
-    /**
-     * @return original return type: 'org.dcm4che3.data.Issuer'
-     */
-    getOrderFillerIdentifier(): Promise<org_dcm4che3_data_Issuer | null>;
-    /**
-     * @return original return type: 'org.dcm4che3.data.Issuer'
-     */
-    getOrderFillerIdentifierSync(): org_dcm4che3_data_Issuer | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
@@ -414,16 +414,6 @@ export declare class DeviceClass extends JavaClass {
     setTrustStorePinSync(var0: string | null): void;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -442,6 +432,16 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'void'
@@ -477,14 +477,6 @@ export declare class DeviceClass extends JavaClass {
      */
     waitForNoOpenConnectionsSync(): void;
     /**
-     * @return original return type: 'void'
-     */
-    rebindConnections(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    rebindConnectionsSync(): void;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -494,6 +486,14 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'void'
      */
     setDescriptionSync(var0: string | null): void;
+    /**
+     * @return original return type: 'void'
+     */
+    rebindConnections(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    rebindConnectionsSync(): void;
     /**
      * @return original return type: 'java.lang.String[]'
      */
@@ -511,14 +511,6 @@ export declare class DeviceClass extends JavaClass {
      */
     notifySync(): void;
     /**
-     * @return original return type: 'void'
-     */
-    removeAllThisNodeCertificates(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    removeAllThisNodeCertificatesSync(): void;
-    /**
      * @param var0 original type: 'java.lang.String[]'
      * @return original return type: 'void'
      */
@@ -528,6 +520,14 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'void'
      */
     setSoftwareVersionsSync(var0: (string | null)[] | null): void;
+    /**
+     * @return original return type: 'void'
+     */
+    removeAllThisNodeCertificates(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    removeAllThisNodeCertificatesSync(): void;
     /**
      * @return original return type: 'java.util.Collection'
      */
@@ -605,6 +605,14 @@ export declare class DeviceClass extends JavaClass {
      */
     setTrustManagerSync(var0: javax_net_ssl_TrustManager | JavaInterfaceProxy<javax_net_ssl_TrustManagerInterface> | null): void;
     /**
+     * @return original return type: 'org.dcm4che3.net.AssociationHandler'
+     */
+    getAssociationHandler(): Promise<org_dcm4che3_net_AssociationHandler | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.net.AssociationHandler'
+     */
+    getAssociationHandlerSync(): org_dcm4che3_net_AssociationHandler | null;
+    /**
      * @param var0 original type: 'java.lang.Class'
      * @return original return type: 'org.dcm4che3.net.DeviceExtension'
      */
@@ -622,14 +630,6 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'java.lang.String[]'
      */
     getSoftwareVersionsSync(): (string | null)[] | null;
-    /**
-     * @return original return type: 'org.dcm4che3.net.AssociationHandler'
-     */
-    getAssociationHandler(): Promise<org_dcm4che3_net_AssociationHandler | null>;
-    /**
-     * @return original return type: 'org.dcm4che3.net.AssociationHandler'
-     */
-    getAssociationHandlerSync(): org_dcm4che3_net_AssociationHandler | null;
     /**
      * @param var0 original type: 'org.dcm4che3.net.DeviceExtension'
      * @return original return type: 'boolean'
@@ -660,6 +660,16 @@ export declare class DeviceClass extends JavaClass {
     setTrustStorePinPropertySync(var0: string | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.ApplicationEntity'
+     */
+    getApplicationEntity(var0: string | null): Promise<org_dcm4che3_net_ApplicationEntity | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.ApplicationEntity'
+     */
+    getApplicationEntitySync(var0: string | null): org_dcm4che3_net_ApplicationEntity | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'boolean'
      * @return original return type: 'org.dcm4che3.net.ApplicationEntity'
      */
@@ -670,16 +680,6 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.ApplicationEntity'
      */
     getApplicationEntitySync(var0: string | null, var1: java_lang_Boolean | boolean): org_dcm4che3_net_ApplicationEntity | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.ApplicationEntity'
-     */
-    getApplicationEntity(var0: string | null): Promise<org_dcm4che3_net_ApplicationEntity | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.ApplicationEntity'
-     */
-    getApplicationEntitySync(var0: string | null): org_dcm4che3_net_ApplicationEntity | null;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Issuer'
      * @return original return type: 'void'
@@ -843,14 +843,6 @@ export declare class DeviceClass extends JavaClass {
      */
     getApplicationAETitlesSync(): java_util_Collection | null;
     /**
-     * @return original return type: 'java.lang.String'
-     */
-    getDeviceUID(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getDeviceUIDSync(): string | null;
-    /**
      * @param var0 original type: 'java.util.TimeZone'
      * @return original return type: 'void'
      */
@@ -860,6 +852,14 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'void'
      */
     setTimeZoneOfDeviceSync(var0: java_util_TimeZone | null): void;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getDeviceUID(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getDeviceUIDSync(): string | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
@@ -991,14 +991,6 @@ export declare class DeviceClass extends JavaClass {
      */
     getThisNodeCertificatesSync(var0: string | null): (java_security_cert_X509Certificate | null)[] | null;
     /**
-     * @return original return type: 'javax.net.ssl.SSLContext'
-     */
-    sslContext(): Promise<javax_net_ssl_SSLContext | null>;
-    /**
-     * @return original return type: 'javax.net.ssl.SSLContext'
-     */
-    sslContextSync(): javax_net_ssl_SSLContext | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.net.Connection'
      * @return original return type: 'void'
      */
@@ -1008,6 +1000,14 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'void'
      */
     addConnectionSync(var0: org_dcm4che3_net_Connection | null): void;
+    /**
+     * @return original return type: 'javax.net.ssl.SSLContext'
+     */
+    sslContext(): Promise<javax_net_ssl_SSLContext | null>;
+    /**
+     * @return original return type: 'javax.net.ssl.SSLContext'
+     */
+    sslContextSync(): javax_net_ssl_SSLContext | null;
     /**
      * @param var0 original type: 'java.lang.String[]'
      * @return original return type: 'void'
@@ -1065,14 +1065,6 @@ export declare class DeviceClass extends JavaClass {
      */
     setAssociationHandlerSync(var0: org_dcm4che3_net_AssociationHandler | null): void;
     /**
-     * @return original return type: 'org.dcm4che3.data.Issuer'
-     */
-    getIssuerOfSpecimenIdentifier(): Promise<org_dcm4che3_data_Issuer | null>;
-    /**
-     * @return original return type: 'org.dcm4che3.data.Issuer'
-     */
-    getIssuerOfSpecimenIdentifierSync(): org_dcm4che3_data_Issuer | null;
-    /**
      * @param var0 original type: 'java.lang.Runnable'
      * @param var1 original type: 'long'
      * @param var2 original type: 'long'
@@ -1088,6 +1080,14 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'java.util.concurrent.ScheduledFuture'
      */
     scheduleWithFixedDelaySync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_lang_Long | bigint | number, var3: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
+    /**
+     * @return original return type: 'org.dcm4che3.data.Issuer'
+     */
+    getIssuerOfSpecimenIdentifier(): Promise<org_dcm4che3_data_Issuer | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.data.Issuer'
+     */
+    getIssuerOfSpecimenIdentifierSync(): org_dcm4che3_data_Issuer | null;
     /**
      * @return original return type: 'java.util.Collection'
      */
@@ -1115,14 +1115,6 @@ export declare class DeviceClass extends JavaClass {
      */
     getAuthorizedNodeCertificatesSync(var0: string | null): (java_security_cert_X509Certificate | null)[] | null;
     /**
-     * @return original return type: 'java.lang.String'
-     */
-    getDescription(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getDescriptionSync(): string | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.net.Device'
      * @return original return type: 'void'
      */
@@ -1135,19 +1127,19 @@ export declare class DeviceClass extends JavaClass {
     /**
      * @return original return type: 'java.lang.String'
      */
+    getDescription(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getDescriptionSync(): string | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
     getKeyStorePin(): Promise<string | null>;
     /**
      * @return original return type: 'java.lang.String'
      */
     getKeyStorePinSync(): string | null;
-    /**
-     * @return original return type: 'java.util.List'
-     */
-    listConnections(): Promise<java_util_List | null>;
-    /**
-     * @return original return type: 'java.util.List'
-     */
-    listConnectionsSync(): java_util_List | null;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -1157,6 +1149,24 @@ export declare class DeviceClass extends JavaClass {
      */
     getTrustStorePinPropertySync(): string | null;
     /**
+     * @return original return type: 'java.util.List'
+     */
+    listConnections(): Promise<java_util_List | null>;
+    /**
+     * @return original return type: 'java.util.List'
+     */
+    listConnectionsSync(): java_util_List | null;
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
+     * @return original return type: 'void'
+     */
+    addApplicationEntity(var0: org_dcm4che3_net_ApplicationEntity | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
+     * @return original return type: 'void'
+     */
+    addApplicationEntitySync(var0: org_dcm4che3_net_ApplicationEntity | null): void;
+    /**
      * @return original return type: 'java.util.Collection'
      */
     getWebApplications(): Promise<java_util_Collection | null>;
@@ -1164,14 +1174,6 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'java.util.Collection'
      */
     getWebApplicationsSync(): java_util_Collection | null;
-    /**
-     * @return original return type: 'java.lang.String[]'
-     */
-    getLimitAssociationsInitiatedBy(): Promise<(string | null)[] | null>;
-    /**
-     * @return original return type: 'java.lang.String[]'
-     */
-    getLimitAssociationsInitiatedBySync(): (string | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'int'
@@ -1183,15 +1185,13 @@ export declare class DeviceClass extends JavaClass {
      */
     getLimitAssociationsInitiatedBySync(var0: string | null): number;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
-     * @return original return type: 'void'
+     * @return original return type: 'java.lang.String[]'
      */
-    addApplicationEntity(var0: org_dcm4che3_net_ApplicationEntity | null): Promise<void>;
+    getLimitAssociationsInitiatedBy(): Promise<(string | null)[] | null>;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
-     * @return original return type: 'void'
+     * @return original return type: 'java.lang.String[]'
      */
-    addApplicationEntitySync(var0: org_dcm4che3_net_ApplicationEntity | null): void;
+    getLimitAssociationsInitiatedBySync(): (string | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
@@ -1253,14 +1253,6 @@ export declare class DeviceClass extends JavaClass {
      */
     setVendorDataSync(var0: (Buffer | null)[] | null): void;
     /**
-     * @return original return type: 'java.lang.String'
-     */
-    getTrustStoreType(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getTrustStoreTypeSync(): string | null;
-    /**
      * @param var0 original type: 'javax.net.ssl.KeyManager'
      * @return original return type: 'void'
      */
@@ -1270,6 +1262,14 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'void'
      */
     setKeyManagerSync(var0: javax_net_ssl_KeyManager | JavaInterfaceProxy<javax_net_ssl_KeyManagerInterface> | null): void;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getTrustStoreType(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getTrustStoreTypeSync(): string | null;
     /**
      * @return original return type: 'java.security.cert.X509Certificate[]'
      */
@@ -1315,14 +1315,6 @@ export declare class DeviceClass extends JavaClass {
      */
     setIssuerOfAdmissionIDSync(var0: org_dcm4che3_data_Issuer | null): void;
     /**
-     * @return original return type: 'java.util.Collection'
-     */
-    getKeycloakClients(): Promise<java_util_Collection | null>;
-    /**
-     * @return original return type: 'java.util.Collection'
-     */
-    getKeycloakClientsSync(): java_util_Collection | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -1332,6 +1324,14 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'void'
      */
     setKeyStorePinPropertySync(var0: string | null): void;
+    /**
+     * @return original return type: 'java.util.Collection'
+     */
+    getKeycloakClients(): Promise<java_util_Collection | null>;
+    /**
+     * @return original return type: 'java.util.Collection'
+     */
+    getKeycloakClientsSync(): java_util_Collection | null;
     /**
      * @return original return type: 'org.dcm4che3.data.Issuer'
      */
@@ -1367,6 +1367,14 @@ export declare class DeviceClass extends JavaClass {
      */
     getKeyStoreKeyPinSync(): string | null;
     /**
+     * @return original return type: 'java.util.concurrent.Executor'
+     */
+    getExecutor(): Promise<java_util_concurrent_Executor | null>;
+    /**
+     * @return original return type: 'java.util.concurrent.Executor'
+     */
+    getExecutorSync(): java_util_concurrent_Executor | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -1376,22 +1384,6 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'void'
      */
     setKeyStorePinSync(var0: string | null): void;
-    /**
-     * @return original return type: 'java.util.concurrent.Executor'
-     */
-    getExecutor(): Promise<java_util_concurrent_Executor | null>;
-    /**
-     * @return original return type: 'java.util.concurrent.Executor'
-     */
-    getExecutorSync(): java_util_concurrent_Executor | null;
-    /**
-     * @return original return type: 'javax.net.ssl.TrustManager[]'
-     */
-    trustManagers(): Promise<(javax_net_ssl_TrustManager | null)[] | null>;
-    /**
-     * @return original return type: 'javax.net.ssl.TrustManager[]'
-     */
-    trustManagersSync(): (javax_net_ssl_TrustManager | null)[] | null;
     /**
      * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
      * @return original return type: 'org.dcm4che3.net.ApplicationEntity'
@@ -1412,6 +1404,14 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.ApplicationEntity'
      */
     removeApplicationEntitySync(var0: string | null): org_dcm4che3_net_ApplicationEntity | null;
+    /**
+     * @return original return type: 'javax.net.ssl.TrustManager[]'
+     */
+    trustManagers(): Promise<(javax_net_ssl_TrustManager | null)[] | null>;
+    /**
+     * @return original return type: 'javax.net.ssl.TrustManager[]'
+     */
+    trustManagersSync(): (javax_net_ssl_TrustManager | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.Runnable'
      * @param var1 original type: 'long'
@@ -1491,6 +1491,16 @@ export declare class DeviceClass extends JavaClass {
      */
     setKeyStoreKeyPinSync(var0: string | null): void;
     /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'void'
+     */
+    setLimitOpenAssociations(var0: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'void'
+     */
+    setLimitOpenAssociationsSync(var0: java_lang_Integer | number): void;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.net.WebApplication'
      */
@@ -1511,24 +1521,6 @@ export declare class DeviceClass extends JavaClass {
      */
     removeWebApplicationSync(var0: org_dcm4che3_net_WebApplication | null): org_dcm4che3_net_WebApplication | null;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'void'
-     */
-    setLimitOpenAssociations(var0: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'void'
-     */
-    setLimitOpenAssociationsSync(var0: java_lang_Integer | number): void;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getKeyStoreType(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getKeyStoreTypeSync(): string | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.security.cert.X509Certificate[]'
      */
@@ -1538,6 +1530,14 @@ export declare class DeviceClass extends JavaClass {
      * @return original return type: 'java.security.cert.X509Certificate[]'
      */
     removeAuthorizedNodeCertificatesSync(var0: string | null): (java_security_cert_X509Certificate | null)[] | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getKeyStoreType(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getKeyStoreTypeSync(): string | null;
     constructor();
     /**
      * @return original return type: 'org.dcm4che3.net.Device'

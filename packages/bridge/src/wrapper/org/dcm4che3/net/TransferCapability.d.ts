@@ -31,16 +31,6 @@ export declare class TransferCapabilityClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -59,6 +49,16 @@ export declare class TransferCapabilityClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'void'
      */
@@ -253,6 +253,14 @@ export declare class TransferCapabilityClass extends JavaClass {
      * @return original return type: 'void'
      */
     setStorageOptionsSync(var0: org_dcm4che3_net_StorageOptions | null): void;
+    /**
+     * @return original return type: 'java.lang.String[]'
+     */
+    preferredTransferSyntaxes(): Promise<(string | null)[] | null>;
+    /**
+     * @return original return type: 'java.lang.String[]'
+     */
+    preferredTransferSyntaxesSync(): (string | null)[] | null;
     constructor();
     /**
      * @return original return type: 'org.dcm4che3.net.TransferCapability'

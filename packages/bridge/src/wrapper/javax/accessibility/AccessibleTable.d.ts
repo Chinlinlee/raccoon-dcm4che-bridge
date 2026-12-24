@@ -186,14 +186,6 @@ export declare class AccessibleTableClass extends JavaClass {
      */
     setAccessibleColumnDescriptionSync(var0: java_lang_Integer | number, var1: javax_accessibility_Accessible | JavaInterfaceProxy<javax_accessibility_AccessibleInterface> | null): void;
     /**
-     * @return original return type: 'javax.accessibility.Accessible'
-     */
-    getAccessibleCaption(): Promise<javax_accessibility_Accessible | null>;
-    /**
-     * @return original return type: 'javax.accessibility.Accessible'
-     */
-    getAccessibleCaptionSync(): javax_accessibility_Accessible | null;
-    /**
      * @param var0 original type: 'int'
      * @return original return type: 'boolean'
      */
@@ -203,6 +195,14 @@ export declare class AccessibleTableClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     isAccessibleColumnSelectedSync(var0: java_lang_Integer | number): boolean;
+    /**
+     * @return original return type: 'javax.accessibility.Accessible'
+     */
+    getAccessibleCaption(): Promise<javax_accessibility_Accessible | null>;
+    /**
+     * @return original return type: 'javax.accessibility.Accessible'
+     */
+    getAccessibleCaptionSync(): javax_accessibility_Accessible | null;
     /**
      * @param var0 original type: 'javax.accessibility.Accessible'
      * @return original return type: 'void'
@@ -326,14 +326,14 @@ export interface AccessibleTableInterface {
      */
     setAccessibleColumnDescription(var0: java_lang_Integer | number, var1: javax_accessibility_Accessible | JavaInterfaceProxy<javax_accessibility_AccessibleInterface> | null): void;
     /**
-     * @return original return type: 'javax.accessibility.Accessible'
-     */
-    getAccessibleCaption(): javax_accessibility_Accessible | null;
-    /**
      * @param var0 original type: 'int'
      * @return original return type: 'boolean'
      */
     isAccessibleColumnSelected(var0: java_lang_Integer | number): boolean;
+    /**
+     * @return original return type: 'javax.accessibility.Accessible'
+     */
+    getAccessibleCaption(): javax_accessibility_Accessible | null;
     /**
      * @param var0 original type: 'javax.accessibility.Accessible'
      * @return original return type: 'void'

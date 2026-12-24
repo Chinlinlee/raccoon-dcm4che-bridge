@@ -19,16 +19,6 @@ export declare class UserIdentityRQClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -47,6 +37,16 @@ export declare class UserIdentityRQClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'char[]'
@@ -220,41 +220,6 @@ export declare class UserIdentityRQClass extends JavaClass {
      */
     static readonly KERBEROS: java_lang_Integer | number;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'boolean'
-     */
-    constructor(var0: string | null, var1: java_lang_Boolean | boolean);
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'boolean'
-     * @return original return type: 'org.dcm4che3.net.pdu.UserIdentityRQ'
-     */
-    static newInstanceAsync(var0: string | null, var1: java_lang_Boolean | boolean): Promise<UserIdentityRQ>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'char[]'
-     */
-    constructor(var0: string | null, var1: (string | null)[] | null);
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'char[]'
-     * @return original return type: 'org.dcm4che3.net.pdu.UserIdentityRQ'
-     */
-    static newInstanceAsync(var0: string | null, var1: (string | null)[] | null): Promise<UserIdentityRQ>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'boolean'
-     * @param var2 original type: 'byte[]'
-     */
-    constructor(var0: java_lang_Integer | number, var1: java_lang_Boolean | boolean, var2: Buffer | null);
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'boolean'
-     * @param var2 original type: 'byte[]'
-     * @return original return type: 'org.dcm4che3.net.pdu.UserIdentityRQ'
-     */
-    static newInstanceAsync(var0: java_lang_Integer | number, var1: java_lang_Boolean | boolean, var2: Buffer | null): Promise<UserIdentityRQ>;
-    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'boolean'
      * @param var2 original type: 'byte[]'
@@ -269,6 +234,41 @@ export declare class UserIdentityRQClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.pdu.UserIdentityRQ'
      */
     static newInstanceAsync(var0: java_lang_Integer | number, var1: java_lang_Boolean | boolean, var2: Buffer | null, var3: Buffer | null): Promise<UserIdentityRQ>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'char[]'
+     */
+    constructor(var0: string | null, var1: (string | null)[] | null);
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'char[]'
+     * @return original return type: 'org.dcm4che3.net.pdu.UserIdentityRQ'
+     */
+    static newInstanceAsync(var0: string | null, var1: (string | null)[] | null): Promise<UserIdentityRQ>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'boolean'
+     */
+    constructor(var0: string | null, var1: java_lang_Boolean | boolean);
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'boolean'
+     * @return original return type: 'org.dcm4che3.net.pdu.UserIdentityRQ'
+     */
+    static newInstanceAsync(var0: string | null, var1: java_lang_Boolean | boolean): Promise<UserIdentityRQ>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'boolean'
+     * @param var2 original type: 'byte[]'
+     */
+    constructor(var0: java_lang_Integer | number, var1: java_lang_Boolean | boolean, var2: Buffer | null);
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'boolean'
+     * @param var2 original type: 'byte[]'
+     * @return original return type: 'org.dcm4che3.net.pdu.UserIdentityRQ'
+     */
+    static newInstanceAsync(var0: java_lang_Integer | number, var1: java_lang_Boolean | boolean, var2: Buffer | null): Promise<UserIdentityRQ>;
 }
 declare const UserIdentityRQ_base: typeof UserIdentityRQClass;
 /**

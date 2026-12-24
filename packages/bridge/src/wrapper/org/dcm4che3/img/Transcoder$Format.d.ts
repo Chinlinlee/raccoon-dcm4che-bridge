@@ -20,16 +20,6 @@ export declare class Transcoder$FormatClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -48,6 +38,24 @@ export declare class Transcoder$FormatClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getExtension(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getExtensionSync(): string | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.img.Transcoder$Format'
@@ -87,6 +95,16 @@ export declare class Transcoder$FormatClass extends JavaClass {
      */
     notifyAllSync(): void;
     /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    isSupported(var0: java_lang_Integer | number): Promise<boolean>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    isSupportedSync(var0: java_lang_Integer | number): boolean;
+    /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'int'
      */
@@ -123,6 +141,22 @@ export declare class Transcoder$FormatClass extends JavaClass {
      */
     notifySync(): void;
     /**
+     * @return original return type: 'boolean'
+     */
+    isSupport32F(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isSupport32FSync(): boolean;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isSupport64F(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isSupport64FSync(): boolean;
+    /**
      * @return original return type: 'java.lang.Class'
      */
     getDeclaringClass(): Promise<java_lang_Class | null>;
@@ -156,6 +190,22 @@ export declare class Transcoder$FormatClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     nameSync(): string | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isSupport16U(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isSupport16USync(): boolean;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isSupport16S(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isSupport16SSync(): boolean;
     /**
      * @return original return type: 'int'
      */
@@ -192,56 +242,6 @@ export declare class Transcoder$FormatClass extends JavaClass {
      * Original type: 'org.dcm4che3.img.Transcoder$Format'
      */
     static readonly PNM: Transcoder$FormatClass | null;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getExtension(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getExtensionSync(): string | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    isSupported(var0: java_lang_Integer | number): Promise<boolean>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    isSupportedSync(var0: java_lang_Integer | number): boolean;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isSupport32F(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isSupport32FSync(): boolean;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isSupport64F(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isSupport64FSync(): boolean;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isSupport16U(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isSupport16USync(): boolean;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isSupport16S(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isSupport16SSync(): boolean;
 }
 declare const Transcoder$Format_base: typeof Transcoder$FormatClass;
 /**

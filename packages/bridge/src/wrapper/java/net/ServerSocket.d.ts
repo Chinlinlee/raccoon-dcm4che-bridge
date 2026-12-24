@@ -34,16 +34,6 @@ export declare class ServerSocketClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -62,6 +52,16 @@ export declare class ServerSocketClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'int'
      */
@@ -191,14 +191,6 @@ export declare class ServerSocketClass extends JavaClass {
      */
     setReuseAddressSync(var0: java_lang_Boolean | boolean): void;
     /**
-     * @return original return type: 'java.net.SocketAddress'
-     */
-    getLocalSocketAddress(): Promise<java_net_SocketAddress | null>;
-    /**
-     * @return original return type: 'java.net.SocketAddress'
-     */
-    getLocalSocketAddressSync(): java_net_SocketAddress | null;
-    /**
      * @return original return type: 'int'
      */
     getReceiveBufferSize(): Promise<number>;
@@ -206,6 +198,14 @@ export declare class ServerSocketClass extends JavaClass {
      * @return original return type: 'int'
      */
     getReceiveBufferSizeSync(): number;
+    /**
+     * @return original return type: 'java.net.SocketAddress'
+     */
+    getLocalSocketAddress(): Promise<java_net_SocketAddress | null>;
+    /**
+     * @return original return type: 'java.net.SocketAddress'
+     */
+    getLocalSocketAddressSync(): java_net_SocketAddress | null;
     /**
      * @return original return type: 'boolean'
      */
@@ -282,20 +282,6 @@ export declare class ServerSocketClass extends JavaClass {
      * @return original return type: 'void'
      */
     static setSocketFactorySync(var0: java_net_SocketImplFactory | JavaInterfaceProxy<java_net_SocketImplFactoryInterface> | null): void;
-    constructor();
-    /**
-     * @return original return type: 'java.net.ServerSocket'
-     */
-    static newInstanceAsync(): Promise<ServerSocket>;
-    /**
-     * @param var0 original type: 'int'
-     */
-    constructor(var0: java_lang_Integer | number);
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.net.ServerSocket'
-     */
-    static newInstanceAsync(var0: java_lang_Integer | number): Promise<ServerSocket>;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
@@ -309,6 +295,20 @@ export declare class ServerSocketClass extends JavaClass {
      * @return original return type: 'java.net.ServerSocket'
      */
     static newInstanceAsync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_net_InetAddress | null): Promise<ServerSocket>;
+    /**
+     * @param var0 original type: 'int'
+     */
+    constructor(var0: java_lang_Integer | number);
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.net.ServerSocket'
+     */
+    static newInstanceAsync(var0: java_lang_Integer | number): Promise<ServerSocket>;
+    constructor();
+    /**
+     * @return original return type: 'java.net.ServerSocket'
+     */
+    static newInstanceAsync(): Promise<ServerSocket>;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'

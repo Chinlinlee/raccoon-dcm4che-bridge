@@ -35,16 +35,6 @@ export declare class AccessibleRelationClass extends JavaClass {
     getTargetSync(): (BasicOrJavaType | null)[] | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -64,13 +54,15 @@ export declare class AccessibleRelationClass extends JavaClass {
      */
     waitSync(): void;
     /**
-     * @return original return type: 'java.lang.String'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    toDisplayString(): Promise<string | null>;
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
     /**
-     * @return original return type: 'java.lang.String'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    toDisplayStringSync(): string | null;
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.util.Locale'
      * @return original return type: 'java.lang.String'
@@ -81,6 +73,14 @@ export declare class AccessibleRelationClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     toDisplayStringSync(var0: java_util_Locale | null): string | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    toDisplayString(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    toDisplayStringSync(): string | null;
     /**
      * @return original return type: 'int'
      */

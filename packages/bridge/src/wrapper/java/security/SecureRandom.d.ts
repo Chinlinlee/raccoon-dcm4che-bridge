@@ -7,8 +7,6 @@ import { SecureRandomParameters as java_security_SecureRandomParameters, SecureR
 import { LongStream as java_util_stream_LongStream } from "./../util/stream/LongStream";
 import { IntStream as java_util_stream_IntStream } from "./../util/stream/IntStream";
 import { Provider as java_security_Provider } from "./Provider";
-import { Random as java_util_Random } from "./../util/Random";
-import { RandomGenerator as java_util_random_RandomGenerator, RandomGeneratorInterface as java_util_random_RandomGeneratorInterface } from "./../util/random/RandomGenerator";
 import { Double as java_lang_Double } from "./../lang/Double";
 import { DoubleStream as java_util_stream_DoubleStream } from "./../util/stream/DoubleStream";
 /**
@@ -57,16 +55,6 @@ export declare class SecureRandomClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -86,6 +74,16 @@ export declare class SecureRandomClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
      * @return original return type: 'void'
      */
     notifyAll(): Promise<void>;
@@ -103,6 +101,16 @@ export declare class SecureRandomClass extends JavaClass {
     notifySync(): void;
     /**
      * @param var0 original type: 'byte[]'
+     * @return original return type: 'void'
+     */
+    nextBytes(var0: Buffer | null): Promise<void>;
+    /**
+     * @param var0 original type: 'byte[]'
+     * @return original return type: 'void'
+     */
+    nextBytesSync(var0: Buffer | null): void;
+    /**
+     * @param var0 original type: 'byte[]'
      * @param var1 original type: 'java.security.SecureRandomParameters'
      * @return original return type: 'void'
      */
@@ -113,16 +121,6 @@ export declare class SecureRandomClass extends JavaClass {
      * @return original return type: 'void'
      */
     nextBytesSync(var0: Buffer | null, var1: java_security_SecureRandomParameters | JavaInterfaceProxy<java_security_SecureRandomParametersInterface> | null): void;
-    /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'void'
-     */
-    nextBytes(var0: Buffer | null): Promise<void>;
-    /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'void'
-     */
-    nextBytesSync(var0: Buffer | null): void;
     /**
      * @param var0 original type: 'long'
      * @return original return type: 'java.util.stream.LongStream'
@@ -228,16 +226,6 @@ export declare class SecureRandomClass extends JavaClass {
      */
     getProviderSync(): java_security_Provider | null;
     /**
-     * @param var0 original type: 'java.util.random.RandomGenerator'
-     * @return original return type: 'java.util.Random'
-     */
-    static from(var0: java_util_random_RandomGenerator | JavaInterfaceProxy<java_util_random_RandomGeneratorInterface> | null): Promise<java_util_Random | null>;
-    /**
-     * @param var0 original type: 'java.util.random.RandomGenerator'
-     * @return original return type: 'java.util.Random'
-     */
-    static fromSync(var0: java_util_random_RandomGenerator | JavaInterfaceProxy<java_util_random_RandomGeneratorInterface> | null): java_util_Random | null;
-    /**
      * @return original return type: 'boolean'
      */
     nextBoolean(): Promise<boolean>;
@@ -280,14 +268,6 @@ export declare class SecureRandomClass extends JavaClass {
      */
     static getInstanceStrongSync(): SecureRandom | null;
     /**
-     * @return original return type: 'void'
-     */
-    reseed(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    reseedSync(): void;
-    /**
      * @param var0 original type: 'java.security.SecureRandomParameters'
      * @return original return type: 'void'
      */
@@ -297,6 +277,14 @@ export declare class SecureRandomClass extends JavaClass {
      * @return original return type: 'void'
      */
     reseedSync(var0: java_security_SecureRandomParameters | JavaInterfaceProxy<java_security_SecureRandomParametersInterface> | null): void;
+    /**
+     * @return original return type: 'void'
+     */
+    reseed(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    reseedSync(): void;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'byte[]'
@@ -501,18 +489,28 @@ export declare class SecureRandomClass extends JavaClass {
     static getInstanceSync(var0: string | null, var1: string | null): SecureRandom | null;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.security.SecureRandomParameters'
-     * @param var2 original type: 'java.security.Provider'
+     * @param var1 original type: 'java.security.Provider'
      * @return original return type: 'java.security.SecureRandom'
      */
-    static getInstance(var0: string | null, var1: java_security_SecureRandomParameters | JavaInterfaceProxy<java_security_SecureRandomParametersInterface> | null, var2: java_security_Provider | null): Promise<SecureRandom | null>;
+    static getInstance(var0: string | null, var1: java_security_Provider | null): Promise<SecureRandom | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.security.Provider'
+     * @return original return type: 'java.security.SecureRandom'
+     */
+    static getInstanceSync(var0: string | null, var1: java_security_Provider | null): SecureRandom | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.security.SecureRandomParameters'
-     * @param var2 original type: 'java.security.Provider'
      * @return original return type: 'java.security.SecureRandom'
      */
-    static getInstanceSync(var0: string | null, var1: java_security_SecureRandomParameters | JavaInterfaceProxy<java_security_SecureRandomParametersInterface> | null, var2: java_security_Provider | null): SecureRandom | null;
+    static getInstance(var0: string | null, var1: java_security_SecureRandomParameters | JavaInterfaceProxy<java_security_SecureRandomParametersInterface> | null): Promise<SecureRandom | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.security.SecureRandomParameters'
+     * @return original return type: 'java.security.SecureRandom'
+     */
+    static getInstanceSync(var0: string | null, var1: java_security_SecureRandomParameters | JavaInterfaceProxy<java_security_SecureRandomParametersInterface> | null): SecureRandom | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.security.SecureRandomParameters'
@@ -530,27 +528,17 @@ export declare class SecureRandomClass extends JavaClass {
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.security.SecureRandomParameters'
+     * @param var2 original type: 'java.security.Provider'
      * @return original return type: 'java.security.SecureRandom'
      */
-    static getInstance(var0: string | null, var1: java_security_SecureRandomParameters | JavaInterfaceProxy<java_security_SecureRandomParametersInterface> | null): Promise<SecureRandom | null>;
+    static getInstance(var0: string | null, var1: java_security_SecureRandomParameters | JavaInterfaceProxy<java_security_SecureRandomParametersInterface> | null, var2: java_security_Provider | null): Promise<SecureRandom | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.security.SecureRandomParameters'
+     * @param var2 original type: 'java.security.Provider'
      * @return original return type: 'java.security.SecureRandom'
      */
-    static getInstanceSync(var0: string | null, var1: java_security_SecureRandomParameters | JavaInterfaceProxy<java_security_SecureRandomParametersInterface> | null): SecureRandom | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.security.Provider'
-     * @return original return type: 'java.security.SecureRandom'
-     */
-    static getInstance(var0: string | null, var1: java_security_Provider | null): Promise<SecureRandom | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.security.Provider'
-     * @return original return type: 'java.security.SecureRandom'
-     */
-    static getInstanceSync(var0: string | null, var1: java_security_Provider | null): SecureRandom | null;
+    static getInstanceSync(var0: string | null, var1: java_security_SecureRandomParameters | JavaInterfaceProxy<java_security_SecureRandomParametersInterface> | null, var2: java_security_Provider | null): SecureRandom | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.security.SecureRandom'
@@ -562,16 +550,6 @@ export declare class SecureRandomClass extends JavaClass {
      */
     static getInstanceSync(var0: string | null): SecureRandom | null;
     /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'void'
-     */
-    setSeed(var0: Buffer | null): Promise<void>;
-    /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'void'
-     */
-    setSeedSync(var0: Buffer | null): void;
-    /**
      * @param var0 original type: 'long'
      * @return original return type: 'void'
      */
@@ -581,6 +559,16 @@ export declare class SecureRandomClass extends JavaClass {
      * @return original return type: 'void'
      */
     setSeedSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @param var0 original type: 'byte[]'
+     * @return original return type: 'void'
+     */
+    setSeed(var0: Buffer | null): Promise<void>;
+    /**
+     * @param var0 original type: 'byte[]'
+     * @return original return type: 'void'
+     */
+    setSeedSync(var0: Buffer | null): void;
     /**
      * @param var0 original type: 'byte[]'
      */

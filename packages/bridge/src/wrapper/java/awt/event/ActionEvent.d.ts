@@ -28,16 +28,6 @@ export declare class ActionEventClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -56,6 +46,16 @@ export declare class ActionEventClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'void'
      */
@@ -123,14 +123,6 @@ export declare class ActionEventClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
-     * @return original return type: 'int'
-     */
-    getModifiers(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    getModifiersSync(): number;
-    /**
      * @return original return type: 'java.lang.String'
      */
     getActionCommand(): Promise<string | null>;
@@ -138,6 +130,14 @@ export declare class ActionEventClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getActionCommandSync(): string | null;
+    /**
+     * @return original return type: 'int'
+     */
+    getModifiers(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    getModifiersSync(): number;
     /**
      * Original type: 'long'
      */
@@ -250,6 +250,19 @@ export declare class ActionEventClass extends JavaClass {
      * @param var0 original type: 'java.lang.Object'
      * @param var1 original type: 'int'
      * @param var2 original type: 'java.lang.String'
+     */
+    constructor(var0: BasicOrJavaType | null, var1: java_lang_Integer | number, var2: string | null);
+    /**
+     * @param var0 original type: 'java.lang.Object'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'java.awt.event.ActionEvent'
+     */
+    static newInstanceAsync(var0: BasicOrJavaType | null, var1: java_lang_Integer | number, var2: string | null): Promise<ActionEvent>;
+    /**
+     * @param var0 original type: 'java.lang.Object'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.lang.String'
      * @param var3 original type: 'long'
      * @param var4 original type: 'int'
      */
@@ -278,19 +291,6 @@ export declare class ActionEventClass extends JavaClass {
      * @return original return type: 'java.awt.event.ActionEvent'
      */
     static newInstanceAsync(var0: BasicOrJavaType | null, var1: java_lang_Integer | number, var2: string | null, var3: java_lang_Integer | number): Promise<ActionEvent>;
-    /**
-     * @param var0 original type: 'java.lang.Object'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.lang.String'
-     */
-    constructor(var0: BasicOrJavaType | null, var1: java_lang_Integer | number, var2: string | null);
-    /**
-     * @param var0 original type: 'java.lang.Object'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'java.awt.event.ActionEvent'
-     */
-    static newInstanceAsync(var0: BasicOrJavaType | null, var1: java_lang_Integer | number, var2: string | null): Promise<ActionEvent>;
 }
 declare const ActionEvent_base: typeof ActionEventClass;
 /**

@@ -20,16 +20,6 @@ export declare class DataBufferClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -49,6 +39,16 @@ export declare class DataBufferClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
      * @return original return type: 'int'
      */
     getNumBanks(): Promise<number>;
@@ -56,16 +56,6 @@ export declare class DataBufferClass extends JavaClass {
      * @return original return type: 'int'
      */
     getNumBanksSync(): number;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    static getDataTypeSize(var0: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    static getDataTypeSizeSync(var0: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
@@ -88,6 +78,16 @@ export declare class DataBufferClass extends JavaClass {
      * @return original return type: 'double'
      */
     getElemDoubleSync(var0: java_lang_Integer | number): number;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    static getDataTypeSize(var0: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    static getDataTypeSizeSync(var0: java_lang_Integer | number): number;
     /**
      * @return original return type: 'int'
      */
@@ -234,6 +234,16 @@ export declare class DataBufferClass extends JavaClass {
     setElemSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'int'
+     * @return original return type: 'float'
+     */
+    getElemFloat(var0: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'float'
+     */
+    getElemFloatSync(var0: java_lang_Integer | number): number;
+    /**
+     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'float'
      */
@@ -246,26 +256,6 @@ export declare class DataBufferClass extends JavaClass {
     getElemFloatSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'int'
-     * @return original return type: 'float'
-     */
-    getElemFloat(var0: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'float'
-     */
-    getElemFloatSync(var0: java_lang_Integer | number): number;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getElem(var0: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getElemSync(var0: java_lang_Integer | number): number;
-    /**
-     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'int'
      */
@@ -276,6 +266,16 @@ export declare class DataBufferClass extends JavaClass {
      * @return original return type: 'int'
      */
     getElemSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): number;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getElem(var0: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getElemSync(var0: java_lang_Integer | number): number;
     /**
      * Original type: 'int'
      */

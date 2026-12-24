@@ -33,16 +33,6 @@ export declare class OptionClass extends JavaClass {
     setRequiredSync(var0: java_lang_Boolean | boolean): void;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -61,6 +51,16 @@ export declare class OptionClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -138,14 +138,6 @@ export declare class OptionClass extends JavaClass {
      */
     setLongOptSync(var0: string | null): void;
     /**
-     * @return original return type: 'boolean'
-     */
-    hasArgs(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasArgsSync(): boolean;
-    /**
      * @return original return type: 'int'
      */
     hashCode(): Promise<number>;
@@ -153,6 +145,14 @@ export declare class OptionClass extends JavaClass {
      * @return original return type: 'int'
      */
     hashCodeSync(): number;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasArgs(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasArgsSync(): boolean;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
@@ -163,14 +163,6 @@ export declare class OptionClass extends JavaClass {
      * @return original return type: 'void'
      */
     setArgsSync(var0: java_lang_Integer | number): void;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasArg(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasArgSync(): boolean;
     /**
      * @return original return type: 'org.apache.commons.cli.Option$Builder'
      */
@@ -190,6 +182,14 @@ export declare class OptionClass extends JavaClass {
      */
     static builderSync(var0: string | null): org_apache_commons_cli_Option$Builder | null;
     /**
+     * @return original return type: 'boolean'
+     */
+    hasArg(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasArgSync(): boolean;
+    /**
      * @return original return type: 'org.apache.commons.cli.DeprecatedAttributes'
      */
     getDeprecated(): Promise<org_apache_commons_cli_DeprecatedAttributes | null>;
@@ -208,14 +208,6 @@ export declare class OptionClass extends JavaClass {
      */
     addValueSync(var0: string | null): boolean;
     /**
-     * @return original return type: 'boolean'
-     */
-    isRequired(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isRequiredSync(): boolean;
-    /**
      * @return original return type: 'java.lang.String'
      */
     getKey(): Promise<string | null>;
@@ -223,6 +215,14 @@ export declare class OptionClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getKeySync(): string | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isRequired(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isRequiredSync(): boolean;
     /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'void'
@@ -266,16 +266,6 @@ export declare class OptionClass extends JavaClass {
      */
     getArgNameSync(): string | null;
     /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'void'
-     */
-    setValueSeparator(var0: string | null): Promise<void>;
-    /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'void'
-     */
-    setValueSeparatorSync(var0: string | null): void;
-    /**
      * @param var0 original type: 'java.lang.Class'
      * @return original return type: 'void'
      */
@@ -296,14 +286,6 @@ export declare class OptionClass extends JavaClass {
      */
     setTypeSync(var0: BasicOrJavaType | null): void;
     /**
-     * @return original return type: 'boolean'
-     */
-    hasOptionalArg(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasOptionalArgSync(): boolean;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -314,6 +296,24 @@ export declare class OptionClass extends JavaClass {
      */
     setArgNameSync(var0: string | null): void;
     /**
+     * @param var0 original type: 'char'
+     * @return original return type: 'void'
+     */
+    setValueSeparator(var0: string | null): Promise<void>;
+    /**
+     * @param var0 original type: 'char'
+     * @return original return type: 'void'
+     */
+    setValueSeparatorSync(var0: string | null): void;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasOptionalArg(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasOptionalArgSync(): boolean;
+    /**
      * @return original return type: 'int'
      */
     getArgs(): Promise<number>;
@@ -321,14 +321,6 @@ export declare class OptionClass extends JavaClass {
      * @return original return type: 'int'
      */
     getArgsSync(): number;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasLongOpt(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasLongOptSync(): boolean;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -358,13 +350,13 @@ export declare class OptionClass extends JavaClass {
      */
     getValueSync(var0: java_lang_Integer | number): string | null;
     /**
-     * @return original return type: 'java.lang.String'
+     * @return original return type: 'boolean'
      */
-    getOpt(): Promise<string | null>;
+    hasLongOpt(): Promise<boolean>;
     /**
-     * @return original return type: 'java.lang.String'
+     * @return original return type: 'boolean'
      */
-    getOptSync(): string | null;
+    hasLongOptSync(): boolean;
     /**
      * @return original return type: 'java.lang.Object'
      */
@@ -373,6 +365,14 @@ export declare class OptionClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     getTypeSync(): BasicOrJavaType | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getOpt(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getOptSync(): string | null;
     /**
      * @param var0 original type: 'org.apache.commons.cli.Converter'
      * @return original return type: 'void'
@@ -384,14 +384,6 @@ export declare class OptionClass extends JavaClass {
      */
     setConverterSync(var0: org_apache_commons_cli_Converter | JavaInterfaceProxy<org_apache_commons_cli_ConverterInterface> | null): void;
     /**
-     * @return original return type: 'java.lang.String'
-     */
-    getLongOpt(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getLongOptSync(): string | null;
-    /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
      */
@@ -402,6 +394,14 @@ export declare class OptionClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
+     * @return original return type: 'java.lang.String'
+     */
+    getLongOpt(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getLongOptSync(): string | null;
+    /**
      * @return original return type: 'java.lang.Object'
      */
     clone(): Promise<BasicOrJavaType | null>;
@@ -409,14 +409,6 @@ export declare class OptionClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     cloneSync(): BasicOrJavaType | null;
-    /**
-     * @return original return type: 'org.apache.commons.cli.Converter'
-     */
-    getConverter(): Promise<org_apache_commons_cli_Converter | null>;
-    /**
-     * @return original return type: 'org.apache.commons.cli.Converter'
-     */
-    getConverterSync(): org_apache_commons_cli_Converter | null;
     /**
      * @return original return type: 'boolean'
      */
@@ -426,6 +418,14 @@ export declare class OptionClass extends JavaClass {
      */
     hasArgNameSync(): boolean;
     /**
+     * @return original return type: 'org.apache.commons.cli.Converter'
+     */
+    getConverter(): Promise<org_apache_commons_cli_Converter | null>;
+    /**
+     * @return original return type: 'org.apache.commons.cli.Converter'
+     */
+    getConverterSync(): org_apache_commons_cli_Converter | null;
+    /**
      * Original type: 'int'
      */
     static readonly UNLIMITED_VALUES: java_lang_Integer | number;
@@ -433,6 +433,17 @@ export declare class OptionClass extends JavaClass {
      * Original type: 'int'
      */
     static readonly UNINITIALIZED: java_lang_Integer | number;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     */
+    constructor(var0: string | null, var1: string | null);
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'org.apache.commons.cli.Option'
+     */
+    static newInstanceAsync(var0: string | null, var1: string | null): Promise<Option>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'boolean'
@@ -446,17 +457,6 @@ export declare class OptionClass extends JavaClass {
      * @return original return type: 'org.apache.commons.cli.Option'
      */
     static newInstanceAsync(var0: string | null, var1: java_lang_Boolean | boolean, var2: string | null): Promise<Option>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     */
-    constructor(var0: string | null, var1: string | null);
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'org.apache.commons.cli.Option'
-     */
-    static newInstanceAsync(var0: string | null, var1: string | null): Promise<Option>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'

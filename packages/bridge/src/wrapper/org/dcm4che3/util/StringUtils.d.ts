@@ -34,16 +34,6 @@ export declare class StringUtilsClass extends JavaClass {
     static isIPAddrSync(var0: string | null): boolean;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -63,6 +53,16 @@ export declare class StringUtilsClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'char'
@@ -76,6 +76,20 @@ export declare class StringUtilsClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     static cutSync(var0: string | null, var1: java_lang_Integer | number, var2: string | null): string | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    static getPropertyOrEnv(var0: string | null, var1: string | null, var2: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    static getPropertyOrEnvSync(var0: string | null, var1: string | null, var2: string | null): string | null;
     /**
      * @param var0 original type: 'float'
      * @return original return type: 'java.lang.String'
@@ -265,18 +279,6 @@ export declare class StringUtilsClass extends JavaClass {
      */
     static isUpperCaseSync(var0: string | null): boolean;
     /**
-     * @param var0 original type: 'java.lang.String[]'
-     * @param var1 original type: 'char'
-     * @return original return type: 'java.lang.String'
-     */
-    static concat(var0: (string | null)[] | null, var1: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'java.lang.String[]'
-     * @param var1 original type: 'char'
-     * @return original return type: 'java.lang.String'
-     */
-    static concatSync(var0: (string | null)[] | null, var1: string | null): string | null;
-    /**
      * @param var0 original type: 'java.util.Collection'
      * @param var1 original type: 'char'
      * @return original return type: 'java.lang.String'
@@ -288,6 +290,18 @@ export declare class StringUtilsClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     static concatSync(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null, var1: string | null): string | null;
+    /**
+     * @param var0 original type: 'java.lang.String[]'
+     * @param var1 original type: 'char'
+     * @return original return type: 'java.lang.String'
+     */
+    static concat(var0: (string | null)[] | null, var1: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'java.lang.String[]'
+     * @param var1 original type: 'char'
+     * @return original return type: 'java.lang.String'
+     */
+    static concatSync(var0: (string | null)[] | null, var1: string | null): string | null;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @param var1 original type: 'java.lang.Object'
@@ -317,6 +331,16 @@ export declare class StringUtilsClass extends JavaClass {
      */
     static matchesSync(var0: string | null, var1: string | null, var2: java_lang_Boolean | boolean, var3: java_lang_Boolean | boolean): boolean;
     /**
+     * @param var0 original type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.String[]'
+     */
+    static maskNull(var0: (string | null)[] | null): Promise<(string | null)[] | null>;
+    /**
+     * @param var0 original type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.String[]'
+     */
+    static maskNullSync(var0: (string | null)[] | null): (string | null)[] | null;
+    /**
      * @param var0 original type: 'java.lang.Object'
      * @param var1 original type: 'java.lang.Object'
      * @return original return type: 'java.lang.Object'
@@ -328,16 +352,6 @@ export declare class StringUtilsClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     static maskNullSync(var0: BasicOrJavaType | null, var1: BasicOrJavaType | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'java.lang.String[]'
-     * @return original return type: 'java.lang.String[]'
-     */
-    static maskNull(var0: (string | null)[] | null): Promise<(string | null)[] | null>;
-    /**
-     * @param var0 original type: 'java.lang.String[]'
-     * @return original return type: 'java.lang.String[]'
-     */
-    static maskNullSync(var0: (string | null)[] | null): (string | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'boolean'

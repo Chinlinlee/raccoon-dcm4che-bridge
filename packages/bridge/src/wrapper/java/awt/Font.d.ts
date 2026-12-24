@@ -30,16 +30,6 @@ export declare class FontClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -58,6 +48,16 @@ export declare class FontClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -187,18 +187,6 @@ export declare class FontClass extends JavaClass {
      */
     getBaselineForSync(var0: string | null): number;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.awt.font.FontRenderContext'
-     * @return original return type: 'java.awt.font.LineMetrics'
-     */
-    getLineMetrics(var0: string | null, var1: java_awt_font_FontRenderContext | null): Promise<java_awt_font_LineMetrics | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.awt.font.FontRenderContext'
-     * @return original return type: 'java.awt.font.LineMetrics'
-     */
-    getLineMetricsSync(var0: string | null, var1: java_awt_font_FontRenderContext | null): java_awt_font_LineMetrics | null;
-    /**
      * @param var0 original type: 'java.text.CharacterIterator'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -230,6 +218,18 @@ export declare class FontClass extends JavaClass {
      * @return original return type: 'java.awt.font.LineMetrics'
      */
     getLineMetricsSync(var0: (string | null)[] | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_awt_font_FontRenderContext | null): java_awt_font_LineMetrics | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.awt.font.FontRenderContext'
+     * @return original return type: 'java.awt.font.LineMetrics'
+     */
+    getLineMetrics(var0: string | null, var1: java_awt_font_FontRenderContext | null): Promise<java_awt_font_LineMetrics | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.awt.font.FontRenderContext'
+     * @return original return type: 'java.awt.font.LineMetrics'
+     */
+    getLineMetricsSync(var0: string | null, var1: java_awt_font_FontRenderContext | null): java_awt_font_LineMetrics | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -275,14 +275,6 @@ export declare class FontClass extends JavaClass {
      */
     getSize2DSync(): number;
     /**
-     * @return original return type: 'boolean'
-     */
-    hasUniformLineMetrics(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasUniformLineMetricsSync(): boolean;
-    /**
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
     getTransform(): Promise<java_awt_geom_AffineTransform | null>;
@@ -290,6 +282,14 @@ export declare class FontClass extends JavaClass {
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
     getTransformSync(): java_awt_geom_AffineTransform | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasUniformLineMetrics(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasUniformLineMetricsSync(): boolean;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -323,6 +323,18 @@ export declare class FontClass extends JavaClass {
      */
     getStringBoundsSync(var0: (string | null)[] | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_awt_font_FontRenderContext | null): java_awt_geom_Rectangle2D | null;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.awt.font.FontRenderContext'
+     * @return original return type: 'java.awt.geom.Rectangle2D'
+     */
+    getStringBounds(var0: string | null, var1: java_awt_font_FontRenderContext | null): Promise<java_awt_geom_Rectangle2D | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.awt.font.FontRenderContext'
+     * @return original return type: 'java.awt.geom.Rectangle2D'
+     */
+    getStringBoundsSync(var0: string | null, var1: java_awt_font_FontRenderContext | null): java_awt_geom_Rectangle2D | null;
+    /**
      * @param var0 original type: 'java.text.CharacterIterator'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -338,18 +350,6 @@ export declare class FontClass extends JavaClass {
      * @return original return type: 'java.awt.geom.Rectangle2D'
      */
     getStringBoundsSync(var0: java_text_CharacterIterator | JavaInterfaceProxy<java_text_CharacterIteratorInterface> | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_awt_font_FontRenderContext | null): java_awt_geom_Rectangle2D | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.awt.font.FontRenderContext'
-     * @return original return type: 'java.awt.geom.Rectangle2D'
-     */
-    getStringBounds(var0: string | null, var1: java_awt_font_FontRenderContext | null): Promise<java_awt_geom_Rectangle2D | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.awt.font.FontRenderContext'
-     * @return original return type: 'java.awt.geom.Rectangle2D'
-     */
-    getStringBoundsSync(var0: string | null, var1: java_awt_font_FontRenderContext | null): java_awt_geom_Rectangle2D | null;
     /**
      * @param var0 original type: 'char'
      * @return original return type: 'boolean'
@@ -379,6 +379,16 @@ export declare class FontClass extends JavaClass {
      */
     getAttributesSync(): java_util_Map | null;
     /**
+     * @param var0 original type: 'java.awt.geom.AffineTransform'
+     * @return original return type: 'java.awt.Font'
+     */
+    deriveFont(var0: java_awt_geom_AffineTransform | null): Promise<Font | null>;
+    /**
+     * @param var0 original type: 'java.awt.geom.AffineTransform'
+     * @return original return type: 'java.awt.Font'
+     */
+    deriveFontSync(var0: java_awt_geom_AffineTransform | null): Font | null;
+    /**
      * @param var0 original type: 'float'
      * @return original return type: 'java.awt.Font'
      */
@@ -389,15 +399,25 @@ export declare class FontClass extends JavaClass {
      */
     deriveFontSync(var0: java_lang_Float | number): Font | null;
     /**
-     * @param var0 original type: 'java.awt.geom.AffineTransform'
+     * @param var0 original type: 'int'
      * @return original return type: 'java.awt.Font'
      */
-    deriveFont(var0: java_awt_geom_AffineTransform | null): Promise<Font | null>;
+    deriveFont(var0: java_lang_Integer | number): Promise<Font | null>;
     /**
-     * @param var0 original type: 'java.awt.geom.AffineTransform'
+     * @param var0 original type: 'int'
      * @return original return type: 'java.awt.Font'
      */
-    deriveFontSync(var0: java_awt_geom_AffineTransform | null): Font | null;
+    deriveFontSync(var0: java_lang_Integer | number): Font | null;
+    /**
+     * @param var0 original type: 'java.util.Map'
+     * @return original return type: 'java.awt.Font'
+     */
+    deriveFont(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Promise<Font | null>;
+    /**
+     * @param var0 original type: 'java.util.Map'
+     * @return original return type: 'java.awt.Font'
+     */
+    deriveFontSync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Font | null;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'java.awt.geom.AffineTransform'
@@ -422,26 +442,6 @@ export declare class FontClass extends JavaClass {
      * @return original return type: 'java.awt.Font'
      */
     deriveFontSync(var0: java_lang_Integer | number, var1: java_lang_Float | number): Font | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.awt.Font'
-     */
-    deriveFont(var0: java_lang_Integer | number): Promise<Font | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.awt.Font'
-     */
-    deriveFontSync(var0: java_lang_Integer | number): Font | null;
-    /**
-     * @param var0 original type: 'java.util.Map'
-     * @return original return type: 'java.awt.Font'
-     */
-    deriveFont(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Promise<Font | null>;
-    /**
-     * @param var0 original type: 'java.util.Map'
-     * @return original return type: 'java.awt.Font'
-     */
-    deriveFontSync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Font | null;
     /**
      * @return original return type: 'boolean'
      */
@@ -483,19 +483,15 @@ export declare class FontClass extends JavaClass {
      */
     getItalicAngleSync(): number;
     /**
-     * @param var0 original type: 'char[]'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
+     * @param var0 original type: 'java.lang.String'
      * @return original return type: 'int'
      */
-    canDisplayUpTo(var0: (string | null)[] | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<number>;
+    canDisplayUpTo(var0: string | null): Promise<number>;
     /**
-     * @param var0 original type: 'char[]'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
+     * @param var0 original type: 'java.lang.String'
      * @return original return type: 'int'
      */
-    canDisplayUpToSync(var0: (string | null)[] | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): number;
+    canDisplayUpToSync(var0: string | null): number;
     /**
      * @param var0 original type: 'java.text.CharacterIterator'
      * @param var1 original type: 'int'
@@ -511,27 +507,19 @@ export declare class FontClass extends JavaClass {
      */
     canDisplayUpToSync(var0: java_text_CharacterIterator | JavaInterfaceProxy<java_text_CharacterIteratorInterface> | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): number;
     /**
-     * @param var0 original type: 'java.lang.String'
+     * @param var0 original type: 'char[]'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
      * @return original return type: 'int'
      */
-    canDisplayUpTo(var0: string | null): Promise<number>;
+    canDisplayUpTo(var0: (string | null)[] | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<number>;
     /**
-     * @param var0 original type: 'java.lang.String'
+     * @param var0 original type: 'char[]'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
      * @return original return type: 'int'
      */
-    canDisplayUpToSync(var0: string | null): number;
-    /**
-     * @param var0 original type: 'java.awt.font.FontRenderContext'
-     * @param var1 original type: 'char[]'
-     * @return original return type: 'java.awt.font.GlyphVector'
-     */
-    createGlyphVector(var0: java_awt_font_FontRenderContext | null, var1: (string | null)[] | null): Promise<java_awt_font_GlyphVector | null>;
-    /**
-     * @param var0 original type: 'java.awt.font.FontRenderContext'
-     * @param var1 original type: 'char[]'
-     * @return original return type: 'java.awt.font.GlyphVector'
-     */
-    createGlyphVectorSync(var0: java_awt_font_FontRenderContext | null, var1: (string | null)[] | null): java_awt_font_GlyphVector | null;
+    canDisplayUpToSync(var0: (string | null)[] | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'java.awt.font.FontRenderContext'
      * @param var1 original type: 'java.text.CharacterIterator'
@@ -544,6 +532,18 @@ export declare class FontClass extends JavaClass {
      * @return original return type: 'java.awt.font.GlyphVector'
      */
     createGlyphVectorSync(var0: java_awt_font_FontRenderContext | null, var1: java_text_CharacterIterator | JavaInterfaceProxy<java_text_CharacterIteratorInterface> | null): java_awt_font_GlyphVector | null;
+    /**
+     * @param var0 original type: 'java.awt.font.FontRenderContext'
+     * @param var1 original type: 'char[]'
+     * @return original return type: 'java.awt.font.GlyphVector'
+     */
+    createGlyphVector(var0: java_awt_font_FontRenderContext | null, var1: (string | null)[] | null): Promise<java_awt_font_GlyphVector | null>;
+    /**
+     * @param var0 original type: 'java.awt.font.FontRenderContext'
+     * @param var1 original type: 'char[]'
+     * @return original return type: 'java.awt.font.GlyphVector'
+     */
+    createGlyphVectorSync(var0: java_awt_font_FontRenderContext | null, var1: (string | null)[] | null): java_awt_font_GlyphVector | null;
     /**
      * @param var0 original type: 'java.awt.font.FontRenderContext'
      * @param var1 original type: 'java.lang.String'
@@ -619,16 +619,6 @@ export declare class FontClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
-     * @param var0 original type: 'java.util.Map'
-     * @return original return type: 'java.awt.Font'
-     */
-    static getFont(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Promise<Font | null>;
-    /**
-     * @param var0 original type: 'java.util.Map'
-     * @return original return type: 'java.awt.Font'
-     */
-    static getFontSync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Font | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.awt.Font'
      * @return original return type: 'java.awt.Font'
@@ -650,6 +640,16 @@ export declare class FontClass extends JavaClass {
      * @return original return type: 'java.awt.Font'
      */
     static getFontSync(var0: string | null): Font | null;
+    /**
+     * @param var0 original type: 'java.util.Map'
+     * @return original return type: 'java.awt.Font'
+     */
+    static getFont(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Promise<Font | null>;
+    /**
+     * @param var0 original type: 'java.util.Map'
+     * @return original return type: 'java.awt.Font'
+     */
+    static getFontSync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Font | null;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'java.io.InputStream'
@@ -761,15 +761,6 @@ export declare class FontClass extends JavaClass {
      */
     static readonly TYPE1_FONT: java_lang_Integer | number;
     /**
-     * @param var0 original type: 'java.util.Map'
-     */
-    constructor(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null);
-    /**
-     * @param var0 original type: 'java.util.Map'
-     * @return original return type: 'java.awt.Font'
-     */
-    static newInstanceAsync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Promise<Font>;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -782,6 +773,15 @@ export declare class FontClass extends JavaClass {
      * @return original return type: 'java.awt.Font'
      */
     static newInstanceAsync(var0: string | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<Font>;
+    /**
+     * @param var0 original type: 'java.util.Map'
+     */
+    constructor(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null);
+    /**
+     * @param var0 original type: 'java.util.Map'
+     * @return original return type: 'java.awt.Font'
+     */
+    static newInstanceAsync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Promise<Font>;
 }
 declare const Font_base: typeof FontClass;
 /**

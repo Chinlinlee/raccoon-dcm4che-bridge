@@ -26,16 +26,6 @@ export declare class CommonExtendedNegotiationClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -55,13 +45,15 @@ export declare class CommonExtendedNegotiationClass extends JavaClass {
      */
     waitSync(): void;
     /**
-     * @return original return type: 'java.lang.String'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    getServiceClassUID(): Promise<string | null>;
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
     /**
-     * @return original return type: 'java.lang.String'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    getServiceClassUIDSync(): string | null;
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'int'
      */
@@ -70,6 +62,14 @@ export declare class CommonExtendedNegotiationClass extends JavaClass {
      * @return original return type: 'int'
      */
     getRelatedGeneralSOPClassUIDsLengthSync(): number;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getServiceClassUID(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getServiceClassUIDSync(): string | null;
     /**
      * @return original return type: 'int'
      */

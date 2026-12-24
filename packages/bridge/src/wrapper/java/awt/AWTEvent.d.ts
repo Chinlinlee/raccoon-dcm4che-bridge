@@ -9,14 +9,6 @@ import { Integer as java_lang_Integer } from "./../lang/Integer";
  */
 export declare class AWTEventClass extends JavaClass {
     /**
-     * @return original return type: 'java.lang.String'
-     */
-    paramString(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    paramStringSync(): string | null;
-    /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
@@ -27,6 +19,14 @@ export declare class AWTEventClass extends JavaClass {
      */
     setSourceSync(var0: BasicOrJavaType | null): void;
     /**
+     * @return original return type: 'java.lang.String'
+     */
+    paramString(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    paramStringSync(): string | null;
+    /**
      * @return original return type: 'java.lang.Class'
      */
     getClass(): Promise<java_lang_Class>;
@@ -34,16 +34,6 @@ export declare class AWTEventClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -64,6 +54,16 @@ export declare class AWTEventClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.lang.Object'
      */

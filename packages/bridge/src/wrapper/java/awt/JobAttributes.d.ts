@@ -2,8 +2,8 @@ import { JavaClass, BasicOrJavaType } from "java-bridge";
 import { Class as java_lang_Class } from "./../lang/Class";
 import { Long as java_lang_Long } from "./../lang/Long";
 import { Integer as java_lang_Integer } from "./../lang/Integer";
-import { JobAttributes$DefaultSelectionType as java_awt_JobAttributes$DefaultSelectionType } from "./JobAttributes$DefaultSelectionType";
 import { JobAttributes$DestinationType as java_awt_JobAttributes$DestinationType } from "./JobAttributes$DestinationType";
+import { JobAttributes$DefaultSelectionType as java_awt_JobAttributes$DefaultSelectionType } from "./JobAttributes$DefaultSelectionType";
 import { JobAttributes$MultipleDocumentHandlingType as java_awt_JobAttributes$MultipleDocumentHandlingType } from "./JobAttributes$MultipleDocumentHandlingType";
 import { JobAttributes$SidesType as java_awt_JobAttributes$SidesType } from "./JobAttributes$SidesType";
 import { JobAttributes$DialogType as java_awt_JobAttributes$DialogType } from "./JobAttributes$DialogType";
@@ -31,16 +31,6 @@ export declare class JobAttributesClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -60,13 +50,15 @@ export declare class JobAttributesClass extends JavaClass {
      */
     waitSync(): void;
     /**
-     * @return original return type: 'java.awt.JobAttributes$DefaultSelectionType'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    getDefaultSelection(): Promise<java_awt_JobAttributes$DefaultSelectionType | null>;
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
     /**
-     * @return original return type: 'java.awt.JobAttributes$DefaultSelectionType'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    getDefaultSelectionSync(): java_awt_JobAttributes$DefaultSelectionType | null;
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.awt.JobAttributes$DestinationType'
      */
@@ -75,6 +67,14 @@ export declare class JobAttributesClass extends JavaClass {
      * @return original return type: 'java.awt.JobAttributes$DestinationType'
      */
     getDestinationSync(): java_awt_JobAttributes$DestinationType | null;
+    /**
+     * @return original return type: 'java.awt.JobAttributes$DefaultSelectionType'
+     */
+    getDefaultSelection(): Promise<java_awt_JobAttributes$DefaultSelectionType | null>;
+    /**
+     * @return original return type: 'java.awt.JobAttributes$DefaultSelectionType'
+     */
+    getDefaultSelectionSync(): java_awt_JobAttributes$DefaultSelectionType | null;
     /**
      * @return original return type: 'int'
      */
@@ -362,6 +362,15 @@ export declare class JobAttributesClass extends JavaClass {
      */
     getMinPageSync(): number;
     /**
+     * @param var0 original type: 'java.awt.JobAttributes'
+     */
+    constructor(var0: JobAttributesClass | null);
+    /**
+     * @param var0 original type: 'java.awt.JobAttributes'
+     * @return original return type: 'java.awt.JobAttributes'
+     */
+    static newInstanceAsync(var0: JobAttributesClass | null): Promise<JobAttributes>;
+    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'java.awt.JobAttributes$DefaultSelectionType'
      * @param var2 original type: 'java.awt.JobAttributes$DestinationType'
@@ -390,15 +399,6 @@ export declare class JobAttributesClass extends JavaClass {
      * @return original return type: 'java.awt.JobAttributes'
      */
     static newInstanceAsync(var0: java_lang_Integer | number, var1: java_awt_JobAttributes$DefaultSelectionType | null, var2: java_awt_JobAttributes$DestinationType | null, var3: java_awt_JobAttributes$DialogType | null, var4: string | null, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_awt_JobAttributes$MultipleDocumentHandlingType | null, var8: ((java_lang_Integer | number)[] | null)[] | null, var9: string | null, var10: java_awt_JobAttributes$SidesType | null): Promise<JobAttributes>;
-    /**
-     * @param var0 original type: 'java.awt.JobAttributes'
-     */
-    constructor(var0: JobAttributesClass | null);
-    /**
-     * @param var0 original type: 'java.awt.JobAttributes'
-     * @return original return type: 'java.awt.JobAttributes'
-     */
-    static newInstanceAsync(var0: JobAttributesClass | null): Promise<JobAttributes>;
     constructor();
     /**
      * @return original return type: 'java.awt.JobAttributes'
