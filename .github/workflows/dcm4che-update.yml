@@ -62,6 +62,31 @@ jobs:
           node-version: "22"
           cache: pnpm
 
+      - name: Cache Maven repository
+        if: steps.existing.outputs.count == '0'
+        uses: actions/cache@v4
+        with:
+          path: ~/.m2/repository
+          key: ${{ runner.os }}-m2-${{ hashFiles('**/pom.xml') }}
+          restore-keys: |
+            ${{ runner.os }}-m2-
+
+      - name: Use Google mirror for Maven Central
+        if: steps.existing.outputs.count == '0'
+        run: |
+          mkdir -p ~/.m2
+          cat > ~/.m2/settings.xml <<'EOF'
+          <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0">
+            <mirrors>
+              <mirror>
+                <id>google-maven-central</id>
+                <mirrorOf>central</mirrorOf>
+                <url>https://maven-central.storage-download.googleapis.com/maven2</url>
+              </mirror>
+            </mirrors>
+          </settings>
+          EOF
+
       - name: Install dependencies
         if: steps.existing.outputs.count == '0'
         run: pnpm install --frozen-lockfile

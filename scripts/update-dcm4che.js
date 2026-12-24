@@ -240,10 +240,12 @@ async function main() {
             bumpPoms(currentVersion, latestVersion, originals);
         }
 
+        // -U: force update checks so a previously failed download
+        // (*.lastUpdated) does not poison later runs on a cold cache.
         currentStep = "building dcm777-aggregator (Maven)";
-        run("mvn", ["-f", path.join("dcm777-aggregator", "pom.xml"), "clean", "package", "-B"]);
+        run("mvn", ["-f", path.join("dcm777-aggregator", "pom.xml"), "clean", "package", "-B", "-U"]);
         currentStep = "building dcm777 (Maven)";
-        run("mvn", ["-f", path.join("dcm777", "pom.xml"), "clean", "package", "-B"]);
+        run("mvn", ["-f", path.join("dcm777", "pom.xml"), "clean", "package", "-B", "-U"]);
 
         currentStep = "staging replacement lib";
         const staging = stageLib(latestVersion, workDir);
