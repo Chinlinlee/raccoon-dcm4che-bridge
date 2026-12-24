@@ -33,17 +33,26 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          # Node 24 ships npm >= 11.5.1, required for Trusted Publishing.
+          node-version: "24"
           cache: pnpm
-          # Required for Trusted Publishing. Do NOT set NODE_AUTH_TOKEN:
-          # an empty/static token disables the OIDC exchange.
           registry-url: "https://registry.npmjs.org"
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
       - name: Publish packages
-        run: ./node_modules/.bin/changeset publish
+        run: |
+          # setup-node writes an _authToken line (backed by the
+          # NODE_AUTH_TOKEN placeholder env var) into a temp .npmrc.
+          # pnpm then believes credentials are configured and skips the
+          # OIDC trusted-publisher exchange, PUTting unauthenticated
+          # (registry replies 404). Remove both so pnpm exchanges the
+          # GitHub OIDC token instead.
+          unset NODE_AUTH_TOKEN
+          sed -i '/_authToken/d' "${NPM_CONFIG_USERCONFIG:-$HOME/.npmrc}" || true
+          test -n "$ACTIONS_ID_TOKEN_REQUEST_URL" && echo "OIDC endpoint present"
+          ./node_modules/.bin/changeset publish
 
       - name: Push release tags
         run: git push --tags
