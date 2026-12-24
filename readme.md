@@ -111,6 +111,20 @@ node test.js
 
 Replace `native-win32-x64` and the `.tgz` version suffix with the package for your platform if needed.
 
+### Automated dcm4che updates
+
+dcm4che version bumps are automated (spec: issue #3, plan: issue #4). A scheduled GitHub Actions workflow (`.github/workflows/dcm4che-update.yml`, daily) checks for a new dcm4che release; when one exists it runs the update script, verifies with the full test suite, and opens a single PR (`chore/dcm4che-auto-update`) for review. If any step fails, no PR is opened — only the workflow log remains. Publishing stays manual: after merging the update PR, release with the changeset flow below as usual.
+
+To run the same pipeline locally (requires JDK 17 for Maven and the definition generator):
+
+```bash
+pnpm update:dcm4che             # update to the latest dcm4che release (no-op if current)
+pnpm update:dcm4che -- --dry-run  # report what would change, write nothing
+pnpm update:dcm4che -- --force --version=5.34.3  # rebuild at a pinned version (drills)
+```
+
+The script bumps the `dcm777` parent version (`dcm777/pom.xml`, source now lives in this repo at `dcm777/`), rebuilds all jars via Maven resolution (`dcm777-aggregator/` reproduces the `lib` set; note `org.dcm4che` and weasis artifacts are resolved from their upstream Maven repositories, not Maven Central), replaces `packages/bridge/src/javaNode/dcm4chee/lib`, regenerates the TypeScript definitions, and writes a minor changeset. Any failure restores the previous poms and `lib`.
+
 Publishing uses [Changesets](https://github.com/changesets/changesets):
 
 ```bash

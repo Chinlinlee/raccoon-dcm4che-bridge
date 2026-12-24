@@ -1,0 +1,120 @@
+name: Update dcm4che
+
+# Scheduled pipeline (spec issue #3): detect a new dcm4che release, run the
+# update script, verify with the test suite, and open one PR for review.
+# Verification failure (here or in the script) fails the job and opens
+# nothing — only the Actions log remains, never a PR and never a publish.
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # daily, 06:00 UTC
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild at the detected version even if already up to date"
+        type: boolean
+        default: false
+      version:
+        description: "Pin target dcm4che version, e.g. 5.36.0 (default: latest release)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: dcm4che-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Skip if an update PR is already open
+        id: existing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(gh pr list --head chore/dcm4che-auto-update --state open --json number --jq 'length')
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+          if [ "$count" != "0" ]; then
+            echo "Open automated-update PR already exists; doing nothing."
+          fi
+
+      - uses: actions/setup-java@v4
+        if: steps.existing.outputs.count == '0'
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: pnpm/action-setup@v4
+        if: steps.existing.outputs.count == '0'
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        if: steps.existing.outputs.count == '0'
+        with:
+          node-version: "22"
+          cache: pnpm
+
+      - name: Install dependencies
+        if: steps.existing.outputs.count == '0'
+        run: pnpm install --frozen-lockfile
+
+      - name: Run update script
+        if: steps.existing.outputs.count == '0'
+        shell: bash
+        run: |
+          ARGS=""
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          if [ -n "${{ inputs.version }}" ]; then ARGS="$ARGS --version=${{ inputs.version }}"; fi
+          node scripts/update-dcm4che.js $ARGS
+
+      - name: Detect changes
+        if: steps.existing.outputs.count == '0'
+        id: changes
+        run: |
+          paths="dcm777/pom.xml dcm777-aggregator/pom.xml packages/bridge/src/javaNode packages/bridge/src/wrapper .changeset"
+          if [ -z "$(git status --porcelain -- $paths)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No update (already at latest dcm4che release)."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify (tests must pass before any PR)
+        if: steps.existing.outputs.count == '0' && steps.changes.outputs.changed == 'true'
+        run: pnpm --filter raccoon-dcm4che-bridge test
+
+      - name: Commit and open PR
+        if: steps.existing.outputs.count == '0' && steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          extract_version() {
+            grep -A2 '<artifactId>dcm4che-parent</artifactId>' | grep -o '<version>[^<]*</version>' | head -1 | sed 's/<[^>]*>//g'
+          }
+          NEW_VERSION=$(extract_version < dcm777/pom.xml)
+          OLD_VERSION=$(git show HEAD:dcm777/pom.xml | extract_version)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B chore/dcm4che-auto-update
+          git add dcm777/pom.xml dcm777-aggregator/pom.xml packages/bridge/src/javaNode packages/bridge/src/wrapper .changeset
+          git commit -m "chore: update dcm4che $OLD_VERSION -> $NEW_VERSION"
+          git push --force-with-lease origin chore/dcm4che-auto-update
+          gh pr create \
+            --base main \
+            --head chore/dcm4che-auto-update \
+            --title "chore: update dcm4che $OLD_VERSION -> $NEW_VERSION" \
+            --body "Automated dcm4che update from the scheduled workflow (spec #3).
+
+          - dcm4che: $OLD_VERSION -> $NEW_VERSION (via Maven resolution)
+          - dcm777 rebuilt, definitions regenerated, minor changeset included
+          - Verification in this workflow run passed (full jest suite, incl. converted example tests) before this PR was opened
+
+          Publishing still follows the manual changeset flow after merge."

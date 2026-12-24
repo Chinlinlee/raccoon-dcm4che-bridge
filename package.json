@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "test": "pnpm --filter raccoon-dcm4che-bridge test",
+    "update:dcm4che": "node scripts/update-dcm4che.js",
     "changeset": "changeset",
     "version-packages": "changeset version",
     "publish-packages": "changeset publish"
