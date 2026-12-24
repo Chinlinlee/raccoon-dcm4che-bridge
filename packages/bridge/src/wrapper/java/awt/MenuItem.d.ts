@@ -47,16 +47,6 @@ export declare class MenuItemClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -75,6 +65,16 @@ export declare class MenuItemClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -329,11 +329,6 @@ export declare class MenuItemClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getActionCommandSync(): string | null;
-    constructor();
-    /**
-     * @return original return type: 'java.awt.MenuItem'
-     */
-    static newInstanceAsync(): Promise<MenuItem>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.awt.MenuShortcut'
@@ -354,6 +349,11 @@ export declare class MenuItemClass extends JavaClass {
      * @return original return type: 'java.awt.MenuItem'
      */
     static newInstanceAsync(var0: string | null): Promise<MenuItem>;
+    constructor();
+    /**
+     * @return original return type: 'java.awt.MenuItem'
+     */
+    static newInstanceAsync(): Promise<MenuItem>;
 }
 declare const MenuItem_base: typeof MenuItemClass;
 /**

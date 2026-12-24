@@ -10,14 +10,6 @@ import { NamespaceContext as javax_xml_namespace_NamespaceContext } from "./../n
  */
 export declare class XMLStreamReaderClass extends JavaClass {
     /**
-     * @return original return type: 'int'
-     */
-    next(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    nextSync(): number;
-    /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.lang.String'
      */
@@ -28,13 +20,13 @@ export declare class XMLStreamReaderClass extends JavaClass {
      */
     getAttributeTypeSync(var0: java_lang_Integer | number): string | null;
     /**
-     * @return original return type: 'javax.xml.stream.Location'
+     * @return original return type: 'int'
      */
-    getLocation(): Promise<javax_xml_stream_Location | null>;
+    next(): Promise<number>;
     /**
-     * @return original return type: 'javax.xml.stream.Location'
+     * @return original return type: 'int'
      */
-    getLocationSync(): javax_xml_stream_Location | null;
+    nextSync(): number;
     /**
      * @return original return type: 'boolean'
      */
@@ -52,13 +44,13 @@ export declare class XMLStreamReaderClass extends JavaClass {
      */
     getPIDataSync(): string | null;
     /**
-     * @return original return type: 'javax.xml.namespace.QName'
+     * @return original return type: 'javax.xml.stream.Location'
      */
-    getName(): Promise<javax_xml_namespace_QName | null>;
+    getLocation(): Promise<javax_xml_stream_Location | null>;
     /**
-     * @return original return type: 'javax.xml.namespace.QName'
+     * @return original return type: 'javax.xml.stream.Location'
      */
-    getNameSync(): javax_xml_namespace_QName | null;
+    getLocationSync(): javax_xml_stream_Location | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.lang.String'
@@ -81,6 +73,14 @@ export declare class XMLStreamReaderClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getAttributeValueSync(var0: string | null, var1: string | null): string | null;
+    /**
+     * @return original return type: 'javax.xml.namespace.QName'
+     */
+    getName(): Promise<javax_xml_namespace_QName | null>;
+    /**
+     * @return original return type: 'javax.xml.namespace.QName'
+     */
+    getNameSync(): javax_xml_namespace_QName | null;
     /**
      * @return original return type: 'int'
      */
@@ -198,6 +198,14 @@ export declare class XMLStreamReaderClass extends JavaClass {
      */
     getVersionSync(): string | null;
     /**
+     * @return original return type: 'java.lang.String'
+     */
+    getPrefix(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getPrefixSync(): string | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.Object'
      */
@@ -207,14 +215,6 @@ export declare class XMLStreamReaderClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     getPropertySync(var0: string | null): BasicOrJavaType | null;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getPrefix(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getPrefixSync(): string | null;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -242,14 +242,6 @@ export declare class XMLStreamReaderClass extends JavaClass {
      */
     isAttributeSpecifiedSync(var0: java_lang_Integer | number): boolean;
     /**
-     * @return original return type: 'boolean'
-     */
-    hasNext(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasNextSync(): boolean;
-    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.String'
@@ -263,6 +255,14 @@ export declare class XMLStreamReaderClass extends JavaClass {
      * @return original return type: 'void'
      */
     requireSync(var0: java_lang_Integer | number, var1: string | null, var2: string | null): void;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasNext(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasNextSync(): boolean;
     /**
      * @return original return type: 'int'
      */
@@ -300,14 +300,6 @@ export declare class XMLStreamReaderClass extends JavaClass {
     /**
      * @return original return type: 'int'
      */
-    getTextLength(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    getTextLengthSync(): number;
-    /**
-     * @return original return type: 'int'
-     */
     getEventType(): Promise<number>;
     /**
      * @return original return type: 'int'
@@ -321,6 +313,14 @@ export declare class XMLStreamReaderClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getCharacterEncodingSchemeSync(): string | null;
+    /**
+     * @return original return type: 'int'
+     */
+    getTextLength(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    getTextLengthSync(): number;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -337,14 +337,6 @@ export declare class XMLStreamReaderClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     isEndElementSync(): boolean;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isStartElement(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isStartElementSync(): boolean;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -373,6 +365,14 @@ export declare class XMLStreamReaderClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getNamespaceURISync(var0: java_lang_Integer | number): string | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isStartElement(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isStartElementSync(): boolean;
     /**
      * @return original return type: 'boolean'
      */
@@ -483,18 +483,14 @@ export declare class XMLStreamReaderClass extends JavaClass {
  */
 export interface XMLStreamReaderInterface {
     /**
-     * @return original return type: 'int'
-     */
-    next(): number;
-    /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.lang.String'
      */
     getAttributeType(var0: java_lang_Integer | number): string | null;
     /**
-     * @return original return type: 'javax.xml.stream.Location'
+     * @return original return type: 'int'
      */
-    getLocation(): javax_xml_stream_Location | null;
+    next(): number;
     /**
      * @return original return type: 'boolean'
      */
@@ -504,9 +500,9 @@ export interface XMLStreamReaderInterface {
      */
     getPIData(): string | null;
     /**
-     * @return original return type: 'javax.xml.namespace.QName'
+     * @return original return type: 'javax.xml.stream.Location'
      */
-    getName(): javax_xml_namespace_QName | null;
+    getLocation(): javax_xml_stream_Location | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.lang.String'
@@ -518,6 +514,10 @@ export interface XMLStreamReaderInterface {
      * @return original return type: 'java.lang.String'
      */
     getAttributeValue(var0: string | null, var1: string | null): string | null;
+    /**
+     * @return original return type: 'javax.xml.namespace.QName'
+     */
+    getName(): javax_xml_namespace_QName | null;
     /**
      * @return original return type: 'int'
      */
@@ -577,14 +577,14 @@ export interface XMLStreamReaderInterface {
      */
     getVersion(): string | null;
     /**
+     * @return original return type: 'java.lang.String'
+     */
+    getPrefix(): string | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.Object'
      */
     getProperty(var0: string | null): BasicOrJavaType | null;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getPrefix(): string | null;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -599,16 +599,16 @@ export interface XMLStreamReaderInterface {
      */
     isAttributeSpecified(var0: java_lang_Integer | number): boolean;
     /**
-     * @return original return type: 'boolean'
-     */
-    hasNext(): boolean;
-    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
     require(var0: java_lang_Integer | number, var1: string | null, var2: string | null): void;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasNext(): boolean;
     /**
      * @return original return type: 'int'
      */
@@ -629,15 +629,15 @@ export interface XMLStreamReaderInterface {
     /**
      * @return original return type: 'int'
      */
-    getTextLength(): number;
-    /**
-     * @return original return type: 'int'
-     */
     getEventType(): number;
     /**
      * @return original return type: 'java.lang.String'
      */
     getCharacterEncodingScheme(): string | null;
+    /**
+     * @return original return type: 'int'
+     */
+    getTextLength(): number;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -646,10 +646,6 @@ export interface XMLStreamReaderInterface {
      * @return original return type: 'boolean'
      */
     isEndElement(): boolean;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isStartElement(): boolean;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -664,6 +660,10 @@ export interface XMLStreamReaderInterface {
      * @return original return type: 'java.lang.String'
      */
     getNamespaceURI(var0: java_lang_Integer | number): string | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isStartElement(): boolean;
     /**
      * @return original return type: 'boolean'
      */

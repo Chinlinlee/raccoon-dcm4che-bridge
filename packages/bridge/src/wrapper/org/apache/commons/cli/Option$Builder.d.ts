@@ -22,16 +22,6 @@ export declare class Option$BuilderClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -50,6 +40,26 @@ export declare class Option$BuilderClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.apache.commons.cli.Option$Builder'
+     */
+    numberOfArgs(var0: java_lang_Integer | number): Promise<Option$Builder | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.apache.commons.cli.Option$Builder'
+     */
+    numberOfArgsSync(var0: java_lang_Integer | number): Option$Builder | null;
     /**
      * @return original return type: 'org.apache.commons.cli.Option$Builder'
      */
@@ -78,16 +88,6 @@ export declare class Option$BuilderClass extends JavaClass {
      * @return original return type: 'org.apache.commons.cli.Option$Builder'
      */
     converterSync(var0: org_apache_commons_cli_Converter | JavaInterfaceProxy<org_apache_commons_cli_ConverterInterface> | null): Option$Builder | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.apache.commons.cli.Option$Builder'
-     */
-    numberOfArgs(var0: java_lang_Integer | number): Promise<Option$Builder | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.apache.commons.cli.Option$Builder'
-     */
-    numberOfArgsSync(var0: java_lang_Integer | number): Option$Builder | null;
     /**
      * @return original return type: 'void'
      */
@@ -177,14 +177,6 @@ export declare class Option$BuilderClass extends JavaClass {
      */
     hashCodeSync(): number;
     /**
-     * @return original return type: 'java.lang.Object'
-     */
-    get(): Promise<BasicOrJavaType | null>;
-    /**
-     * @return original return type: 'java.lang.Object'
-     */
-    getSync(): BasicOrJavaType | null;
-    /**
      * @return original return type: 'org.apache.commons.cli.Option'
      */
     get(): Promise<org_apache_commons_cli_Option | null>;
@@ -192,6 +184,14 @@ export declare class Option$BuilderClass extends JavaClass {
      * @return original return type: 'org.apache.commons.cli.Option'
      */
     getSync(): org_apache_commons_cli_Option | null;
+    /**
+     * @return original return type: 'java.lang.Object'
+     */
+    get(): Promise<BasicOrJavaType | null>;
+    /**
+     * @return original return type: 'java.lang.Object'
+     */
+    getSync(): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
@@ -202,6 +202,24 @@ export declare class Option$BuilderClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
+    /**
+     * @return original return type: 'org.apache.commons.cli.Option$Builder'
+     */
+    valueSeparator(): Promise<Option$Builder | null>;
+    /**
+     * @return original return type: 'org.apache.commons.cli.Option$Builder'
+     */
+    valueSeparatorSync(): Option$Builder | null;
+    /**
+     * @param var0 original type: 'char'
+     * @return original return type: 'org.apache.commons.cli.Option$Builder'
+     */
+    valueSeparator(var0: string | null): Promise<Option$Builder | null>;
+    /**
+     * @param var0 original type: 'char'
+     * @return original return type: 'org.apache.commons.cli.Option$Builder'
+     */
+    valueSeparatorSync(var0: string | null): Option$Builder | null;
     /**
      * @return original return type: 'org.apache.commons.cli.Option$Builder'
      */
@@ -220,24 +238,6 @@ export declare class Option$BuilderClass extends JavaClass {
      * @return original return type: 'org.apache.commons.cli.Option$Builder'
      */
     hasArgSync(var0: java_lang_Boolean | boolean): Option$Builder | null;
-    /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'org.apache.commons.cli.Option$Builder'
-     */
-    valueSeparator(var0: string | null): Promise<Option$Builder | null>;
-    /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'org.apache.commons.cli.Option$Builder'
-     */
-    valueSeparatorSync(var0: string | null): Option$Builder | null;
-    /**
-     * @return original return type: 'org.apache.commons.cli.Option$Builder'
-     */
-    valueSeparator(): Promise<Option$Builder | null>;
-    /**
-     * @return original return type: 'org.apache.commons.cli.Option$Builder'
-     */
-    valueSeparatorSync(): Option$Builder | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.apache.commons.cli.Option$Builder'

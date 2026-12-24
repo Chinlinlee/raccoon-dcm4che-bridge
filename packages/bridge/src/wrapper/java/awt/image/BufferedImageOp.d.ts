@@ -1,6 +1,6 @@
 import { JavaClass, InterfaceProxyOptions, JavaInterfaceProxy } from "java-bridge";
-import { BufferedImage as java_awt_image_BufferedImage } from "./BufferedImage";
 import { Point2D as java_awt_geom_Point2D } from "./../geom/Point2D";
+import { BufferedImage as java_awt_image_BufferedImage } from "./BufferedImage";
 import { Rectangle2D as java_awt_geom_Rectangle2D } from "./../geom/Rectangle2D";
 import { RenderingHints as java_awt_RenderingHints } from "./../RenderingHints";
 import { ColorModel as java_awt_image_ColorModel } from "./ColorModel";
@@ -10,18 +10,6 @@ import { ColorModel as java_awt_image_ColorModel } from "./ColorModel";
  * You should probably not edit this.
  */
 export declare class BufferedImageOpClass extends JavaClass {
-    /**
-     * @param var0 original type: 'java.awt.image.BufferedImage'
-     * @param var1 original type: 'java.awt.image.BufferedImage'
-     * @return original return type: 'java.awt.image.BufferedImage'
-     */
-    filter(var0: java_awt_image_BufferedImage | null, var1: java_awt_image_BufferedImage | null): Promise<java_awt_image_BufferedImage | null>;
-    /**
-     * @param var0 original type: 'java.awt.image.BufferedImage'
-     * @param var1 original type: 'java.awt.image.BufferedImage'
-     * @return original return type: 'java.awt.image.BufferedImage'
-     */
-    filterSync(var0: java_awt_image_BufferedImage | null, var1: java_awt_image_BufferedImage | null): java_awt_image_BufferedImage | null;
     /**
      * @param var0 original type: 'java.awt.geom.Point2D'
      * @param var1 original type: 'java.awt.geom.Point2D'
@@ -34,6 +22,18 @@ export declare class BufferedImageOpClass extends JavaClass {
      * @return original return type: 'java.awt.geom.Point2D'
      */
     getPoint2DSync(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): java_awt_geom_Point2D | null;
+    /**
+     * @param var0 original type: 'java.awt.image.BufferedImage'
+     * @param var1 original type: 'java.awt.image.BufferedImage'
+     * @return original return type: 'java.awt.image.BufferedImage'
+     */
+    filter(var0: java_awt_image_BufferedImage | null, var1: java_awt_image_BufferedImage | null): Promise<java_awt_image_BufferedImage | null>;
+    /**
+     * @param var0 original type: 'java.awt.image.BufferedImage'
+     * @param var1 original type: 'java.awt.image.BufferedImage'
+     * @return original return type: 'java.awt.image.BufferedImage'
+     */
+    filterSync(var0: java_awt_image_BufferedImage | null, var1: java_awt_image_BufferedImage | null): java_awt_image_BufferedImage | null;
     /**
      * @param var0 original type: 'java.awt.image.BufferedImage'
      * @return original return type: 'java.awt.geom.Rectangle2D'
@@ -78,17 +78,17 @@ export declare class BufferedImageOpClass extends JavaClass {
  */
 export interface BufferedImageOpInterface {
     /**
-     * @param var0 original type: 'java.awt.image.BufferedImage'
-     * @param var1 original type: 'java.awt.image.BufferedImage'
-     * @return original return type: 'java.awt.image.BufferedImage'
-     */
-    filter(var0: java_awt_image_BufferedImage | null, var1: java_awt_image_BufferedImage | null): java_awt_image_BufferedImage | null;
-    /**
      * @param var0 original type: 'java.awt.geom.Point2D'
      * @param var1 original type: 'java.awt.geom.Point2D'
      * @return original return type: 'java.awt.geom.Point2D'
      */
     getPoint2D(var0: java_awt_geom_Point2D | null, var1: java_awt_geom_Point2D | null): java_awt_geom_Point2D | null;
+    /**
+     * @param var0 original type: 'java.awt.image.BufferedImage'
+     * @param var1 original type: 'java.awt.image.BufferedImage'
+     * @return original return type: 'java.awt.image.BufferedImage'
+     */
+    filter(var0: java_awt_image_BufferedImage | null, var1: java_awt_image_BufferedImage | null): java_awt_image_BufferedImage | null;
     /**
      * @param var0 original type: 'java.awt.image.BufferedImage'
      * @return original return type: 'java.awt.geom.Rectangle2D'

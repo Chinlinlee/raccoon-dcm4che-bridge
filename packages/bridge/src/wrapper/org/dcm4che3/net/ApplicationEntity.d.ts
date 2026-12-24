@@ -68,14 +68,6 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     setDimseRQHandlerSync(var0: org_dcm4che3_net_DimseRQHandler | JavaInterfaceProxy<org_dcm4che3_net_DimseRQHandlerInterface> | null): void;
     /**
-     * @return original return type: 'boolean'
-     */
-    isRoleSelectionNegotiationLenient(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isRoleSelectionNegotiationLenientSync(): boolean;
-    /**
      * @return original return type: 'java.util.Collection'
      */
     getTransferCapabilities(): Promise<java_util_Collection | null>;
@@ -86,11 +78,11 @@ export declare class ApplicationEntityClass extends JavaClass {
     /**
      * @return original return type: 'boolean'
      */
-    isInstalled(): Promise<boolean>;
+    isRoleSelectionNegotiationLenient(): Promise<boolean>;
     /**
      * @return original return type: 'boolean'
      */
-    isInstalledSync(): boolean;
+    isRoleSelectionNegotiationLenientSync(): boolean;
     /**
      * @param var0 original type: 'java.lang.String[]'
      * @return original return type: 'void'
@@ -101,6 +93,14 @@ export declare class ApplicationEntityClass extends JavaClass {
      * @return original return type: 'void'
      */
     setSupportedCharacterSetsSync(var0: (string | null)[] | null): void;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isInstalled(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isInstalledSync(): boolean;
     /**
      * @return original return type: 'java.lang.String[]'
      */
@@ -208,6 +208,16 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     getAEExtensionNotNullSync(var0: java_lang_Class | null): org_dcm4che3_net_AEExtension | null;
     /**
+     * @param var0 original type: 'java.lang.String[]'
+     * @return original return type: 'void'
+     */
+    setPreferredTransferSyntaxes(var0: (string | null)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String[]'
+     * @return original return type: 'void'
+     */
+    setPreferredTransferSyntaxesSync(var0: (string | null)[] | null): void;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'boolean'
      */
@@ -227,16 +237,6 @@ export declare class ApplicationEntityClass extends JavaClass {
      * @return original return type: 'void'
      */
     addConnectionSync(var0: org_dcm4che3_net_Connection | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String[]'
-     * @return original return type: 'void'
-     */
-    setPreferredTransferSyntaxes(var0: (string | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String[]'
-     * @return original return type: 'void'
-     */
-    setPreferredTransferSyntaxesSync(var0: (string | null)[] | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'org.dcm4che3.net.TransferCapability$Role'
@@ -340,16 +340,6 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     getSupportedCharacterSetsSync(): (string | null)[] | null;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
-     * @return original return type: 'org.dcm4che3.net.CompatibleConnection'
-     */
-    findCompatibleConnection(var0: ApplicationEntityClass | null): Promise<org_dcm4che3_net_CompatibleConnection | null>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
-     * @return original return type: 'org.dcm4che3.net.CompatibleConnection'
-     */
-    findCompatibleConnectionSync(var0: ApplicationEntityClass | null): org_dcm4che3_net_CompatibleConnection | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.net.Connection'
      * @return original return type: 'org.dcm4che3.net.Connection'
      */
@@ -360,15 +350,15 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     findCompatibleConnectionSync(var0: org_dcm4che3_net_Connection | null): org_dcm4che3_net_Connection | null;
     /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
+     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
+     * @return original return type: 'org.dcm4che3.net.CompatibleConnection'
      */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    findCompatibleConnection(var0: ApplicationEntityClass | null): Promise<org_dcm4che3_net_CompatibleConnection | null>;
     /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
+     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
+     * @return original return type: 'org.dcm4che3.net.CompatibleConnection'
      */
-    waitSync(var0: java_lang_Long | bigint | number): void;
+    findCompatibleConnectionSync(var0: ApplicationEntityClass | null): org_dcm4che3_net_CompatibleConnection | null;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -389,6 +379,16 @@ export declare class ApplicationEntityClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.Boolean'
      * @return original return type: 'void'
@@ -464,14 +464,6 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     getDescriptionSync(): string | null;
     /**
-     * @return original return type: 'org.dcm4che3.net.Device'
-     */
-    getDevice(): Promise<org_dcm4che3_net_Device | null>;
-    /**
-     * @return original return type: 'org.dcm4che3.net.Device'
-     */
-    getDeviceSync(): org_dcm4che3_net_Device | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -491,6 +483,14 @@ export declare class ApplicationEntityClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.TransferCapability'
      */
     addTransferCapabilitySync(var0: org_dcm4che3_net_TransferCapability | null): org_dcm4che3_net_TransferCapability | null;
+    /**
+     * @return original return type: 'org.dcm4che3.net.Device'
+     */
+    getDevice(): Promise<org_dcm4che3_net_Device | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.net.Device'
+     */
+    getDeviceSync(): org_dcm4che3_net_Device | null;
     /**
      * @return original return type: 'void'
      */
@@ -540,16 +540,6 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     isNoAsyncModeCalledAETitleSync(var0: string | null): boolean;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.AEExtension'
-     * @return original return type: 'void'
-     */
-    addAEExtension(var0: org_dcm4che3_net_AEExtension | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.net.AEExtension'
-     * @return original return type: 'void'
-     */
-    addAEExtensionSync(var0: org_dcm4che3_net_AEExtension | null): void;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
      */
@@ -559,6 +549,16 @@ export declare class ApplicationEntityClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getCallingAETitleSync(var0: string | null): string | null;
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.AEExtension'
+     * @return original return type: 'void'
+     */
+    addAEExtension(var0: org_dcm4che3_net_AEExtension | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.AEExtension'
+     * @return original return type: 'void'
+     */
+    addAEExtensionSync(var0: org_dcm4che3_net_AEExtension | null): void;
     /**
      * @param var0 original type: 'byte[][]'
      * @return original return type: 'void'
@@ -602,16 +602,6 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     hasTransferCapabilityForSync(var0: string | null, var1: org_dcm4che3_net_TransferCapability$Role | null): boolean;
     /**
-     * @param var0 original type: 'java.lang.Class'
-     * @return original return type: 'org.dcm4che3.net.AEExtension'
-     */
-    getAEExtension(var0: java_lang_Class | null): Promise<org_dcm4che3_net_AEExtension | null>;
-    /**
-     * @param var0 original type: 'java.lang.Class'
-     * @return original return type: 'org.dcm4che3.net.AEExtension'
-     */
-    getAEExtensionSync(var0: java_lang_Class | null): org_dcm4che3_net_AEExtension | null;
-    /**
      * @param var0 original type: 'java.lang.String[]'
      * @return original return type: 'void'
      */
@@ -622,17 +612,15 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     setOtherAETitlesSync(var0: (string | null)[] | null): void;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
-     * @param var1 original type: 'org.dcm4che3.net.pdu.AAssociateRQ'
-     * @return original return type: 'org.dcm4che3.net.Association'
+     * @param var0 original type: 'java.lang.Class'
+     * @return original return type: 'org.dcm4che3.net.AEExtension'
      */
-    connect(var0: ApplicationEntityClass | null, var1: org_dcm4che3_net_pdu_AAssociateRQ | null): Promise<org_dcm4che3_net_Association | null>;
+    getAEExtension(var0: java_lang_Class | null): Promise<org_dcm4che3_net_AEExtension | null>;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
-     * @param var1 original type: 'org.dcm4che3.net.pdu.AAssociateRQ'
-     * @return original return type: 'org.dcm4che3.net.Association'
+     * @param var0 original type: 'java.lang.Class'
+     * @return original return type: 'org.dcm4che3.net.AEExtension'
      */
-    connectSync(var0: ApplicationEntityClass | null, var1: org_dcm4che3_net_pdu_AAssociateRQ | null): org_dcm4che3_net_Association | null;
+    getAEExtensionSync(var0: java_lang_Class | null): org_dcm4che3_net_AEExtension | null;
     /**
      * @param var0 original type: 'org.dcm4che3.net.Connection'
      * @param var1 original type: 'org.dcm4che3.net.Connection'
@@ -648,6 +636,18 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     connectSync(var0: org_dcm4che3_net_Connection | null, var1: org_dcm4che3_net_Connection | null, var2: org_dcm4che3_net_pdu_AAssociateRQ | null): org_dcm4che3_net_Association | null;
     /**
+     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
+     * @param var1 original type: 'org.dcm4che3.net.pdu.AAssociateRQ'
+     * @return original return type: 'org.dcm4che3.net.Association'
+     */
+    connect(var0: ApplicationEntityClass | null, var1: org_dcm4che3_net_pdu_AAssociateRQ | null): Promise<org_dcm4che3_net_Association | null>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.ApplicationEntity'
+     * @param var1 original type: 'org.dcm4che3.net.pdu.AAssociateRQ'
+     * @return original return type: 'org.dcm4che3.net.Association'
+     */
+    connectSync(var0: ApplicationEntityClass | null, var1: org_dcm4che3_net_pdu_AAssociateRQ | null): org_dcm4che3_net_Association | null;
+    /**
      * @param var0 original type: 'org.dcm4che3.net.Connection'
      * @param var1 original type: 'org.dcm4che3.net.pdu.AAssociateRQ'
      * @return original return type: 'org.dcm4che3.net.Association'
@@ -659,6 +659,14 @@ export declare class ApplicationEntityClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.Association'
      */
     connectSync(var0: org_dcm4che3_net_Connection | null, var1: org_dcm4che3_net_pdu_AAssociateRQ | null): org_dcm4che3_net_Association | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getHl7ApplicationName(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getHl7ApplicationNameSync(): string | null;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -675,14 +683,6 @@ export declare class ApplicationEntityClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.DimseRQHandler'
      */
     getDimseRQHandlerSync(): org_dcm4che3_net_DimseRQHandler | null;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getHl7ApplicationName(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getHl7ApplicationNameSync(): string | null;
     /**
      * @return original return type: 'org.dcm4che3.net.ApplicationEntity'
      */
@@ -708,6 +708,14 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     getMasqueradeCalledAETitlesSync(): (string | null)[] | null;
     /**
+     * @return original return type: 'java.lang.String[]'
+     */
+    getMasqueradeCallingAETitles(): Promise<(string | null)[] | null>;
+    /**
+     * @return original return type: 'java.lang.String[]'
+     */
+    getMasqueradeCallingAETitlesSync(): (string | null)[] | null;
+    /**
      * @param var0 original type: 'org.dcm4che3.net.Connection'
      * @return original return type: 'boolean'
      */
@@ -717,14 +725,6 @@ export declare class ApplicationEntityClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     removeConnectionSync(var0: org_dcm4che3_net_Connection | null): boolean;
-    /**
-     * @return original return type: 'java.lang.String[]'
-     */
-    getMasqueradeCallingAETitles(): Promise<(string | null)[] | null>;
-    /**
-     * @return original return type: 'java.lang.String[]'
-     */
-    getMasqueradeCallingAETitlesSync(): (string | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
@@ -736,16 +736,6 @@ export declare class ApplicationEntityClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    setAETitle(var0: string | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    setAETitleSync(var0: string | null): void;
-    /**
      * @param var0 original type: 'org.dcm4che3.net.AEExtension'
      * @return original return type: 'boolean'
      */
@@ -755,6 +745,16 @@ export declare class ApplicationEntityClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     removeAEExtensionSync(var0: org_dcm4che3_net_AEExtension | null): boolean;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    setAETitle(var0: string | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    setAETitleSync(var0: string | null): void;
     constructor();
     /**
      * @return original return type: 'org.dcm4che3.net.ApplicationEntity'

@@ -1,8 +1,8 @@
 import { JavaClass, BasicOrJavaType, InterfaceProxyOptions, JavaInterfaceProxy } from "java-bridge";
 import { Spliterator$OfPrimitive as java_util_Spliterator$OfPrimitive } from "./Spliterator$OfPrimitive";
 import { Spliterator as java_util_Spliterator } from "./Spliterator";
-import { LongConsumer as java_util_function_LongConsumer, LongConsumerInterface as java_util_function_LongConsumerInterface } from "./function/LongConsumer";
 import { Consumer as java_util_function_Consumer, ConsumerInterface as java_util_function_ConsumerInterface } from "./function/Consumer";
+import { LongConsumer as java_util_function_LongConsumer, LongConsumerInterface as java_util_function_LongConsumerInterface } from "./function/LongConsumer";
 import { Comparator as java_util_Comparator } from "./Comparator";
 import { Integer as java_lang_Integer } from "./../lang/Integer";
 /**
@@ -36,15 +36,15 @@ export declare class Spliterator$OfLongClass extends JavaClass {
      */
     trySplitSync(): Spliterator$OfLong | null;
     /**
-     * @param var0 original type: 'java.util.function.LongConsumer'
+     * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
      */
-    tryAdvance(var0: java_util_function_LongConsumer | JavaInterfaceProxy<java_util_function_LongConsumerInterface> | null): Promise<boolean>;
+    tryAdvance(var0: BasicOrJavaType | null): Promise<boolean>;
     /**
-     * @param var0 original type: 'java.util.function.LongConsumer'
+     * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
      */
-    tryAdvanceSync(var0: java_util_function_LongConsumer | JavaInterfaceProxy<java_util_function_LongConsumerInterface> | null): boolean;
+    tryAdvanceSync(var0: BasicOrJavaType | null): boolean;
     /**
      * @param var0 original type: 'java.util.function.Consumer'
      * @return original return type: 'boolean'
@@ -56,15 +56,15 @@ export declare class Spliterator$OfLongClass extends JavaClass {
      */
     tryAdvanceSync(var0: java_util_function_Consumer | JavaInterfaceProxy<java_util_function_ConsumerInterface> | null): boolean;
     /**
-     * @param var0 original type: 'java.lang.Object'
+     * @param var0 original type: 'java.util.function.LongConsumer'
      * @return original return type: 'boolean'
      */
-    tryAdvance(var0: BasicOrJavaType | null): Promise<boolean>;
+    tryAdvance(var0: java_util_function_LongConsumer | JavaInterfaceProxy<java_util_function_LongConsumerInterface> | null): Promise<boolean>;
     /**
-     * @param var0 original type: 'java.lang.Object'
+     * @param var0 original type: 'java.util.function.LongConsumer'
      * @return original return type: 'boolean'
      */
-    tryAdvanceSync(var0: BasicOrJavaType | null): boolean;
+    tryAdvanceSync(var0: java_util_function_LongConsumer | JavaInterfaceProxy<java_util_function_LongConsumerInterface> | null): boolean;
     /**
      * @return original return type: 'int'
      */
@@ -197,22 +197,22 @@ export interface Spliterator$OfLongInterface {
      */
     trySplit?(): Spliterator$OfLong | null;
     /**
-     * **Note: Although this method is marked as optional, it actually must be implemented.**
-     *
-     * @param var0 original type: 'java.util.function.LongConsumer'
+     * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
      */
-    tryAdvance?(var0: java_util_function_LongConsumer | JavaInterfaceProxy<java_util_function_LongConsumerInterface> | null): boolean;
+    tryAdvance?(var0: BasicOrJavaType | null): boolean;
     /**
      * @param var0 original type: 'java.util.function.Consumer'
      * @return original return type: 'boolean'
      */
     tryAdvance?(var0: java_util_function_Consumer | JavaInterfaceProxy<java_util_function_ConsumerInterface> | null): boolean;
     /**
-     * @param var0 original type: 'java.lang.Object'
+     * **Note: Although this method is marked as optional, it actually must be implemented.**
+     *
+     * @param var0 original type: 'java.util.function.LongConsumer'
      * @return original return type: 'boolean'
      */
-    tryAdvance?(var0: BasicOrJavaType | null): boolean;
+    tryAdvance?(var0: java_util_function_LongConsumer | JavaInterfaceProxy<java_util_function_LongConsumerInterface> | null): boolean;
     /**
      * @return original return type: 'int'
      */

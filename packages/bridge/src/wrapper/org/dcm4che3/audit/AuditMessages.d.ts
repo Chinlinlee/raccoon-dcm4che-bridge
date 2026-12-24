@@ -14,9 +14,9 @@ import { ParticipantObjectContainsStudy as org_dcm4che3_audit_ParticipantObjectC
 import { SOPClass as org_dcm4che3_audit_SOPClass } from "./SOPClass";
 import { HashSet as java_util_HashSet } from "./../../../java/util/HashSet";
 import { EventIdentification as org_dcm4che3_audit_EventIdentification } from "./EventIdentification";
-import { ActiveParticipant as org_dcm4che3_audit_ActiveParticipant } from "./ActiveParticipant";
-import { ParticipantObjectIdentification as org_dcm4che3_audit_ParticipantObjectIdentification } from "./ParticipantObjectIdentification";
 import { List as java_util_List, ListInterface as java_util_ListInterface } from "./../../../java/util/List";
+import { ParticipantObjectIdentification as org_dcm4che3_audit_ParticipantObjectIdentification } from "./ParticipantObjectIdentification";
+import { ActiveParticipant as org_dcm4che3_audit_ActiveParticipant } from "./ActiveParticipant";
 import { MPPS as org_dcm4che3_audit_MPPS } from "./MPPS";
 import { InputStream as java_io_InputStream } from "./../../../java/io/InputStream";
 import { Reader as java_io_Reader } from "./../../../java/io/Reader";
@@ -46,16 +46,6 @@ export declare class AuditMessagesClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -74,6 +64,16 @@ export declare class AuditMessagesClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.audit.AuditMessages$UserIDTypeCode'
@@ -125,6 +125,18 @@ export declare class AuditMessagesClass extends JavaClass {
     /**
      * @param var0 original type: 'org.dcm4che3.audit.AuditMessage'
      * @param var1 original type: 'java.io.OutputStream'
+     * @return original return type: 'void'
+     */
+    static toXML(var0: org_dcm4che3_audit_AuditMessage | null, var1: java_io_OutputStream | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.audit.AuditMessage'
+     * @param var1 original type: 'java.io.OutputStream'
+     * @return original return type: 'void'
+     */
+    static toXMLSync(var0: org_dcm4che3_audit_AuditMessage | null, var1: java_io_OutputStream | null): void;
+    /**
+     * @param var0 original type: 'org.dcm4che3.audit.AuditMessage'
+     * @param var1 original type: 'java.io.OutputStream'
      * @param var2 original type: 'boolean'
      * @param var3 original type: 'java.lang.String'
      * @return original return type: 'void'
@@ -138,18 +150,6 @@ export declare class AuditMessagesClass extends JavaClass {
      * @return original return type: 'void'
      */
     static toXMLSync(var0: org_dcm4che3_audit_AuditMessage | null, var1: java_io_OutputStream | null, var2: java_lang_Boolean | boolean, var3: string | null): void;
-    /**
-     * @param var0 original type: 'org.dcm4che3.audit.AuditMessage'
-     * @param var1 original type: 'java.io.OutputStream'
-     * @return original return type: 'void'
-     */
-    static toXML(var0: org_dcm4che3_audit_AuditMessage | null, var1: java_io_OutputStream | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.audit.AuditMessage'
-     * @param var1 original type: 'java.io.OutputStream'
-     * @return original return type: 'void'
-     */
-    static toXMLSync(var0: org_dcm4che3_audit_AuditMessage | null, var1: java_io_OutputStream | null): void;
     /**
      * @param var0 original type: 'org.dcm4che3.audit.AuditMessage'
      * @param var1 original type: 'boolean'
@@ -314,20 +314,6 @@ export declare class AuditMessagesClass extends JavaClass {
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
      * @param var0 original type: 'org.dcm4che3.audit.EventIdentification'
-     * @param var1 original type: 'org.dcm4che3.audit.ActiveParticipant[]'
-     * @param var2 original type: 'org.dcm4che3.audit.ParticipantObjectIdentification[]'
-     * @return original return type: 'org.dcm4che3.audit.AuditMessage'
-     */
-    static createMessage(var0: org_dcm4che3_audit_EventIdentification | null, var1: (org_dcm4che3_audit_ActiveParticipant | null)[] | null, var2: (org_dcm4che3_audit_ParticipantObjectIdentification | null)[] | null): Promise<org_dcm4che3_audit_AuditMessage | null>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.audit.EventIdentification'
-     * @param var1 original type: 'org.dcm4che3.audit.ActiveParticipant[]'
-     * @param var2 original type: 'org.dcm4che3.audit.ParticipantObjectIdentification[]'
-     * @return original return type: 'org.dcm4che3.audit.AuditMessage'
-     */
-    static createMessageSync(var0: org_dcm4che3_audit_EventIdentification | null, var1: (org_dcm4che3_audit_ActiveParticipant | null)[] | null, var2: (org_dcm4che3_audit_ParticipantObjectIdentification | null)[] | null): org_dcm4che3_audit_AuditMessage | null;
-    /**
-     * @param var0 original type: 'org.dcm4che3.audit.EventIdentification'
      * @param var1 original type: 'java.util.List'
      * @param var2 original type: 'org.dcm4che3.audit.ParticipantObjectIdentification[]'
      * @return original return type: 'org.dcm4che3.audit.AuditMessage'
@@ -340,6 +326,20 @@ export declare class AuditMessagesClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.audit.AuditMessage'
      */
     static createMessageSync(var0: org_dcm4che3_audit_EventIdentification | null, var1: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var2: (org_dcm4che3_audit_ParticipantObjectIdentification | null)[] | null): org_dcm4che3_audit_AuditMessage | null;
+    /**
+     * @param var0 original type: 'org.dcm4che3.audit.EventIdentification'
+     * @param var1 original type: 'org.dcm4che3.audit.ActiveParticipant[]'
+     * @param var2 original type: 'org.dcm4che3.audit.ParticipantObjectIdentification[]'
+     * @return original return type: 'org.dcm4che3.audit.AuditMessage'
+     */
+    static createMessage(var0: org_dcm4che3_audit_EventIdentification | null, var1: (org_dcm4che3_audit_ActiveParticipant | null)[] | null, var2: (org_dcm4che3_audit_ParticipantObjectIdentification | null)[] | null): Promise<org_dcm4che3_audit_AuditMessage | null>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.audit.EventIdentification'
+     * @param var1 original type: 'org.dcm4che3.audit.ActiveParticipant[]'
+     * @param var2 original type: 'org.dcm4che3.audit.ParticipantObjectIdentification[]'
+     * @return original return type: 'org.dcm4che3.audit.AuditMessage'
+     */
+    static createMessageSync(var0: org_dcm4che3_audit_EventIdentification | null, var1: (org_dcm4che3_audit_ActiveParticipant | null)[] | null, var2: (org_dcm4che3_audit_ParticipantObjectIdentification | null)[] | null): org_dcm4che3_audit_AuditMessage | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.audit.MPPS'

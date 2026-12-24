@@ -18,16 +18,6 @@ export declare class TagClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -46,6 +36,16 @@ export declare class TagClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'int'
      */
@@ -1692,6 +1692,10 @@ export declare class TagClass extends JavaClass {
      * Original type: 'int'
      */
     static readonly DigitalSignatureUID: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly RTDoseInterpretedTypeCodeModifierSequence: java_lang_Integer | number;
     /**
      * Original type: 'int'
      */
@@ -11827,6 +11831,10 @@ export declare class TagClass extends JavaClass {
     /**
      * Original type: 'int'
      */
+    static readonly RTDoseIntentCodeSequence: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
     static readonly TreatmentSessionBeamSequence: java_lang_Integer | number;
     /**
      * Original type: 'int'
@@ -13316,6 +13324,10 @@ export declare class TagClass extends JavaClass {
      * Original type: 'int'
      */
     static readonly NumberOfFractionsPlanned: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly DoseRadiobiologicalInterpretationSequence: java_lang_Integer | number;
     /**
      * Original type: 'int'
      */
@@ -15359,6 +15371,10 @@ export declare class TagClass extends JavaClass {
     /**
      * Original type: 'int'
      */
+    static readonly DoseUnitCodeSequence: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
     static readonly ReferencedROINumber: java_lang_Integer | number;
     /**
      * Original type: 'int'
@@ -15612,6 +15628,10 @@ export declare class TagClass extends JavaClass {
      * Original type: 'int'
      */
     static readonly DefaultSmoothingType: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly RTDoseInterpretedTypeCodeSequence: java_lang_Integer | number;
     /**
      * Original type: 'int'
      */
@@ -17896,6 +17916,10 @@ export declare class TagClass extends JavaClass {
      * Original type: 'int'
      */
     static readonly UVMappingSequence: java_lang_Integer | number;
+    /**
+     * Original type: 'int'
+     */
+    static readonly SensitiveContentCodeSequence: java_lang_Integer | number;
     /**
      * Original type: 'int'
      */
@@ -21597,30 +21621,6 @@ export declare class TagClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Tag'
      */
     static newInstanceAsync(): Promise<Tag>;
-    /**
-     * Original type: 'int'
-     */
-    static readonly RTDoseInterpretedTypeCodeModifierSequence: java_lang_Integer | number;
-    /**
-     * Original type: 'int'
-     */
-    static readonly RTDoseIntentCodeSequence: java_lang_Integer | number;
-    /**
-     * Original type: 'int'
-     */
-    static readonly DoseRadiobiologicalInterpretationSequence: java_lang_Integer | number;
-    /**
-     * Original type: 'int'
-     */
-    static readonly DoseUnitCodeSequence: java_lang_Integer | number;
-    /**
-     * Original type: 'int'
-     */
-    static readonly RTDoseInterpretedTypeCodeSequence: java_lang_Integer | number;
-    /**
-     * Original type: 'int'
-     */
-    static readonly SensitiveContentCodeSequence: java_lang_Integer | number;
 }
 declare const Tag_base: typeof TagClass;
 /**

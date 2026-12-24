@@ -38,16 +38,6 @@ export declare class GlyphVectorClass extends JavaClass {
     getGlyphPositionSync(var0: java_lang_Integer | number): java_awt_geom_Point2D | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -66,6 +56,16 @@ export declare class GlyphVectorClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'java.awt.font.FontRenderContext'
@@ -139,6 +139,14 @@ export declare class GlyphVectorClass extends JavaClass {
      */
     getGlyphCharIndexSync(var0: java_lang_Integer | number): number;
     /**
+     * @return original return type: 'java.awt.Shape'
+     */
+    getOutline(): Promise<java_awt_Shape | null>;
+    /**
+     * @return original return type: 'java.awt.Shape'
+     */
+    getOutlineSync(): java_awt_Shape | null;
+    /**
      * @param var0 original type: 'float'
      * @param var1 original type: 'float'
      * @return original return type: 'java.awt.Shape'
@@ -151,13 +159,13 @@ export declare class GlyphVectorClass extends JavaClass {
      */
     getOutlineSync(var0: java_lang_Float | number, var1: java_lang_Float | number): java_awt_Shape | null;
     /**
-     * @return original return type: 'java.awt.Shape'
+     * @return original return type: 'void'
      */
-    getOutline(): Promise<java_awt_Shape | null>;
+    performDefaultLayout(): Promise<void>;
     /**
-     * @return original return type: 'java.awt.Shape'
+     * @return original return type: 'void'
      */
-    getOutlineSync(): java_awt_Shape | null;
+    performDefaultLayoutSync(): void;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.awt.font.GlyphJustificationInfo'
@@ -168,14 +176,6 @@ export declare class GlyphVectorClass extends JavaClass {
      * @return original return type: 'java.awt.font.GlyphJustificationInfo'
      */
     getGlyphJustificationInfoSync(var0: java_lang_Integer | number): java_awt_font_GlyphJustificationInfo | null;
-    /**
-     * @return original return type: 'void'
-     */
-    performDefaultLayout(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    performDefaultLayoutSync(): void;
     /**
      * @return original return type: 'java.awt.font.FontRenderContext'
      */
@@ -222,18 +222,6 @@ export declare class GlyphVectorClass extends JavaClass {
     getLayoutFlagsSync(): number;
     /**
      * @param var0 original type: 'int'
-     * @param var1 original type: 'java.awt.geom.Point2D'
-     * @return original return type: 'void'
-     */
-    setGlyphPosition(var0: java_lang_Integer | number, var1: java_awt_geom_Point2D | null): Promise<void>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'java.awt.geom.Point2D'
-     * @return original return type: 'void'
-     */
-    setGlyphPositionSync(var0: java_lang_Integer | number, var1: java_awt_geom_Point2D | null): void;
-    /**
-     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int[]'
      * @return original return type: 'int[]'
@@ -248,14 +236,16 @@ export declare class GlyphVectorClass extends JavaClass {
     getGlyphCodesSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: (java_lang_Integer | number)[] | null): (number)[] | null;
     /**
      * @param var0 original type: 'int'
-     * @return original return type: 'java.awt.Shape'
+     * @param var1 original type: 'java.awt.geom.Point2D'
+     * @return original return type: 'void'
      */
-    getGlyphLogicalBounds(var0: java_lang_Integer | number): Promise<java_awt_Shape | null>;
+    setGlyphPosition(var0: java_lang_Integer | number, var1: java_awt_geom_Point2D | null): Promise<void>;
     /**
      * @param var0 original type: 'int'
-     * @return original return type: 'java.awt.Shape'
+     * @param var1 original type: 'java.awt.geom.Point2D'
+     * @return original return type: 'void'
      */
-    getGlyphLogicalBoundsSync(var0: java_lang_Integer | number): java_awt_Shape | null;
+    setGlyphPositionSync(var0: java_lang_Integer | number, var1: java_awt_geom_Point2D | null): void;
     /**
      * @param var0 original type: 'java.awt.font.FontRenderContext'
      * @param var1 original type: 'float'
@@ -270,6 +260,16 @@ export declare class GlyphVectorClass extends JavaClass {
      * @return original return type: 'java.awt.Rectangle'
      */
     getPixelBoundsSync(var0: java_awt_font_FontRenderContext | null, var1: java_lang_Float | number, var2: java_lang_Float | number): java_awt_Rectangle | null;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.awt.Shape'
+     */
+    getGlyphLogicalBounds(var0: java_lang_Integer | number): Promise<java_awt_Shape | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.awt.Shape'
+     */
+    getGlyphLogicalBoundsSync(var0: java_lang_Integer | number): java_awt_Shape | null;
     /**
      * @return original return type: 'int'
      */
@@ -318,6 +318,16 @@ export declare class GlyphVectorClass extends JavaClass {
     getFontSync(): java_awt_Font | null;
     /**
      * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getGlyphCode(var0: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getGlyphCodeSync(var0: java_lang_Integer | number): number;
+    /**
+     * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'float[]'
      * @return original return type: 'float[]'
@@ -330,16 +340,6 @@ export declare class GlyphVectorClass extends JavaClass {
      * @return original return type: 'float[]'
      */
     getGlyphPositionsSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: (java_lang_Float | number)[] | null): (number)[] | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getGlyphCode(var0: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getGlyphCodeSync(var0: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.awt.Shape'

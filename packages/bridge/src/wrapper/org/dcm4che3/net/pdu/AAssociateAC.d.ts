@@ -107,14 +107,6 @@ export declare class AAssociateACClass extends JavaClass {
      */
     getUserIdentityACSync(): org_dcm4che3_net_pdu_UserIdentityAC | null;
     /**
-     * @return original return type: 'java.lang.String'
-     */
-    getImplClassUID(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getImplClassUIDSync(): string | null;
-    /**
      * @return original return type: 'int'
      */
     userInfoLength(): Promise<number>;
@@ -122,6 +114,14 @@ export declare class AAssociateACClass extends JavaClass {
      * @return original return type: 'int'
      */
     userInfoLengthSync(): number;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getImplClassUID(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getImplClassUIDSync(): string | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.net.pdu.ExtendedNegotiation'
@@ -212,16 +212,6 @@ export declare class AAssociateACClass extends JavaClass {
     getCallingAETSync(): string | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -240,6 +230,16 @@ export declare class AAssociateACClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'void'
      */
@@ -305,6 +305,14 @@ export declare class AAssociateACClass extends JavaClass {
      */
     addExtendedNegotiationSync(var0: org_dcm4che3_net_pdu_ExtendedNegotiation | null): org_dcm4che3_net_pdu_ExtendedNegotiation | null;
     /**
+     * @return original return type: 'java.lang.String'
+     */
+    getApplicationContext(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getApplicationContextSync(): string | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -314,14 +322,6 @@ export declare class AAssociateACClass extends JavaClass {
      * @return original return type: 'void'
      */
     setApplicationContextSync(var0: string | null): void;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getApplicationContext(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getApplicationContextSync(): string | null;
     /**
      * @return original return type: 'int'
      */
@@ -339,14 +339,6 @@ export declare class AAssociateACClass extends JavaClass {
      */
     hashCodeSync(): number;
     /**
-     * @return original return type: 'java.util.Collection'
-     */
-    getExtendedNegotiations(): Promise<java_util_Collection | null>;
-    /**
-     * @return original return type: 'java.util.Collection'
-     */
-    getExtendedNegotiationsSync(): java_util_Collection | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.net.pdu.PresentationContext'
      * @return original return type: 'void'
      */
@@ -356,6 +348,14 @@ export declare class AAssociateACClass extends JavaClass {
      * @return original return type: 'void'
      */
     addPresentationContextSync(var0: org_dcm4che3_net_pdu_PresentationContext | null): void;
+    /**
+     * @return original return type: 'java.util.Collection'
+     */
+    getExtendedNegotiations(): Promise<java_util_Collection | null>;
+    /**
+     * @return original return type: 'java.util.Collection'
+     */
+    getExtendedNegotiationsSync(): java_util_Collection | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
@@ -425,16 +425,6 @@ export declare class AAssociateACClass extends JavaClass {
      */
     setProtocolVersionSync(var0: java_lang_Integer | number): void;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.pdu.CommonExtendedNegotiation'
-     * @return original return type: 'org.dcm4che3.net.pdu.CommonExtendedNegotiation'
-     */
-    addCommonExtendedNegotiation(var0: org_dcm4che3_net_pdu_CommonExtendedNegotiation | null): Promise<org_dcm4che3_net_pdu_CommonExtendedNegotiation | null>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.net.pdu.CommonExtendedNegotiation'
-     * @return original return type: 'org.dcm4che3.net.pdu.CommonExtendedNegotiation'
-     */
-    addCommonExtendedNegotiationSync(var0: org_dcm4che3_net_pdu_CommonExtendedNegotiation | null): org_dcm4che3_net_pdu_CommonExtendedNegotiation | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.net.pdu.PresentationContext'
      * @return original return type: 'boolean'
      */
@@ -444,6 +434,16 @@ export declare class AAssociateACClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     removePresentationContextSync(var0: org_dcm4che3_net_pdu_PresentationContext | null): boolean;
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.pdu.CommonExtendedNegotiation'
+     * @return original return type: 'org.dcm4che3.net.pdu.CommonExtendedNegotiation'
+     */
+    addCommonExtendedNegotiation(var0: org_dcm4che3_net_pdu_CommonExtendedNegotiation | null): Promise<org_dcm4che3_net_pdu_CommonExtendedNegotiation | null>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.pdu.CommonExtendedNegotiation'
+     * @return original return type: 'org.dcm4che3.net.pdu.CommonExtendedNegotiation'
+     */
+    addCommonExtendedNegotiationSync(var0: org_dcm4che3_net_pdu_CommonExtendedNegotiation | null): org_dcm4che3_net_pdu_CommonExtendedNegotiation | null;
     /**
      * @return original return type: 'byte[]'
      */

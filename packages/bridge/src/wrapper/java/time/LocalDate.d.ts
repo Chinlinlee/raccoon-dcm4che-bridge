@@ -1,8 +1,8 @@
 import { JavaClass, BasicOrJavaType, JavaInterfaceProxy } from "java-bridge";
 import { Class as java_lang_Class } from "./../lang/Class";
-import { LocalDateTime as java_time_LocalDateTime } from "./LocalDateTime";
 import { ZonedDateTime as java_time_ZonedDateTime } from "./ZonedDateTime";
 import { ZoneId as java_time_ZoneId } from "./ZoneId";
+import { LocalDateTime as java_time_LocalDateTime } from "./LocalDateTime";
 import { ChronoLocalDate as java_time_chrono_ChronoLocalDate, ChronoLocalDateInterface as java_time_chrono_ChronoLocalDateInterface } from "./chrono/ChronoLocalDate";
 import { DayOfWeek as java_time_DayOfWeek } from "./DayOfWeek";
 import { Era as java_time_chrono_Era } from "./chrono/Era";
@@ -47,14 +47,6 @@ export declare class LocalDateClass extends JavaClass {
      */
     getClassSync(): java_lang_Class;
     /**
-     * @return original return type: 'java.time.LocalDateTime'
-     */
-    atStartOfDay(): Promise<java_time_LocalDateTime | null>;
-    /**
-     * @return original return type: 'java.time.LocalDateTime'
-     */
-    atStartOfDaySync(): java_time_LocalDateTime | null;
-    /**
      * @param var0 original type: 'java.time.ZoneId'
      * @return original return type: 'java.time.ZonedDateTime'
      */
@@ -64,6 +56,14 @@ export declare class LocalDateClass extends JavaClass {
      * @return original return type: 'java.time.ZonedDateTime'
      */
     atStartOfDaySync(var0: java_time_ZoneId | null): java_time_ZonedDateTime | null;
+    /**
+     * @return original return type: 'java.time.LocalDateTime'
+     */
+    atStartOfDay(): Promise<java_time_LocalDateTime | null>;
+    /**
+     * @return original return type: 'java.time.LocalDateTime'
+     */
+    atStartOfDaySync(): java_time_LocalDateTime | null;
     /**
      * @return original return type: 'long'
      */
@@ -226,16 +226,6 @@ export declare class LocalDateClass extends JavaClass {
     isSupportedSync(var0: java_time_temporal_TemporalField | JavaInterfaceProxy<java_time_temporal_TemporalFieldInterface> | null): boolean;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalAmount'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    plus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<java_time_chrono_ChronoLocalDate | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAmount'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    plusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): java_time_chrono_ChronoLocalDate | null;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAmount'
      * @return original return type: 'java.time.LocalDate'
      */
     plus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<LocalDate | null>;
@@ -244,6 +234,16 @@ export declare class LocalDateClass extends JavaClass {
      * @return original return type: 'java.time.LocalDate'
      */
     plusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): LocalDate | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAmount'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    plus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<java_time_chrono_ChronoLocalDate | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAmount'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    plusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): java_time_chrono_ChronoLocalDate | null;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalAmount'
      * @return original return type: 'java.time.temporal.Temporal'
@@ -257,18 +257,6 @@ export declare class LocalDateClass extends JavaClass {
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.time.temporal.TemporalUnit'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    plus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<java_time_chrono_ChronoLocalDate | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.time.temporal.TemporalUnit'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    plusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_chrono_ChronoLocalDate | null;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.time.temporal.TemporalUnit'
      * @return original return type: 'java.time.LocalDate'
      */
     plus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<LocalDate | null>;
@@ -278,6 +266,18 @@ export declare class LocalDateClass extends JavaClass {
      * @return original return type: 'java.time.LocalDate'
      */
     plusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): LocalDate | null;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.time.temporal.TemporalUnit'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    plus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<java_time_chrono_ChronoLocalDate | null>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.time.temporal.TemporalUnit'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    plusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_chrono_ChronoLocalDate | null;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.time.temporal.TemporalUnit'
@@ -310,22 +310,6 @@ export declare class LocalDateClass extends JavaClass {
      * @return original return type: 'java.time.LocalDateTime'
      */
     atTimeSync(var0: java_time_LocalTime | null): java_time_LocalDateTime | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @return original return type: 'java.time.LocalDateTime'
-     */
-    atTime(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): Promise<java_time_LocalDateTime | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @return original return type: 'java.time.LocalDateTime'
-     */
-    atTimeSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): java_time_LocalDateTime | null;
     /**
      * @param var0 original type: 'java.time.OffsetTime'
      * @return original return type: 'java.time.OffsetDateTime'
@@ -362,6 +346,22 @@ export declare class LocalDateClass extends JavaClass {
      * @return original return type: 'java.time.LocalDateTime'
      */
     atTimeSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_time_LocalDateTime | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @return original return type: 'java.time.LocalDateTime'
+     */
+    atTime(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): Promise<java_time_LocalDateTime | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @return original return type: 'java.time.LocalDateTime'
+     */
+    atTimeSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): java_time_LocalDateTime | null;
     /**
      * @return original return type: 'int'
      */
@@ -457,6 +457,18 @@ export declare class LocalDateClass extends JavaClass {
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.time.temporal.TemporalUnit'
+     * @return original return type: 'java.time.temporal.Temporal'
+     */
+    minus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<java_time_temporal_Temporal | null>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.time.temporal.TemporalUnit'
+     * @return original return type: 'java.time.temporal.Temporal'
+     */
+    minusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_temporal_Temporal | null;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.time.temporal.TemporalUnit'
      * @return original return type: 'java.time.LocalDate'
      */
     minus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<LocalDate | null>;
@@ -480,28 +492,6 @@ export declare class LocalDateClass extends JavaClass {
     minusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_chrono_ChronoLocalDate | null;
     /**
      * @param var0 original type: 'long'
-     * @param var1 original type: 'java.time.temporal.TemporalUnit'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    minus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<java_time_temporal_Temporal | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.time.temporal.TemporalUnit'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    minusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_temporal_Temporal | null;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -521,6 +511,26 @@ export declare class LocalDateClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @param var0 original type: 'java.time.LocalDate'
+     * @return original return type: 'java.util.stream.Stream'
+     */
+    datesUntil(var0: LocalDateClass | null): Promise<java_util_stream_Stream | null>;
+    /**
+     * @param var0 original type: 'java.time.LocalDate'
+     * @return original return type: 'java.util.stream.Stream'
+     */
+    datesUntilSync(var0: LocalDateClass | null): java_util_stream_Stream | null;
+    /**
      * @param var0 original type: 'java.time.LocalDate'
      * @param var1 original type: 'java.time.Period'
      * @return original return type: 'java.util.stream.Stream'
@@ -532,16 +542,6 @@ export declare class LocalDateClass extends JavaClass {
      * @return original return type: 'java.util.stream.Stream'
      */
     datesUntilSync(var0: LocalDateClass | null, var1: java_time_Period | null): java_util_stream_Stream | null;
-    /**
-     * @param var0 original type: 'java.time.LocalDate'
-     * @return original return type: 'java.util.stream.Stream'
-     */
-    datesUntil(var0: LocalDateClass | null): Promise<java_util_stream_Stream | null>;
-    /**
-     * @param var0 original type: 'java.time.LocalDate'
-     * @return original return type: 'java.util.stream.Stream'
-     */
-    datesUntilSync(var0: LocalDateClass | null): java_util_stream_Stream | null;
     /**
      * @return original return type: 'void'
      */
@@ -653,13 +653,15 @@ export declare class LocalDateClass extends JavaClass {
      */
     static ofSync(var0: java_lang_Integer | number, var1: java_time_Month | null, var2: java_lang_Integer | number): LocalDate | null;
     /**
+     * @param var0 original type: 'java.time.ZoneId'
      * @return original return type: 'java.time.LocalDate'
      */
-    static now(): Promise<LocalDate | null>;
+    static now(var0: java_time_ZoneId | null): Promise<LocalDate | null>;
     /**
+     * @param var0 original type: 'java.time.ZoneId'
      * @return original return type: 'java.time.LocalDate'
      */
-    static nowSync(): LocalDate | null;
+    static nowSync(var0: java_time_ZoneId | null): LocalDate | null;
     /**
      * @param var0 original type: 'java.time.Clock'
      * @return original return type: 'java.time.LocalDate'
@@ -671,15 +673,13 @@ export declare class LocalDateClass extends JavaClass {
      */
     static nowSync(var0: java_time_Clock | null): LocalDate | null;
     /**
-     * @param var0 original type: 'java.time.ZoneId'
      * @return original return type: 'java.time.LocalDate'
      */
-    static now(var0: java_time_ZoneId | null): Promise<LocalDate | null>;
+    static now(): Promise<LocalDate | null>;
     /**
-     * @param var0 original type: 'java.time.ZoneId'
      * @return original return type: 'java.time.LocalDate'
      */
-    static nowSync(var0: java_time_ZoneId | null): LocalDate | null;
+    static nowSync(): LocalDate | null;
     /**
      * @return original return type: 'int'
      */
@@ -824,6 +824,16 @@ export declare class LocalDateClass extends JavaClass {
     getLongSync(var0: java_time_temporal_TemporalField | JavaInterfaceProxy<java_time_temporal_TemporalFieldInterface> | null): number;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    with(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): Promise<java_time_chrono_ChronoLocalDate | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    withSync(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): java_time_chrono_ChronoLocalDate | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
      * @return original return type: 'java.time.LocalDate'
      */
     with(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): Promise<LocalDate | null>;
@@ -842,16 +852,6 @@ export declare class LocalDateClass extends JavaClass {
      * @return original return type: 'java.time.temporal.Temporal'
      */
     withSync(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): java_time_temporal_Temporal | null;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    with(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): Promise<java_time_chrono_ChronoLocalDate | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    withSync(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): java_time_chrono_ChronoLocalDate | null;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalField'
      * @param var1 original type: 'long'

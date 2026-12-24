@@ -24,16 +24,6 @@ export declare class ColorModelClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -52,6 +42,16 @@ export declare class ColorModelClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'int'
      */
@@ -89,16 +89,6 @@ export declare class ColorModelClass extends JavaClass {
      */
     notifySync(): void;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getAlpha(var0: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getAlphaSync(var0: java_lang_Integer | number): number;
-    /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'int'
      */
@@ -108,6 +98,16 @@ export declare class ColorModelClass extends JavaClass {
      * @return original return type: 'int'
      */
     getAlphaSync(var0: BasicOrJavaType | null): number;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getAlpha(var0: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getAlphaSync(var0: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'float[]'
      * @param var1 original type: 'int'
@@ -177,14 +177,6 @@ export declare class ColorModelClass extends JavaClass {
      */
     getTransferTypeSync(): number;
     /**
-     * @return original return type: 'int'
-     */
-    hashCode(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    hashCodeSync(): number;
-    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'java.awt.image.SampleModel'
@@ -197,19 +189,13 @@ export declare class ColorModelClass extends JavaClass {
      */
     createCompatibleSampleModelSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_awt_image_SampleModel | null;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int[]'
-     * @param var2 original type: 'int'
-     * @return original return type: 'int[]'
+     * @return original return type: 'int'
      */
-    getComponents(var0: java_lang_Integer | number, var1: (java_lang_Integer | number)[] | null, var2: java_lang_Integer | number): Promise<(number)[] | null>;
+    hashCode(): Promise<number>;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int[]'
-     * @param var2 original type: 'int'
-     * @return original return type: 'int[]'
+     * @return original return type: 'int'
      */
-    getComponentsSync(var0: java_lang_Integer | number, var1: (java_lang_Integer | number)[] | null, var2: java_lang_Integer | number): (number)[] | null;
+    hashCodeSync(): number;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @param var1 original type: 'int[]'
@@ -224,6 +210,20 @@ export declare class ColorModelClass extends JavaClass {
      * @return original return type: 'int[]'
      */
     getComponentsSync(var0: BasicOrJavaType | null, var1: (java_lang_Integer | number)[] | null, var2: java_lang_Integer | number): (number)[] | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int[]'
+     * @param var2 original type: 'int'
+     * @return original return type: 'int[]'
+     */
+    getComponents(var0: java_lang_Integer | number, var1: (java_lang_Integer | number)[] | null, var2: java_lang_Integer | number): Promise<(number)[] | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int[]'
+     * @param var2 original type: 'int'
+     * @return original return type: 'int[]'
+     */
+    getComponentsSync(var0: java_lang_Integer | number, var1: (java_lang_Integer | number)[] | null, var2: java_lang_Integer | number): (number)[] | null;
     /**
      * @return original return type: 'java.awt.image.ColorModel'
      */
@@ -251,16 +251,6 @@ export declare class ColorModelClass extends JavaClass {
      */
     getAlphaRasterSync(var0: java_awt_image_WritableRaster | null): java_awt_image_WritableRaster | null;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getRGB(var0: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getRGBSync(var0: java_lang_Integer | number): number;
-    /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'int'
      */
@@ -270,6 +260,16 @@ export declare class ColorModelClass extends JavaClass {
      * @return original return type: 'int'
      */
     getRGBSync(var0: BasicOrJavaType | null): number;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getRGB(var0: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getRGBSync(var0: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'java.awt.image.SampleModel'
      * @return original return type: 'boolean'
@@ -297,16 +297,6 @@ export declare class ColorModelClass extends JavaClass {
      */
     getPixelSizeSync(): number;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getBlue(var0: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getBlueSync(var0: java_lang_Integer | number): number;
-    /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'int'
      */
@@ -316,6 +306,16 @@ export declare class ColorModelClass extends JavaClass {
      * @return original return type: 'int'
      */
     getBlueSync(var0: BasicOrJavaType | null): number;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getBlue(var0: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getBlueSync(var0: java_lang_Integer | number): number;
     /**
      * @return original return type: 'java.awt.color.ColorSpace'
      */
@@ -413,17 +413,19 @@ export declare class ColorModelClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'java.lang.Object'
+     * @param var0 original type: 'float[]'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.lang.Object'
      * @return original return type: 'java.lang.Object'
      */
-    getDataElements(var0: java_lang_Integer | number, var1: BasicOrJavaType | null): Promise<BasicOrJavaType | null>;
+    getDataElements(var0: (java_lang_Float | number)[] | null, var1: java_lang_Integer | number, var2: BasicOrJavaType | null): Promise<BasicOrJavaType | null>;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'java.lang.Object'
+     * @param var0 original type: 'float[]'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.lang.Object'
      * @return original return type: 'java.lang.Object'
      */
-    getDataElementsSync(var0: java_lang_Integer | number, var1: BasicOrJavaType | null): BasicOrJavaType | null;
+    getDataElementsSync(var0: (java_lang_Float | number)[] | null, var1: java_lang_Integer | number, var2: BasicOrJavaType | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'int[]'
      * @param var1 original type: 'int'
@@ -439,19 +441,25 @@ export declare class ColorModelClass extends JavaClass {
      */
     getDataElementsSync(var0: (java_lang_Integer | number)[] | null, var1: java_lang_Integer | number, var2: BasicOrJavaType | null): BasicOrJavaType | null;
     /**
-     * @param var0 original type: 'float[]'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.lang.Object'
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'java.lang.Object'
      * @return original return type: 'java.lang.Object'
      */
-    getDataElements(var0: (java_lang_Float | number)[] | null, var1: java_lang_Integer | number, var2: BasicOrJavaType | null): Promise<BasicOrJavaType | null>;
+    getDataElements(var0: java_lang_Integer | number, var1: BasicOrJavaType | null): Promise<BasicOrJavaType | null>;
     /**
-     * @param var0 original type: 'float[]'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'java.lang.Object'
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'java.lang.Object'
      * @return original return type: 'java.lang.Object'
      */
-    getDataElementsSync(var0: (java_lang_Float | number)[] | null, var1: java_lang_Integer | number, var2: BasicOrJavaType | null): BasicOrJavaType | null;
+    getDataElementsSync(var0: java_lang_Integer | number, var1: BasicOrJavaType | null): BasicOrJavaType | null;
+    /**
+     * @return original return type: 'void'
+     */
+    finalize(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    finalizeSync(): void;
     /**
      * @param var0 original type: 'java.awt.image.Raster'
      * @return original return type: 'boolean'

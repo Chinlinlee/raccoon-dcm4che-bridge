@@ -36,16 +36,6 @@ export declare class DragSourceDragEventClass extends JavaClass {
     getLocationSync(): java_awt_Point | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -64,6 +54,16 @@ export declare class DragSourceDragEventClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'int'
      */
@@ -167,21 +167,6 @@ export declare class DragSourceDragEventClass extends JavaClass {
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
      * @param var3 original type: 'int'
-     */
-    constructor(var0: java_awt_dnd_DragSourceContext | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number);
-    /**
-     * @param var0 original type: 'java.awt.dnd.DragSourceContext'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @return original return type: 'java.awt.dnd.DragSourceDragEvent'
-     */
-    static newInstanceAsync(var0: java_awt_dnd_DragSourceContext | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): Promise<DragSourceDragEvent>;
-    /**
-     * @param var0 original type: 'java.awt.dnd.DragSourceContext'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
      * @param var4 original type: 'int'
      * @param var5 original type: 'int'
      */
@@ -196,6 +181,21 @@ export declare class DragSourceDragEventClass extends JavaClass {
      * @return original return type: 'java.awt.dnd.DragSourceDragEvent'
      */
     static newInstanceAsync(var0: java_awt_dnd_DragSourceContext | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number): Promise<DragSourceDragEvent>;
+    /**
+     * @param var0 original type: 'java.awt.dnd.DragSourceContext'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     */
+    constructor(var0: java_awt_dnd_DragSourceContext | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number);
+    /**
+     * @param var0 original type: 'java.awt.dnd.DragSourceContext'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @return original return type: 'java.awt.dnd.DragSourceDragEvent'
+     */
+    static newInstanceAsync(var0: java_awt_dnd_DragSourceContext | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): Promise<DragSourceDragEvent>;
 }
 declare const DragSourceDragEvent_base: typeof DragSourceDragEventClass;
 /**

@@ -51,16 +51,6 @@ export declare class PhotometricInterpretationClass extends JavaClass {
     createSampleModelSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Boolean | boolean): java_awt_image_SampleModel | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -80,6 +70,24 @@ export declare class PhotometricInterpretationClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isInverse(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isInverseSync(): boolean;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.image.PhotometricInterpretation'
      */
@@ -89,14 +97,6 @@ export declare class PhotometricInterpretationClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.image.PhotometricInterpretation'
      */
     compressSync(var0: string | null): PhotometricInterpretation | null;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isInverse(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isInverseSync(): boolean;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.image.PhotometricInterpretation'

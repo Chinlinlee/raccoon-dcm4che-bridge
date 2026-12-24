@@ -52,16 +52,6 @@ export declare class MouseWheelEventClass extends JavaClass {
     getPreciseWheelRotationSync(): number;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -80,6 +70,16 @@ export declare class MouseWheelEventClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.awt.Point'
      */
@@ -606,6 +606,39 @@ export declare class MouseWheelEventClass extends JavaClass {
      * @param var10 original type: 'int'
      * @param var11 original type: 'int'
      * @param var12 original type: 'int'
+     */
+    constructor(var0: java_awt_Component | null, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_lang_Integer | number, var8: java_lang_Integer | number, var9: java_lang_Boolean | boolean, var10: java_lang_Integer | number, var11: java_lang_Integer | number, var12: java_lang_Integer | number);
+    /**
+     * @param var0 original type: 'java.awt.Component'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'long'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
+     * @param var6 original type: 'int'
+     * @param var7 original type: 'int'
+     * @param var8 original type: 'int'
+     * @param var9 original type: 'boolean'
+     * @param var10 original type: 'int'
+     * @param var11 original type: 'int'
+     * @param var12 original type: 'int'
+     * @return original return type: 'java.awt.event.MouseWheelEvent'
+     */
+    static newInstanceAsync(var0: java_awt_Component | null, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_lang_Integer | number, var8: java_lang_Integer | number, var9: java_lang_Boolean | boolean, var10: java_lang_Integer | number, var11: java_lang_Integer | number, var12: java_lang_Integer | number): Promise<MouseWheelEvent>;
+    /**
+     * @param var0 original type: 'java.awt.Component'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'long'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
+     * @param var6 original type: 'int'
+     * @param var7 original type: 'int'
+     * @param var8 original type: 'int'
+     * @param var9 original type: 'boolean'
+     * @param var10 original type: 'int'
+     * @param var11 original type: 'int'
+     * @param var12 original type: 'int'
      * @param var13 original type: 'double'
      */
     constructor(var0: java_awt_Component | null, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_lang_Integer | number, var8: java_lang_Integer | number, var9: java_lang_Boolean | boolean, var10: java_lang_Integer | number, var11: java_lang_Integer | number, var12: java_lang_Integer | number, var13: java_lang_Double | number);
@@ -627,39 +660,6 @@ export declare class MouseWheelEventClass extends JavaClass {
      * @return original return type: 'java.awt.event.MouseWheelEvent'
      */
     static newInstanceAsync(var0: java_awt_Component | null, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_lang_Integer | number, var8: java_lang_Integer | number, var9: java_lang_Boolean | boolean, var10: java_lang_Integer | number, var11: java_lang_Integer | number, var12: java_lang_Integer | number, var13: java_lang_Double | number): Promise<MouseWheelEvent>;
-    /**
-     * @param var0 original type: 'java.awt.Component'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'long'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
-     * @param var6 original type: 'int'
-     * @param var7 original type: 'int'
-     * @param var8 original type: 'int'
-     * @param var9 original type: 'boolean'
-     * @param var10 original type: 'int'
-     * @param var11 original type: 'int'
-     * @param var12 original type: 'int'
-     */
-    constructor(var0: java_awt_Component | null, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_lang_Integer | number, var8: java_lang_Integer | number, var9: java_lang_Boolean | boolean, var10: java_lang_Integer | number, var11: java_lang_Integer | number, var12: java_lang_Integer | number);
-    /**
-     * @param var0 original type: 'java.awt.Component'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'long'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
-     * @param var6 original type: 'int'
-     * @param var7 original type: 'int'
-     * @param var8 original type: 'int'
-     * @param var9 original type: 'boolean'
-     * @param var10 original type: 'int'
-     * @param var11 original type: 'int'
-     * @param var12 original type: 'int'
-     * @return original return type: 'java.awt.event.MouseWheelEvent'
-     */
-    static newInstanceAsync(var0: java_awt_Component | null, var1: java_lang_Integer | number, var2: java_lang_Long | bigint | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_lang_Integer | number, var8: java_lang_Integer | number, var9: java_lang_Boolean | boolean, var10: java_lang_Integer | number, var11: java_lang_Integer | number, var12: java_lang_Integer | number): Promise<MouseWheelEvent>;
     /**
      * @param var0 original type: 'java.awt.Component'
      * @param var1 original type: 'int'

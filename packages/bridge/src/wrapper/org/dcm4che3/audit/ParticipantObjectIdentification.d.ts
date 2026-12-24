@@ -21,16 +21,6 @@ export declare class ParticipantObjectIdentificationClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -50,13 +40,15 @@ export declare class ParticipantObjectIdentificationClass extends JavaClass {
      */
     waitSync(): void;
     /**
-     * @return original return type: 'java.lang.String'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    getParticipantObjectID(): Promise<string | null>;
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
     /**
-     * @return original return type: 'java.lang.String'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    getParticipantObjectIDSync(): string | null;
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -65,6 +57,14 @@ export declare class ParticipantObjectIdentificationClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getParticipantObjectNameSync(): string | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getParticipantObjectID(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getParticipantObjectIDSync(): string | null;
     /**
      * @return original return type: 'void'
      */
@@ -190,6 +190,14 @@ export declare class ParticipantObjectIdentificationClass extends JavaClass {
      */
     getParticipantObjectDetailSync(): java_util_List | null;
     /**
+     * @return original return type: 'byte[]'
+     */
+    getParticipantObjectQuery(): Promise<Buffer | null>;
+    /**
+     * @return original return type: 'byte[]'
+     */
+    getParticipantObjectQuerySync(): Buffer | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -199,14 +207,6 @@ export declare class ParticipantObjectIdentificationClass extends JavaClass {
      * @return original return type: 'void'
      */
     setParticipantObjectTypeCodeSync(var0: string | null): void;
-    /**
-     * @return original return type: 'byte[]'
-     */
-    getParticipantObjectQuery(): Promise<Buffer | null>;
-    /**
-     * @return original return type: 'byte[]'
-     */
-    getParticipantObjectQuerySync(): Buffer | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'

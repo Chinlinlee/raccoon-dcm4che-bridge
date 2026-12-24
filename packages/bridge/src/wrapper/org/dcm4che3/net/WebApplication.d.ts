@@ -35,22 +35,6 @@ export declare class WebApplicationClass extends JavaClass {
      */
     getClassSync(): java_lang_Class;
     /**
-     * @return original return type: 'java.lang.String'
-     */
-    getApplicationName(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getApplicationNameSync(): string | null;
-    /**
-     * @return original return type: 'java.lang.StringBuilder'
-     */
-    getServiceURL(): Promise<java_lang_StringBuilder | null>;
-    /**
-     * @return original return type: 'java.lang.StringBuilder'
-     */
-    getServiceURLSync(): java_lang_StringBuilder | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.net.Connection'
      * @return original return type: 'java.lang.StringBuilder'
      */
@@ -61,15 +45,21 @@ export declare class WebApplicationClass extends JavaClass {
      */
     getServiceURLSync(var0: org_dcm4che3_net_Connection | null): java_lang_StringBuilder | null;
     /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
+     * @return original return type: 'java.lang.StringBuilder'
      */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    getServiceURL(): Promise<java_lang_StringBuilder | null>;
     /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
+     * @return original return type: 'java.lang.StringBuilder'
      */
-    waitSync(var0: java_lang_Long | bigint | number): void;
+    getServiceURLSync(): java_lang_StringBuilder | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getApplicationName(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getApplicationNameSync(): string | null;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -90,6 +80,16 @@ export declare class WebApplicationClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.Boolean'
      * @return original return type: 'void'
@@ -203,14 +203,6 @@ export declare class WebApplicationClass extends JavaClass {
      */
     setServiceClassesSync(var0: (org_dcm4che3_net_WebApplication$ServiceClass | null)[] | null): void;
     /**
-     * @return original return type: 'org.dcm4che3.net.KeycloakClient'
-     */
-    getKeycloakClient(): Promise<org_dcm4che3_net_KeycloakClient | null>;
-    /**
-     * @return original return type: 'org.dcm4che3.net.KeycloakClient'
-     */
-    getKeycloakClientSync(): org_dcm4che3_net_KeycloakClient | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
@@ -223,29 +215,13 @@ export declare class WebApplicationClass extends JavaClass {
      */
     getPropertySync(var0: string | null, var1: string | null): string | null;
     /**
-     * @return original return type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.KeycloakClient'
      */
-    getAETitle(): Promise<string | null>;
+    getKeycloakClient(): Promise<org_dcm4che3_net_KeycloakClient | null>;
     /**
-     * @return original return type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.KeycloakClient'
      */
-    getAETitleSync(): string | null;
-    /**
-     * @return original return type: 'java.util.Map'
-     */
-    getProperties(): Promise<java_util_Map | null>;
-    /**
-     * @return original return type: 'java.util.Map'
-     */
-    getPropertiesSync(): java_util_Map | null;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getServicePath(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getServicePathSync(): string | null;
+    getKeycloakClientSync(): org_dcm4che3_net_KeycloakClient | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
@@ -259,11 +235,35 @@ export declare class WebApplicationClass extends JavaClass {
     /**
      * @return original return type: 'java.lang.String'
      */
+    getServicePath(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getServicePathSync(): string | null;
+    /**
+     * @return original return type: 'java.util.Map'
+     */
+    getProperties(): Promise<java_util_Map | null>;
+    /**
+     * @return original return type: 'java.util.Map'
+     */
+    getPropertiesSync(): java_util_Map | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
     getKeycloakClientID(): Promise<string | null>;
     /**
      * @return original return type: 'java.lang.String'
      */
     getKeycloakClientIDSync(): string | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getAETitle(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getAETitleSync(): string | null;
     /**
      * @param var0 original type: 'org.dcm4che3.net.Connection'
      * @return original return type: 'void'

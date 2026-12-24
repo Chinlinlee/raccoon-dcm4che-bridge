@@ -29,6 +29,54 @@ export declare class LoggingEventBuilderClass extends JavaClass {
      */
     addArgumentSync(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): LoggingEventBuilder | null;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    log(var0: string | null, var1: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    logSync(var0: string | null, var1: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    log(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    logSync(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    log(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    logSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.util.function.Supplier'
+     * @return original return type: 'void'
+     */
+    log(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.util.function.Supplier'
+     * @return original return type: 'void'
+     */
+    logSync(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): void;
+    /**
      * @return original return type: 'void'
      */
     log(): Promise<void>;
@@ -46,54 +94,6 @@ export declare class LoggingEventBuilderClass extends JavaClass {
      * @return original return type: 'void'
      */
     logSync(var0: string | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    log(var0: string | null, var1: BasicOrJavaType | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    logSync(var0: string | null, var1: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.util.function.Supplier'
-     * @return original return type: 'void'
-     */
-    log(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.util.function.Supplier'
-     * @return original return type: 'void'
-     */
-    logSync(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    log(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    logSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @param var2 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    log(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @param var2 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    logSync(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.Object'
@@ -129,16 +129,6 @@ export declare class LoggingEventBuilderClass extends JavaClass {
      */
     setCauseSync(var0: java_lang_Throwable | null): LoggingEventBuilder | null;
     /**
-     * @param var0 original type: 'java.util.function.Supplier'
-     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
-     */
-    setMessage(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<LoggingEventBuilder | null>;
-    /**
-     * @param var0 original type: 'java.util.function.Supplier'
-     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
-     */
-    setMessageSync(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): LoggingEventBuilder | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
      */
@@ -148,6 +138,16 @@ export declare class LoggingEventBuilderClass extends JavaClass {
      * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
      */
     setMessageSync(var0: string | null): LoggingEventBuilder | null;
+    /**
+     * @param var0 original type: 'java.util.function.Supplier'
+     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
+     */
+    setMessage(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<LoggingEventBuilder | null>;
+    /**
+     * @param var0 original type: 'java.util.function.Supplier'
+     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
+     */
+    setMessageSync(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): LoggingEventBuilder | null;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
@@ -182,6 +182,30 @@ export interface LoggingEventBuilderInterface {
      */
     addArgument(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): LoggingEventBuilder | null;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    log(var0: string | null, var1: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    log(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    log(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.util.function.Supplier'
+     * @return original return type: 'void'
+     */
+    log(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): void;
+    /**
      * @return original return type: 'void'
      */
     log(): void;
@@ -190,30 +214,6 @@ export interface LoggingEventBuilderInterface {
      * @return original return type: 'void'
      */
     log(var0: string | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    log(var0: string | null, var1: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.util.function.Supplier'
-     * @return original return type: 'void'
-     */
-    log(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    log(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @param var2 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    log(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.Object'
@@ -232,15 +232,15 @@ export interface LoggingEventBuilderInterface {
      */
     setCause(var0: java_lang_Throwable | null): LoggingEventBuilder | null;
     /**
-     * @param var0 original type: 'java.util.function.Supplier'
-     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
-     */
-    setMessage(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): LoggingEventBuilder | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
      */
     setMessage(var0: string | null): LoggingEventBuilder | null;
+    /**
+     * @param var0 original type: 'java.util.function.Supplier'
+     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
+     */
+    setMessage(var0: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): LoggingEventBuilder | null;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'

@@ -1,18 +1,18 @@
 import { JavaClass, BasicOrJavaType, JavaInterfaceProxy } from "java-bridge";
-import { Class as java_lang_Class } from "./../../../../java/lang/Class";
-import { Long as java_lang_Long } from "./../../../../java/lang/Long";
-import { Integer as java_lang_Integer } from "./../../../../java/lang/Integer";
-import { Attributes as org_dcm4che3_data_Attributes } from "./../../data/Attributes";
-import { Properties as java_util_Properties } from "./../../../../java/util/Properties";
 import { Connection as org_dcm4che3_net_Connection } from "./../../net/Connection";
 import { CommandLine as org_apache_commons_cli_CommandLine } from "./../../../apache/commons/cli/CommandLine";
+import { Class as java_lang_Class } from "./../../../../java/lang/Class";
 import { Options as org_apache_commons_cli_Options } from "./../../../apache/commons/cli/Options";
 import { DicomEncodingOptions as org_dcm4che3_io_DicomEncodingOptions } from "./../../io/DicomEncodingOptions";
+import { Attributes as org_dcm4che3_data_Attributes } from "./../../data/Attributes";
+import { Integer as java_lang_Integer } from "./../../../../java/lang/Integer";
 import { ApplicationEntity as org_dcm4che3_net_ApplicationEntity } from "./../../net/ApplicationEntity";
 import { ResourceBundle as java_util_ResourceBundle } from "./../../../../java/util/ResourceBundle";
+import { Properties as java_util_Properties } from "./../../../../java/util/Properties";
 import { AAssociateRQ as org_dcm4che3_net_pdu_AAssociateRQ } from "./../../net/pdu/AAssociateRQ";
 import { Logger as org_slf4j_Logger, LoggerInterface as org_slf4j_LoggerInterface } from "./../../../slf4j/Logger";
 import { BasicBulkDataDescriptor as org_dcm4che3_io_BasicBulkDataDescriptor } from "./../../io/BasicBulkDataDescriptor";
+import { Long as java_lang_Long } from "./../../../../java/lang/Long";
 import { FilesetInfo as org_dcm4che3_tool_common_FilesetInfo } from "./FilesetInfo";
 /**
  * This class just defines types, you should import {@link CLIUtils} instead of this.
@@ -20,6 +20,18 @@ import { FilesetInfo as org_dcm4che3_tool_common_FilesetInfo } from "./FilesetIn
  * You should probably not edit this.
  */
 export declare class CLIUtilsClass extends JavaClass {
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.Connection'
+     * @param var1 original type: 'org.apache.commons.cli.CommandLine'
+     * @return original return type: 'boolean'
+     */
+    static configureTLSCipher(var0: org_dcm4che3_net_Connection | null, var1: org_apache_commons_cli_CommandLine | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.Connection'
+     * @param var1 original type: 'org.apache.commons.cli.CommandLine'
+     * @return original return type: 'boolean'
+     */
+    static configureTLSCipherSync(var0: org_dcm4che3_net_Connection | null, var1: org_apache_commons_cli_CommandLine | null): boolean;
     /**
      * @return original return type: 'java.lang.Class'
      */
@@ -38,181 +50,6 @@ export declare class CLIUtilsClass extends JavaClass {
      * @return original return type: 'int[]'
      */
     static toTagsSync(var0: (string | null)[] | null): (number)[] | null;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number): void;
-    /**
-     * @return original return type: 'void'
-     */
-    wait(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    waitSync(): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    static toUID(var0: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    static toUIDSync(var0: string | null): string | null;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'java.lang.String[]'
-     * @return original return type: 'void'
-     */
-    static addAttributes(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'java.lang.String[]'
-     * @return original return type: 'void'
-     */
-    static addAttributesSync(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): void;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'int[]'
-     * @param var2 original type: 'java.lang.String[]'
-     * @return original return type: 'void'
-     */
-    static addAttributes(var0: org_dcm4che3_data_Attributes | null, var1: (java_lang_Integer | number)[] | null, var2: (string | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'int[]'
-     * @param var2 original type: 'java.lang.String[]'
-     * @return original return type: 'void'
-     */
-    static addAttributesSync(var0: org_dcm4che3_data_Attributes | null, var1: (java_lang_Integer | number)[] | null, var2: (string | null)[] | null): void;
-    /**
-     * @return original return type: 'void'
-     */
-    notifyAll(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    notifyAllSync(): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String[]'
-     */
-    static toUIDs(var0: string | null): Promise<(string | null)[] | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String[]'
-     */
-    static toUIDsSync(var0: string | null): (string | null)[] | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'int'
-     */
-    static toTag(var0: string | null): Promise<number>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'int'
-     */
-    static toTagSync(var0: string | null): number;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'boolean'
-     */
-    static updateAttributes(var0: org_dcm4che3_data_Attributes | null, var1: org_dcm4che3_data_Attributes | null, var2: string | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'boolean'
-     */
-    static updateAttributesSync(var0: org_dcm4che3_data_Attributes | null, var1: org_dcm4che3_data_Attributes | null, var2: string | null): boolean;
-    /**
-     * @return original return type: 'void'
-     */
-    notify(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    notifySync(): void;
-    /**
-     * @return original return type: 'int'
-     */
-    hashCode(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    hashCodeSync(): number;
-    /**
-     * @param var0 original type: 'java.lang.Object'
-     * @return original return type: 'boolean'
-     */
-    equals(var0: BasicOrJavaType | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.lang.Object'
-     * @return original return type: 'boolean'
-     */
-    equalsSync(var0: BasicOrJavaType | null): boolean;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'java.lang.String[]'
-     * @return original return type: 'void'
-     */
-    static addEmptyAttributes(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'java.lang.String[]'
-     * @return original return type: 'void'
-     */
-    static addEmptyAttributesSync(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.Properties'
-     * @return original return type: 'java.util.Properties'
-     */
-    static loadProperties(var0: string | null, var1: java_util_Properties | null): Promise<java_util_Properties | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.Properties'
-     * @return original return type: 'java.util.Properties'
-     */
-    static loadPropertiesSync(var0: string | null, var1: java_util_Properties | null): java_util_Properties | null;
-    constructor();
-    /**
-     * @return original return type: 'org.dcm4che3.tool.common.CLIUtils'
-     */
-    static newInstanceAsync(): Promise<CLIUtils>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.net.Connection'
-     * @param var1 original type: 'org.apache.commons.cli.CommandLine'
-     * @return original return type: 'boolean'
-     */
-    static configureTLSCipher(var0: org_dcm4che3_net_Connection | null, var1: org_apache_commons_cli_CommandLine | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.net.Connection'
-     * @param var1 original type: 'org.apache.commons.cli.CommandLine'
-     * @return original return type: 'boolean'
-     */
-    static configureTLSCipherSync(var0: org_dcm4che3_net_Connection | null, var1: org_apache_commons_cli_CommandLine | null): boolean;
     /**
      * @param var0 original type: 'org.apache.commons.cli.Options'
      * @return original return type: 'void'
@@ -255,6 +92,52 @@ export declare class CLIUtilsClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.io.DicomEncodingOptions'
      */
     static encodingOptionsOfSync(var0: org_apache_commons_cli_CommandLine | null): org_dcm4che3_io_DicomEncodingOptions | null;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'java.lang.String[]'
+     * @return original return type: 'void'
+     */
+    static addAttributes(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'java.lang.String[]'
+     * @return original return type: 'void'
+     */
+    static addAttributesSync(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): void;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'int[]'
+     * @param var2 original type: 'java.lang.String[]'
+     * @return original return type: 'void'
+     */
+    static addAttributes(var0: org_dcm4che3_data_Attributes | null, var1: (java_lang_Integer | number)[] | null, var2: (string | null)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'int[]'
+     * @param var2 original type: 'java.lang.String[]'
+     * @return original return type: 'void'
+     */
+    static addAttributesSync(var0: org_dcm4che3_data_Attributes | null, var1: (java_lang_Integer | number)[] | null, var2: (string | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String[]'
+     */
+    static toUIDs(var0: string | null): Promise<(string | null)[] | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String[]'
+     */
+    static toUIDsSync(var0: string | null): (string | null)[] | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'int'
+     */
+    static toTag(var0: string | null): Promise<number>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'int'
+     */
+    static toTagSync(var0: string | null): number;
     /**
      * @param var0 original type: 'org.dcm4che3.net.Connection'
      * @param var1 original type: 'org.dcm4che3.net.ApplicationEntity'
@@ -306,6 +189,18 @@ export declare class CLIUtilsClass extends JavaClass {
      */
     static addEncodingOptionsSync(var0: org_apache_commons_cli_Options | null): void;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.util.Properties'
+     * @return original return type: 'java.util.Properties'
+     */
+    static loadProperties(var0: string | null, var1: java_util_Properties | null): Promise<java_util_Properties | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.util.Properties'
+     * @return original return type: 'java.util.Properties'
+     */
+    static loadPropertiesSync(var0: string | null, var1: java_util_Properties | null): java_util_Properties | null;
+    /**
      * @param var0 original type: 'org.dcm4che3.net.Connection'
      * @param var1 original type: 'org.dcm4che3.net.pdu.AAssociateRQ'
      * @param var2 original type: 'org.apache.commons.cli.CommandLine'
@@ -319,6 +214,20 @@ export declare class CLIUtilsClass extends JavaClass {
      * @return original return type: 'void'
      */
     static configureConnectSync(var0: org_dcm4che3_net_Connection | null, var1: org_dcm4che3_net_pdu_AAssociateRQ | null, var2: org_apache_commons_cli_CommandLine | null): void;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
+     */
+    static updateAttributes(var0: org_dcm4che3_data_Attributes | null, var1: org_dcm4che3_data_Attributes | null, var2: string | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
+     */
+    static updateAttributesSync(var0: org_dcm4che3_data_Attributes | null, var1: org_dcm4che3_data_Attributes | null, var2: string | null): boolean;
     /**
      * @param var0 original type: 'org.apache.commons.cli.Options'
      * @return original return type: 'void'
@@ -378,6 +287,18 @@ export declare class CLIUtilsClass extends JavaClass {
      */
     static configureAcceptedCallingAETitlesSync(var0: org_dcm4che3_net_ApplicationEntity | null, var1: org_apache_commons_cli_CommandLine | null, var2: org_slf4j_Logger | JavaInterfaceProxy<org_slf4j_LoggerInterface> | null): void;
     /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'java.lang.String[]'
+     * @return original return type: 'void'
+     */
+    static addEmptyAttributes(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'java.lang.String[]'
+     * @return original return type: 'void'
+     */
+    static addEmptyAttributesSync(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): void;
+    /**
      * @param var0 original type: 'org.dcm4che3.io.BasicBulkDataDescriptor'
      * @param var1 original type: 'java.lang.String[]'
      * @return original return type: 'void'
@@ -400,6 +321,46 @@ export declare class CLIUtilsClass extends JavaClass {
      */
     static addTransferSyntaxOptionsSync(var0: org_apache_commons_cli_Options | null): void;
     /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'int'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'int'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number): void;
+    /**
+     * @return original return type: 'void'
+     */
+    wait(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    static toUID(var0: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    static toUIDSync(var0: string | null): string | null;
+    /**
      * @param var0 original type: 'org.apache.commons.cli.Options'
      * @return original return type: 'void'
      */
@@ -409,6 +370,14 @@ export declare class CLIUtilsClass extends JavaClass {
      * @return original return type: 'void'
      */
     static addTLSCipherOptionsSync(var0: org_apache_commons_cli_Options | null): void;
+    /**
+     * @return original return type: 'void'
+     */
+    notifyAll(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    notifyAllSync(): void;
     /**
      * @param var0 original type: 'org.apache.commons.cli.CommandLine'
      * @return original return type: 'boolean'
@@ -464,6 +433,14 @@ export declare class CLIUtilsClass extends JavaClass {
      */
     static transferSyntaxesOfSync(var0: org_apache_commons_cli_CommandLine | null): (string | null)[] | null;
     /**
+     * @return original return type: 'void'
+     */
+    notify(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    notifySync(): void;
+    /**
      * @param var0 original type: 'org.apache.commons.cli.Options'
      * @return original return type: 'void'
      */
@@ -505,6 +482,14 @@ export declare class CLIUtilsClass extends JavaClass {
      * @return original return type: 'void'
      */
     static addBindOptionSync(var0: org_apache_commons_cli_Options | null, var1: string | null): void;
+    /**
+     * @return original return type: 'int'
+     */
+    hashCode(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    hashCodeSync(): number;
     /**
      * @param var0 original type: 'org.apache.commons.cli.Options'
      * @return original return type: 'void'
@@ -558,18 +543,6 @@ export declare class CLIUtilsClass extends JavaClass {
      */
     static addFilesetInfoOptionsSync(var0: org_apache_commons_cli_Options | null): void;
     /**
-     * @param var0 original type: 'org.dcm4che3.tool.common.FilesetInfo'
-     * @param var1 original type: 'org.apache.commons.cli.CommandLine'
-     * @return original return type: 'void'
-     */
-    static configure(var0: org_dcm4che3_tool_common_FilesetInfo | null, var1: org_apache_commons_cli_CommandLine | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.tool.common.FilesetInfo'
-     * @param var1 original type: 'org.apache.commons.cli.CommandLine'
-     * @return original return type: 'void'
-     */
-    static configureSync(var0: org_dcm4che3_tool_common_FilesetInfo | null, var1: org_apache_commons_cli_CommandLine | null): void;
-    /**
      * @param var0 original type: 'org.dcm4che3.net.Connection'
      * @param var1 original type: 'org.apache.commons.cli.CommandLine'
      * @return original return type: 'void'
@@ -581,6 +554,18 @@ export declare class CLIUtilsClass extends JavaClass {
      * @return original return type: 'void'
      */
     static configureSync(var0: org_dcm4che3_net_Connection | null, var1: org_apache_commons_cli_CommandLine | null): void;
+    /**
+     * @param var0 original type: 'org.dcm4che3.tool.common.FilesetInfo'
+     * @param var1 original type: 'org.apache.commons.cli.CommandLine'
+     * @return original return type: 'void'
+     */
+    static configure(var0: org_dcm4che3_tool_common_FilesetInfo | null, var1: org_apache_commons_cli_CommandLine | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.tool.common.FilesetInfo'
+     * @param var1 original type: 'org.apache.commons.cli.CommandLine'
+     * @return original return type: 'void'
+     */
+    static configureSync(var0: org_dcm4che3_tool_common_FilesetInfo | null, var1: org_apache_commons_cli_CommandLine | null): void;
     /**
      * @param var0 original type: 'org.apache.commons.cli.Options'
      * @return original return type: 'void'
@@ -602,6 +587,16 @@ export declare class CLIUtilsClass extends JavaClass {
      */
     static addAcceptTimeoutOptionSync(var0: org_apache_commons_cli_Options | null): void;
     /**
+     * @param var0 original type: 'java.lang.Object'
+     * @return original return type: 'boolean'
+     */
+    equals(var0: BasicOrJavaType | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.Object'
+     * @return original return type: 'boolean'
+     */
+    equalsSync(var0: BasicOrJavaType | null): boolean;
+    /**
      * @param var0 original type: 'org.apache.commons.cli.Options'
      * @return original return type: 'void'
      */
@@ -615,6 +610,11 @@ export declare class CLIUtilsClass extends JavaClass {
      * Original type: 'java.util.ResourceBundle'
      */
     static rb: java_util_ResourceBundle | null;
+    constructor();
+    /**
+     * @return original return type: 'org.dcm4che3.tool.common.CLIUtils'
+     */
+    static newInstanceAsync(): Promise<CLIUtils>;
 }
 declare const CLIUtils_base: typeof CLIUtilsClass;
 /**

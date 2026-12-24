@@ -50,6 +50,14 @@ export declare class SSLSessionClass extends JavaClass {
      */
     isValidSync(): boolean;
     /**
+     * @return original return type: 'java.security.cert.Certificate[]'
+     */
+    getLocalCertificates(): Promise<(java_security_cert_Certificate | null)[] | null>;
+    /**
+     * @return original return type: 'java.security.cert.Certificate[]'
+     */
+    getLocalCertificatesSync(): (java_security_cert_Certificate | null)[] | null;
+    /**
      * @return original return type: 'byte[]'
      */
     getId(): Promise<Buffer | null>;
@@ -65,14 +73,6 @@ export declare class SSLSessionClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getProtocolSync(): string | null;
-    /**
-     * @return original return type: 'java.security.cert.Certificate[]'
-     */
-    getLocalCertificates(): Promise<(java_security_cert_Certificate | null)[] | null>;
-    /**
-     * @return original return type: 'java.security.cert.Certificate[]'
-     */
-    getLocalCertificatesSync(): (java_security_cert_Certificate | null)[] | null;
     /**
      * @return original return type: 'void'
      */
@@ -219,6 +219,10 @@ export interface SSLSessionInterface {
      */
     isValid(): boolean;
     /**
+     * @return original return type: 'java.security.cert.Certificate[]'
+     */
+    getLocalCertificates(): (java_security_cert_Certificate | null)[] | null;
+    /**
      * @return original return type: 'byte[]'
      */
     getId(): Buffer | null;
@@ -226,10 +230,6 @@ export interface SSLSessionInterface {
      * @return original return type: 'java.lang.String'
      */
     getProtocol(): string | null;
-    /**
-     * @return original return type: 'java.security.cert.Certificate[]'
-     */
-    getLocalCertificates(): (java_security_cert_Certificate | null)[] | null;
     /**
      * @return original return type: 'void'
      */

@@ -8,16 +8,6 @@ import { Integer as java_lang_Integer } from "./../../../java/lang/Integer";
  */
 export declare class NamedNodeMapClass extends JavaClass {
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.w3c.dom.Node'
-     */
-    item(var0: java_lang_Integer | number): Promise<org_w3c_dom_Node | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.w3c.dom.Node'
-     */
-    itemSync(var0: java_lang_Integer | number): org_w3c_dom_Node | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.w3c.dom.Node'
      */
@@ -27,6 +17,16 @@ export declare class NamedNodeMapClass extends JavaClass {
      * @return original return type: 'org.w3c.dom.Node'
      */
     removeNamedItemSync(var0: string | null): org_w3c_dom_Node | null;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.w3c.dom.Node'
+     */
+    item(var0: java_lang_Integer | number): Promise<org_w3c_dom_Node | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.w3c.dom.Node'
+     */
+    itemSync(var0: java_lang_Integer | number): org_w3c_dom_Node | null;
     /**
      * @param var0 original type: 'org.w3c.dom.Node'
      * @return original return type: 'org.w3c.dom.Node'
@@ -103,15 +103,15 @@ export declare class NamedNodeMapClass extends JavaClass {
  */
 export interface NamedNodeMapInterface {
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.w3c.dom.Node'
-     */
-    item(var0: java_lang_Integer | number): org_w3c_dom_Node | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.w3c.dom.Node'
      */
     removeNamedItem(var0: string | null): org_w3c_dom_Node | null;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.w3c.dom.Node'
+     */
+    item(var0: java_lang_Integer | number): org_w3c_dom_Node | null;
     /**
      * @param var0 original type: 'org.w3c.dom.Node'
      * @return original return type: 'org.w3c.dom.Node'

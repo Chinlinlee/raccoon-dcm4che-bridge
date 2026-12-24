@@ -4,9 +4,9 @@ import { Class as java_lang_Class } from "./../../lang/Class";
 import { Long as java_lang_Long } from "./../../lang/Long";
 import { Integer as java_lang_Integer } from "./../../lang/Integer";
 import { CodingErrorAction as java_nio_charset_CodingErrorAction } from "./CodingErrorAction";
-import { CharBuffer as java_nio_CharBuffer } from "./../CharBuffer";
-import { ByteBuffer as java_nio_ByteBuffer } from "./../ByteBuffer";
 import { CoderResult as java_nio_charset_CoderResult } from "./CoderResult";
+import { ByteBuffer as java_nio_ByteBuffer } from "./../ByteBuffer";
+import { CharBuffer as java_nio_CharBuffer } from "./../CharBuffer";
 import { Boolean as java_lang_Boolean } from "./../../lang/Boolean";
 /**
  * This class just defines types, you should import {@link CharsetDecoder} instead of this.
@@ -48,16 +48,6 @@ export declare class CharsetDecoderClass extends JavaClass {
     maxCharsPerByteSync(): number;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -77,6 +67,16 @@ export declare class CharsetDecoderClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
      * @param var0 original type: 'java.nio.charset.CodingErrorAction'
      * @return original return type: 'java.nio.charset.CharsetDecoder'
      */
@@ -95,15 +95,13 @@ export declare class CharsetDecoderClass extends JavaClass {
      */
     notifyAllSync(): void;
     /**
-     * @param var0 original type: 'java.nio.ByteBuffer'
-     * @return original return type: 'java.nio.CharBuffer'
+     * @return original return type: 'boolean'
      */
-    decode(var0: java_nio_ByteBuffer | null): Promise<java_nio_CharBuffer | null>;
+    isCharsetDetected(): Promise<boolean>;
     /**
-     * @param var0 original type: 'java.nio.ByteBuffer'
-     * @return original return type: 'java.nio.CharBuffer'
+     * @return original return type: 'boolean'
      */
-    decodeSync(var0: java_nio_ByteBuffer | null): java_nio_CharBuffer | null;
+    isCharsetDetectedSync(): boolean;
     /**
      * @param var0 original type: 'java.nio.ByteBuffer'
      * @param var1 original type: 'java.nio.CharBuffer'
@@ -119,13 +117,15 @@ export declare class CharsetDecoderClass extends JavaClass {
      */
     decodeSync(var0: java_nio_ByteBuffer | null, var1: java_nio_CharBuffer | null, var2: java_lang_Boolean | boolean): java_nio_charset_CoderResult | null;
     /**
-     * @return original return type: 'boolean'
+     * @param var0 original type: 'java.nio.ByteBuffer'
+     * @return original return type: 'java.nio.CharBuffer'
      */
-    isCharsetDetected(): Promise<boolean>;
+    decode(var0: java_nio_ByteBuffer | null): Promise<java_nio_CharBuffer | null>;
     /**
-     * @return original return type: 'boolean'
+     * @param var0 original type: 'java.nio.ByteBuffer'
+     * @return original return type: 'java.nio.CharBuffer'
      */
-    isCharsetDetectedSync(): boolean;
+    decodeSync(var0: java_nio_ByteBuffer | null): java_nio_CharBuffer | null;
     /**
      * @return original return type: 'boolean'
      */
@@ -151,6 +151,14 @@ export declare class CharsetDecoderClass extends JavaClass {
      */
     unmappableCharacterActionSync(): java_nio_charset_CodingErrorAction | null;
     /**
+     * @return original return type: 'java.nio.charset.Charset'
+     */
+    detectedCharset(): Promise<java_nio_charset_Charset | null>;
+    /**
+     * @return original return type: 'java.nio.charset.Charset'
+     */
+    detectedCharsetSync(): java_nio_charset_Charset | null;
+    /**
      * @param var0 original type: 'java.nio.CharBuffer'
      * @return original return type: 'java.nio.charset.CoderResult'
      */
@@ -168,14 +176,6 @@ export declare class CharsetDecoderClass extends JavaClass {
      * @return original return type: 'java.nio.charset.CodingErrorAction'
      */
     malformedInputActionSync(): java_nio_charset_CodingErrorAction | null;
-    /**
-     * @return original return type: 'java.nio.charset.Charset'
-     */
-    detectedCharset(): Promise<java_nio_charset_Charset | null>;
-    /**
-     * @return original return type: 'java.nio.charset.Charset'
-     */
-    detectedCharsetSync(): java_nio_charset_Charset | null;
     /**
      * @return original return type: 'int'
      */

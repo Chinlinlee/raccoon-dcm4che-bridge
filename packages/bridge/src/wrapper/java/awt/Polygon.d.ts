@@ -2,11 +2,11 @@ import { JavaClass, BasicOrJavaType } from "java-bridge";
 import { Class as java_lang_Class } from "./../lang/Class";
 import { Long as java_lang_Long } from "./../lang/Long";
 import { Integer as java_lang_Integer } from "./../lang/Integer";
-import { Double as java_lang_Double } from "./../lang/Double";
 import { Rectangle2D as java_awt_geom_Rectangle2D } from "./geom/Rectangle2D";
+import { Double as java_lang_Double } from "./../lang/Double";
 import { Rectangle as java_awt_Rectangle } from "./Rectangle";
-import { Point2D as java_awt_geom_Point2D } from "./geom/Point2D";
 import { Point as java_awt_Point } from "./Point";
+import { Point2D as java_awt_geom_Point2D } from "./geom/Point2D";
 import { PathIterator as java_awt_geom_PathIterator } from "./geom/PathIterator";
 import { AffineTransform as java_awt_geom_AffineTransform } from "./geom/AffineTransform";
 /**
@@ -23,16 +23,6 @@ export declare class PolygonClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -54,6 +44,26 @@ export declare class PolygonClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @param var0 original type: 'java.awt.geom.Rectangle2D'
+     * @return original return type: 'boolean'
+     */
+    intersects(var0: java_awt_geom_Rectangle2D | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.awt.geom.Rectangle2D'
+     * @return original return type: 'boolean'
+     */
+    intersectsSync(var0: java_awt_geom_Rectangle2D | null): boolean;
+    /**
      * @param var0 original type: 'double'
      * @param var1 original type: 'double'
      * @param var2 original type: 'double'
@@ -69,16 +79,6 @@ export declare class PolygonClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     intersectsSync(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): boolean;
-    /**
-     * @param var0 original type: 'java.awt.geom.Rectangle2D'
-     * @return original return type: 'boolean'
-     */
-    intersects(var0: java_awt_geom_Rectangle2D | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.awt.geom.Rectangle2D'
-     * @return original return type: 'boolean'
-     */
-    intersectsSync(var0: java_awt_geom_Rectangle2D | null): boolean;
     /**
      * @return original return type: 'void'
      */
@@ -120,6 +120,18 @@ export declare class PolygonClass extends JavaClass {
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
+    translate(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'void'
+     */
+    translateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): void;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'void'
+     */
     addPoint(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<void>;
     /**
      * @param var0 original type: 'int'
@@ -136,18 +148,6 @@ export declare class PolygonClass extends JavaClass {
      */
     getBoundsSync(): java_awt_Rectangle | null;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    translate(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    translateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): void;
-    /**
      * @return original return type: 'void'
      */
     notify(): Promise<void>;
@@ -155,6 +155,54 @@ export declare class PolygonClass extends JavaClass {
      * @return original return type: 'void'
      */
     notifySync(): void;
+    /**
+     * @param var0 original type: 'double'
+     * @param var1 original type: 'double'
+     * @param var2 original type: 'double'
+     * @param var3 original type: 'double'
+     * @return original return type: 'boolean'
+     */
+    contains(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): Promise<boolean>;
+    /**
+     * @param var0 original type: 'double'
+     * @param var1 original type: 'double'
+     * @param var2 original type: 'double'
+     * @param var3 original type: 'double'
+     * @return original return type: 'boolean'
+     */
+    containsSync(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): boolean;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    contains(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<boolean>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    containsSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): boolean;
+    /**
+     * @param var0 original type: 'java.awt.geom.Rectangle2D'
+     * @return original return type: 'boolean'
+     */
+    contains(var0: java_awt_geom_Rectangle2D | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.awt.geom.Rectangle2D'
+     * @return original return type: 'boolean'
+     */
+    containsSync(var0: java_awt_geom_Rectangle2D | null): boolean;
+    /**
+     * @param var0 original type: 'java.awt.Point'
+     * @return original return type: 'boolean'
+     */
+    contains(var0: java_awt_Point | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.awt.Point'
+     * @return original return type: 'boolean'
+     */
+    containsSync(var0: java_awt_Point | null): boolean;
     /**
      * @param var0 original type: 'java.awt.geom.Point2D'
      * @return original return type: 'boolean'
@@ -178,64 +226,6 @@ export declare class PolygonClass extends JavaClass {
      */
     containsSync(var0: java_lang_Double | number, var1: java_lang_Double | number): boolean;
     /**
-     * @param var0 original type: 'double'
-     * @param var1 original type: 'double'
-     * @param var2 original type: 'double'
-     * @param var3 original type: 'double'
-     * @return original return type: 'boolean'
-     */
-    contains(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): Promise<boolean>;
-    /**
-     * @param var0 original type: 'double'
-     * @param var1 original type: 'double'
-     * @param var2 original type: 'double'
-     * @param var3 original type: 'double'
-     * @return original return type: 'boolean'
-     */
-    containsSync(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): boolean;
-    /**
-     * @param var0 original type: 'java.awt.geom.Rectangle2D'
-     * @return original return type: 'boolean'
-     */
-    contains(var0: java_awt_geom_Rectangle2D | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.awt.geom.Rectangle2D'
-     * @return original return type: 'boolean'
-     */
-    containsSync(var0: java_awt_geom_Rectangle2D | null): boolean;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    contains(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<boolean>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    containsSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): boolean;
-    /**
-     * @param var0 original type: 'java.awt.Point'
-     * @return original return type: 'boolean'
-     */
-    contains(var0: java_awt_Point | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.awt.Point'
-     * @return original return type: 'boolean'
-     */
-    containsSync(var0: java_awt_Point | null): boolean;
-    /**
-     * @param var0 original type: 'java.awt.geom.AffineTransform'
-     * @return original return type: 'java.awt.geom.PathIterator'
-     */
-    getPathIterator(var0: java_awt_geom_AffineTransform | null): Promise<java_awt_geom_PathIterator | null>;
-    /**
-     * @param var0 original type: 'java.awt.geom.AffineTransform'
-     * @return original return type: 'java.awt.geom.PathIterator'
-     */
-    getPathIteratorSync(var0: java_awt_geom_AffineTransform | null): java_awt_geom_PathIterator | null;
-    /**
      * @param var0 original type: 'java.awt.geom.AffineTransform'
      * @param var1 original type: 'double'
      * @return original return type: 'java.awt.geom.PathIterator'
@@ -247,6 +237,16 @@ export declare class PolygonClass extends JavaClass {
      * @return original return type: 'java.awt.geom.PathIterator'
      */
     getPathIteratorSync(var0: java_awt_geom_AffineTransform | null, var1: java_lang_Double | number): java_awt_geom_PathIterator | null;
+    /**
+     * @param var0 original type: 'java.awt.geom.AffineTransform'
+     * @return original return type: 'java.awt.geom.PathIterator'
+     */
+    getPathIterator(var0: java_awt_geom_AffineTransform | null): Promise<java_awt_geom_PathIterator | null>;
+    /**
+     * @param var0 original type: 'java.awt.geom.AffineTransform'
+     * @return original return type: 'java.awt.geom.PathIterator'
+     */
+    getPathIteratorSync(var0: java_awt_geom_AffineTransform | null): java_awt_geom_PathIterator | null;
     /**
      * @return original return type: 'int'
      */
@@ -293,6 +293,11 @@ export declare class PolygonClass extends JavaClass {
      * Original type: 'int'
      */
     npoints: java_lang_Integer | number;
+    constructor();
+    /**
+     * @return original return type: 'java.awt.Polygon'
+     */
+    static newInstanceAsync(): Promise<Polygon>;
     /**
      * @param var0 original type: 'int[]'
      * @param var1 original type: 'int[]'
@@ -306,11 +311,6 @@ export declare class PolygonClass extends JavaClass {
      * @return original return type: 'java.awt.Polygon'
      */
     static newInstanceAsync(var0: (java_lang_Integer | number)[] | null, var1: (java_lang_Integer | number)[] | null, var2: java_lang_Integer | number): Promise<Polygon>;
-    constructor();
-    /**
-     * @return original return type: 'java.awt.Polygon'
-     */
-    static newInstanceAsync(): Promise<Polygon>;
 }
 declare const Polygon_base: typeof PolygonClass;
 /**

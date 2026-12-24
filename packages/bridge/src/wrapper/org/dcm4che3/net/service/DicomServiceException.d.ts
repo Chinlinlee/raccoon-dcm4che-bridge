@@ -35,16 +35,6 @@ export declare class DicomServiceExceptionClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -63,6 +53,16 @@ export declare class DicomServiceExceptionClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'int[]'
      * @return original return type: 'org.dcm4che3.net.service.DicomServiceException'
@@ -170,6 +170,16 @@ export declare class DicomServiceExceptionClass extends JavaClass {
      */
     hashCodeSync(): number;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.service.DicomServiceException'
+     */
+    setErrorComment(var0: string | null): Promise<DicomServiceException | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.service.DicomServiceException'
+     */
+    setErrorCommentSync(var0: string | null): DicomServiceException | null;
+    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -183,16 +193,6 @@ export declare class DicomServiceExceptionClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.service.DicomServiceException'
      */
     setNumberOfCompletedFailedWarningSuboperationsSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): DicomServiceException | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.service.DicomServiceException'
-     */
-    setErrorComment(var0: string | null): Promise<DicomServiceException | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.service.DicomServiceException'
-     */
-    setErrorCommentSync(var0: string | null): DicomServiceException | null;
     /**
      * @return original return type: 'java.lang.Throwable[]'
      */
@@ -214,6 +214,14 @@ export declare class DicomServiceExceptionClass extends JavaClass {
      */
     mkRSPSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): org_dcm4che3_data_Attributes | null;
     /**
+     * @return original return type: 'void'
+     */
+    printStackTrace(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    printStackTraceSync(): void;
+    /**
      * @param var0 original type: 'java.io.PrintWriter'
      * @return original return type: 'void'
      */
@@ -223,14 +231,6 @@ export declare class DicomServiceExceptionClass extends JavaClass {
      * @return original return type: 'void'
      */
     printStackTraceSync(var0: java_io_PrintWriter | null): void;
-    /**
-     * @return original return type: 'void'
-     */
-    printStackTrace(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    printStackTraceSync(): void;
     /**
      * @param var0 original type: 'java.io.PrintStream'
      * @return original return type: 'void'

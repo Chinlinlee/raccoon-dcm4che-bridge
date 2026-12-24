@@ -38,16 +38,6 @@ export declare class ImageRenderingClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -66,6 +56,16 @@ export declare class ImageRenderingClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'org.weasis.opencv.data.PlanarImage'
      * @param var1 original type: 'org.dcm4che3.img.stream.ImageDescriptor'
@@ -110,20 +110,6 @@ export declare class ImageRenderingClass extends JavaClass {
     notifyAllSync(): void;
     /**
      * @param var0 original type: 'org.weasis.opencv.data.PlanarImage'
-     * @param var1 original type: 'org.dcm4che3.img.DicomImageAdapter'
-     * @param var2 original type: 'org.dcm4che3.img.DicomImageReadParam'
-     * @return original return type: 'org.weasis.opencv.data.PlanarImage'
-     */
-    static getVoiLutImage(var0: org_weasis_opencv_data_PlanarImage | JavaInterfaceProxy<org_weasis_opencv_data_PlanarImageInterface> | null, var1: org_dcm4che3_img_DicomImageAdapter | null, var2: org_dcm4che3_img_DicomImageReadParam | null): Promise<org_weasis_opencv_data_PlanarImage | null>;
-    /**
-     * @param var0 original type: 'org.weasis.opencv.data.PlanarImage'
-     * @param var1 original type: 'org.dcm4che3.img.DicomImageAdapter'
-     * @param var2 original type: 'org.dcm4che3.img.DicomImageReadParam'
-     * @return original return type: 'org.weasis.opencv.data.PlanarImage'
-     */
-    static getVoiLutImageSync(var0: org_weasis_opencv_data_PlanarImage | JavaInterfaceProxy<org_weasis_opencv_data_PlanarImageInterface> | null, var1: org_dcm4che3_img_DicomImageAdapter | null, var2: org_dcm4che3_img_DicomImageReadParam | null): org_weasis_opencv_data_PlanarImage | null;
-    /**
-     * @param var0 original type: 'org.weasis.opencv.data.PlanarImage'
      * @param var1 original type: 'org.dcm4che3.img.stream.ImageDescriptor'
      * @param var2 original type: 'org.dcm4che3.img.DicomImageReadParam'
      * @param var3 original type: 'int'
@@ -138,6 +124,20 @@ export declare class ImageRenderingClass extends JavaClass {
      * @return original return type: 'org.weasis.opencv.data.PlanarImage'
      */
     static getVoiLutImageSync(var0: org_weasis_opencv_data_PlanarImage | JavaInterfaceProxy<org_weasis_opencv_data_PlanarImageInterface> | null, var1: org_dcm4che3_img_stream_ImageDescriptor | null, var2: org_dcm4che3_img_DicomImageReadParam | null, var3: java_lang_Integer | number): org_weasis_opencv_data_PlanarImage | null;
+    /**
+     * @param var0 original type: 'org.weasis.opencv.data.PlanarImage'
+     * @param var1 original type: 'org.dcm4che3.img.DicomImageAdapter'
+     * @param var2 original type: 'org.dcm4che3.img.DicomImageReadParam'
+     * @return original return type: 'org.weasis.opencv.data.PlanarImage'
+     */
+    static getVoiLutImage(var0: org_weasis_opencv_data_PlanarImage | JavaInterfaceProxy<org_weasis_opencv_data_PlanarImageInterface> | null, var1: org_dcm4che3_img_DicomImageAdapter | null, var2: org_dcm4che3_img_DicomImageReadParam | null): Promise<org_weasis_opencv_data_PlanarImage | null>;
+    /**
+     * @param var0 original type: 'org.weasis.opencv.data.PlanarImage'
+     * @param var1 original type: 'org.dcm4che3.img.DicomImageAdapter'
+     * @param var2 original type: 'org.dcm4che3.img.DicomImageReadParam'
+     * @return original return type: 'org.weasis.opencv.data.PlanarImage'
+     */
+    static getVoiLutImageSync(var0: org_weasis_opencv_data_PlanarImage | JavaInterfaceProxy<org_weasis_opencv_data_PlanarImageInterface> | null, var1: org_dcm4che3_img_DicomImageAdapter | null, var2: org_dcm4che3_img_DicomImageReadParam | null): org_weasis_opencv_data_PlanarImage | null;
     /**
      * @param var0 original type: 'org.weasis.opencv.data.PlanarImage'
      * @param var1 original type: 'org.dcm4che3.img.DicomImageAdapter'

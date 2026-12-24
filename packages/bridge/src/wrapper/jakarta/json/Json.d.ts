@@ -10,27 +10,27 @@ import { JsonGeneratorFactory as jakarta_json_stream_JsonGeneratorFactory } from
 import { JsonPatch as jakarta_json_JsonPatch } from "./JsonPatch";
 import { JsonArray as jakarta_json_JsonArray, JsonArrayInterface as jakarta_json_JsonArrayInterface } from "./JsonArray";
 import { JsonNumber as jakarta_json_JsonNumber } from "./JsonNumber";
-import { Double as java_lang_Double } from "./../../java/lang/Double";
 import { BigDecimal as java_math_BigDecimal } from "./../../java/math/BigDecimal";
+import { Double as java_lang_Double } from "./../../java/lang/Double";
 import { BigInteger as java_math_BigInteger } from "./../../java/math/BigInteger";
 import { Number as java_lang_Number } from "./../../java/lang/Number";
 import { JsonString as jakarta_json_JsonString } from "./JsonString";
 import { JsonParser as jakarta_json_stream_JsonParser } from "./stream/JsonParser";
 import { InputStream as java_io_InputStream } from "./../../java/io/InputStream";
 import { Reader as java_io_Reader } from "./../../java/io/Reader";
+import { JsonParserFactory as jakarta_json_stream_JsonParserFactory } from "./stream/JsonParserFactory";
 import { JsonMergePatch as jakarta_json_JsonMergePatch } from "./JsonMergePatch";
 import { JsonValue as jakarta_json_JsonValue, JsonValueInterface as jakarta_json_JsonValueInterface } from "./JsonValue";
-import { JsonParserFactory as jakarta_json_stream_JsonParserFactory } from "./stream/JsonParserFactory";
 import { JsonPatchBuilder as jakarta_json_JsonPatchBuilder } from "./JsonPatchBuilder";
 import { JsonReader as jakarta_json_JsonReader } from "./JsonReader";
 import { JsonPointer as jakarta_json_JsonPointer } from "./JsonPointer";
 import { JsonObjectBuilder as jakarta_json_JsonObjectBuilder } from "./JsonObjectBuilder";
 import { JsonObject as jakarta_json_JsonObject, JsonObjectInterface as jakarta_json_JsonObjectInterface } from "./JsonObject";
-import { JsonArrayBuilder as jakarta_json_JsonArrayBuilder } from "./JsonArrayBuilder";
-import { Collection as java_util_Collection, CollectionInterface as java_util_CollectionInterface } from "./../../java/util/Collection";
 import { JsonGenerator as jakarta_json_stream_JsonGenerator } from "./stream/JsonGenerator";
 import { OutputStream as java_io_OutputStream } from "./../../java/io/OutputStream";
 import { Writer as java_io_Writer } from "./../../java/io/Writer";
+import { JsonArrayBuilder as jakarta_json_JsonArrayBuilder } from "./JsonArrayBuilder";
+import { Collection as java_util_Collection, CollectionInterface as java_util_CollectionInterface } from "./../../java/util/Collection";
 import { JsonWriter as jakarta_json_JsonWriter } from "./JsonWriter";
 import { JsonStructure as jakarta_json_JsonStructure, JsonStructureInterface as jakarta_json_JsonStructureInterface } from "./JsonStructure";
 /**
@@ -47,16 +47,6 @@ export declare class JsonClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -77,6 +67,16 @@ export declare class JsonClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.util.Map'
      * @return original return type: 'jakarta.json.JsonBuilderFactory'
@@ -152,16 +152,6 @@ export declare class JsonClass extends JavaClass {
      */
     hashCodeSync(): number;
     /**
-     * @param var0 original type: 'double'
-     * @return original return type: 'jakarta.json.JsonNumber'
-     */
-    static createValue(var0: java_lang_Double | number): Promise<jakarta_json_JsonNumber | null>;
-    /**
-     * @param var0 original type: 'double'
-     * @return original return type: 'jakarta.json.JsonNumber'
-     */
-    static createValueSync(var0: java_lang_Double | number): jakarta_json_JsonNumber | null;
-    /**
      * @param var0 original type: 'java.math.BigDecimal'
      * @return original return type: 'jakarta.json.JsonNumber'
      */
@@ -171,6 +161,16 @@ export declare class JsonClass extends JavaClass {
      * @return original return type: 'jakarta.json.JsonNumber'
      */
     static createValueSync(var0: java_math_BigDecimal | null): jakarta_json_JsonNumber | null;
+    /**
+     * @param var0 original type: 'double'
+     * @return original return type: 'jakarta.json.JsonNumber'
+     */
+    static createValue(var0: java_lang_Double | number): Promise<jakarta_json_JsonNumber | null>;
+    /**
+     * @param var0 original type: 'double'
+     * @return original return type: 'jakarta.json.JsonNumber'
+     */
+    static createValueSync(var0: java_lang_Double | number): jakarta_json_JsonNumber | null;
     /**
      * @param var0 original type: 'java.math.BigInteger'
      * @return original return type: 'jakarta.json.JsonNumber'
@@ -192,15 +192,15 @@ export declare class JsonClass extends JavaClass {
      */
     static createValueSync(var0: java_lang_Number | null): jakarta_json_JsonNumber | null;
     /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'jakarta.json.JsonNumber'
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'jakarta.json.JsonString'
      */
-    static createValue(var0: java_lang_Long | bigint | number): Promise<jakarta_json_JsonNumber | null>;
+    static createValue(var0: string | null): Promise<jakarta_json_JsonString | null>;
     /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'jakarta.json.JsonNumber'
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'jakarta.json.JsonString'
      */
-    static createValueSync(var0: java_lang_Long | bigint | number): jakarta_json_JsonNumber | null;
+    static createValueSync(var0: string | null): jakarta_json_JsonString | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'jakarta.json.JsonNumber'
@@ -212,15 +212,15 @@ export declare class JsonClass extends JavaClass {
      */
     static createValueSync(var0: java_lang_Integer | number): jakarta_json_JsonNumber | null;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'jakarta.json.JsonString'
+     * @param var0 original type: 'long'
+     * @return original return type: 'jakarta.json.JsonNumber'
      */
-    static createValue(var0: string | null): Promise<jakarta_json_JsonString | null>;
+    static createValue(var0: java_lang_Long | bigint | number): Promise<jakarta_json_JsonNumber | null>;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'jakarta.json.JsonString'
+     * @param var0 original type: 'long'
+     * @return original return type: 'jakarta.json.JsonNumber'
      */
-    static createValueSync(var0: string | null): jakarta_json_JsonString | null;
+    static createValueSync(var0: java_lang_Long | bigint | number): jakarta_json_JsonNumber | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
@@ -252,6 +252,16 @@ export declare class JsonClass extends JavaClass {
      */
     static createParserSync(var0: java_io_Reader | null): jakarta_json_stream_JsonParser | null;
     /**
+     * @param var0 original type: 'java.util.Map'
+     * @return original return type: 'jakarta.json.stream.JsonParserFactory'
+     */
+    static createParserFactory(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Promise<jakarta_json_stream_JsonParserFactory | null>;
+    /**
+     * @param var0 original type: 'java.util.Map'
+     * @return original return type: 'jakarta.json.stream.JsonParserFactory'
+     */
+    static createParserFactorySync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): jakarta_json_stream_JsonParserFactory | null;
+    /**
      * @param var0 original type: 'jakarta.json.JsonValue'
      * @param var1 original type: 'jakarta.json.JsonValue'
      * @return original return type: 'jakarta.json.JsonMergePatch'
@@ -264,24 +274,6 @@ export declare class JsonClass extends JavaClass {
      */
     static createMergeDiffSync(var0: jakarta_json_JsonValue | JavaInterfaceProxy<jakarta_json_JsonValueInterface> | null, var1: jakarta_json_JsonValue | JavaInterfaceProxy<jakarta_json_JsonValueInterface> | null): jakarta_json_JsonMergePatch | null;
     /**
-     * @param var0 original type: 'java.util.Map'
-     * @return original return type: 'jakarta.json.stream.JsonParserFactory'
-     */
-    static createParserFactory(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): Promise<jakarta_json_stream_JsonParserFactory | null>;
-    /**
-     * @param var0 original type: 'java.util.Map'
-     * @return original return type: 'jakarta.json.stream.JsonParserFactory'
-     */
-    static createParserFactorySync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): jakarta_json_stream_JsonParserFactory | null;
-    /**
-     * @return original return type: 'jakarta.json.JsonPatchBuilder'
-     */
-    static createPatchBuilder(): Promise<jakarta_json_JsonPatchBuilder | null>;
-    /**
-     * @return original return type: 'jakarta.json.JsonPatchBuilder'
-     */
-    static createPatchBuilderSync(): jakarta_json_JsonPatchBuilder | null;
-    /**
      * @param var0 original type: 'jakarta.json.JsonArray'
      * @return original return type: 'jakarta.json.JsonPatchBuilder'
      */
@@ -292,15 +284,13 @@ export declare class JsonClass extends JavaClass {
      */
     static createPatchBuilderSync(var0: jakarta_json_JsonArray | JavaInterfaceProxy<jakarta_json_JsonArrayInterface> | null): jakarta_json_JsonPatchBuilder | null;
     /**
-     * @param var0 original type: 'java.io.Reader'
-     * @return original return type: 'jakarta.json.JsonReader'
+     * @return original return type: 'jakarta.json.JsonPatchBuilder'
      */
-    static createReader(var0: java_io_Reader | null): Promise<jakarta_json_JsonReader | null>;
+    static createPatchBuilder(): Promise<jakarta_json_JsonPatchBuilder | null>;
     /**
-     * @param var0 original type: 'java.io.Reader'
-     * @return original return type: 'jakarta.json.JsonReader'
+     * @return original return type: 'jakarta.json.JsonPatchBuilder'
      */
-    static createReaderSync(var0: java_io_Reader | null): jakarta_json_JsonReader | null;
+    static createPatchBuilderSync(): jakarta_json_JsonPatchBuilder | null;
     /**
      * @param var0 original type: 'java.io.InputStream'
      * @return original return type: 'jakarta.json.JsonReader'
@@ -311,6 +301,16 @@ export declare class JsonClass extends JavaClass {
      * @return original return type: 'jakarta.json.JsonReader'
      */
     static createReaderSync(var0: java_io_InputStream | null): jakarta_json_JsonReader | null;
+    /**
+     * @param var0 original type: 'java.io.Reader'
+     * @return original return type: 'jakarta.json.JsonReader'
+     */
+    static createReader(var0: java_io_Reader | null): Promise<jakarta_json_JsonReader | null>;
+    /**
+     * @param var0 original type: 'java.io.Reader'
+     * @return original return type: 'jakarta.json.JsonReader'
+     */
+    static createReaderSync(var0: java_io_Reader | null): jakarta_json_JsonReader | null;
     /**
      * @param var0 original type: 'jakarta.json.JsonValue'
      * @return original return type: 'jakarta.json.JsonMergePatch'
@@ -332,16 +332,6 @@ export declare class JsonClass extends JavaClass {
      */
     static createPointerSync(var0: string | null): jakarta_json_JsonPointer | null;
     /**
-     * @param var0 original type: 'jakarta.json.JsonObject'
-     * @return original return type: 'jakarta.json.JsonObjectBuilder'
-     */
-    static createObjectBuilder(var0: jakarta_json_JsonObject | JavaInterfaceProxy<jakarta_json_JsonObjectInterface> | null): Promise<jakarta_json_JsonObjectBuilder | null>;
-    /**
-     * @param var0 original type: 'jakarta.json.JsonObject'
-     * @return original return type: 'jakarta.json.JsonObjectBuilder'
-     */
-    static createObjectBuilderSync(var0: jakarta_json_JsonObject | JavaInterfaceProxy<jakarta_json_JsonObjectInterface> | null): jakarta_json_JsonObjectBuilder | null;
-    /**
      * @param var0 original type: 'java.util.Map'
      * @return original return type: 'jakarta.json.JsonObjectBuilder'
      */
@@ -352,6 +342,16 @@ export declare class JsonClass extends JavaClass {
      */
     static createObjectBuilderSync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null): jakarta_json_JsonObjectBuilder | null;
     /**
+     * @param var0 original type: 'jakarta.json.JsonObject'
+     * @return original return type: 'jakarta.json.JsonObjectBuilder'
+     */
+    static createObjectBuilder(var0: jakarta_json_JsonObject | JavaInterfaceProxy<jakarta_json_JsonObjectInterface> | null): Promise<jakarta_json_JsonObjectBuilder | null>;
+    /**
+     * @param var0 original type: 'jakarta.json.JsonObject'
+     * @return original return type: 'jakarta.json.JsonObjectBuilder'
+     */
+    static createObjectBuilderSync(var0: jakarta_json_JsonObject | JavaInterfaceProxy<jakarta_json_JsonObjectInterface> | null): jakarta_json_JsonObjectBuilder | null;
+    /**
      * @return original return type: 'jakarta.json.JsonObjectBuilder'
      */
     static createObjectBuilder(): Promise<jakarta_json_JsonObjectBuilder | null>;
@@ -359,34 +359,6 @@ export declare class JsonClass extends JavaClass {
      * @return original return type: 'jakarta.json.JsonObjectBuilder'
      */
     static createObjectBuilderSync(): jakarta_json_JsonObjectBuilder | null;
-    /**
-     * @param var0 original type: 'jakarta.json.JsonArray'
-     * @return original return type: 'jakarta.json.JsonArrayBuilder'
-     */
-    static createArrayBuilder(var0: jakarta_json_JsonArray | JavaInterfaceProxy<jakarta_json_JsonArrayInterface> | null): Promise<jakarta_json_JsonArrayBuilder | null>;
-    /**
-     * @param var0 original type: 'jakarta.json.JsonArray'
-     * @return original return type: 'jakarta.json.JsonArrayBuilder'
-     */
-    static createArrayBuilderSync(var0: jakarta_json_JsonArray | JavaInterfaceProxy<jakarta_json_JsonArrayInterface> | null): jakarta_json_JsonArrayBuilder | null;
-    /**
-     * @return original return type: 'jakarta.json.JsonArrayBuilder'
-     */
-    static createArrayBuilder(): Promise<jakarta_json_JsonArrayBuilder | null>;
-    /**
-     * @return original return type: 'jakarta.json.JsonArrayBuilder'
-     */
-    static createArrayBuilderSync(): jakarta_json_JsonArrayBuilder | null;
-    /**
-     * @param var0 original type: 'java.util.Collection'
-     * @return original return type: 'jakarta.json.JsonArrayBuilder'
-     */
-    static createArrayBuilder(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null): Promise<jakarta_json_JsonArrayBuilder | null>;
-    /**
-     * @param var0 original type: 'java.util.Collection'
-     * @return original return type: 'jakarta.json.JsonArrayBuilder'
-     */
-    static createArrayBuilderSync(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null): jakarta_json_JsonArrayBuilder | null;
     /**
      * @param var0 original type: 'java.io.OutputStream'
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
@@ -408,15 +380,33 @@ export declare class JsonClass extends JavaClass {
      */
     static createGeneratorSync(var0: java_io_Writer | null): jakarta_json_stream_JsonGenerator | null;
     /**
-     * @param var0 original type: 'java.io.Writer'
-     * @return original return type: 'jakarta.json.JsonWriter'
+     * @param var0 original type: 'java.util.Collection'
+     * @return original return type: 'jakarta.json.JsonArrayBuilder'
      */
-    static createWriter(var0: java_io_Writer | null): Promise<jakarta_json_JsonWriter | null>;
+    static createArrayBuilder(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null): Promise<jakarta_json_JsonArrayBuilder | null>;
     /**
-     * @param var0 original type: 'java.io.Writer'
-     * @return original return type: 'jakarta.json.JsonWriter'
+     * @param var0 original type: 'java.util.Collection'
+     * @return original return type: 'jakarta.json.JsonArrayBuilder'
      */
-    static createWriterSync(var0: java_io_Writer | null): jakarta_json_JsonWriter | null;
+    static createArrayBuilderSync(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null): jakarta_json_JsonArrayBuilder | null;
+    /**
+     * @param var0 original type: 'jakarta.json.JsonArray'
+     * @return original return type: 'jakarta.json.JsonArrayBuilder'
+     */
+    static createArrayBuilder(var0: jakarta_json_JsonArray | JavaInterfaceProxy<jakarta_json_JsonArrayInterface> | null): Promise<jakarta_json_JsonArrayBuilder | null>;
+    /**
+     * @param var0 original type: 'jakarta.json.JsonArray'
+     * @return original return type: 'jakarta.json.JsonArrayBuilder'
+     */
+    static createArrayBuilderSync(var0: jakarta_json_JsonArray | JavaInterfaceProxy<jakarta_json_JsonArrayInterface> | null): jakarta_json_JsonArrayBuilder | null;
+    /**
+     * @return original return type: 'jakarta.json.JsonArrayBuilder'
+     */
+    static createArrayBuilder(): Promise<jakarta_json_JsonArrayBuilder | null>;
+    /**
+     * @return original return type: 'jakarta.json.JsonArrayBuilder'
+     */
+    static createArrayBuilderSync(): jakarta_json_JsonArrayBuilder | null;
     /**
      * @param var0 original type: 'java.io.OutputStream'
      * @return original return type: 'jakarta.json.JsonWriter'
@@ -427,6 +417,16 @@ export declare class JsonClass extends JavaClass {
      * @return original return type: 'jakarta.json.JsonWriter'
      */
     static createWriterSync(var0: java_io_OutputStream | null): jakarta_json_JsonWriter | null;
+    /**
+     * @param var0 original type: 'java.io.Writer'
+     * @return original return type: 'jakarta.json.JsonWriter'
+     */
+    static createWriter(var0: java_io_Writer | null): Promise<jakarta_json_JsonWriter | null>;
+    /**
+     * @param var0 original type: 'java.io.Writer'
+     * @return original return type: 'jakarta.json.JsonWriter'
+     */
+    static createWriterSync(var0: java_io_Writer | null): jakarta_json_JsonWriter | null;
     /**
      * @param var0 original type: 'jakarta.json.JsonStructure'
      * @param var1 original type: 'jakarta.json.JsonStructure'

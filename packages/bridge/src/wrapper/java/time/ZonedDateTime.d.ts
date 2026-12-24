@@ -14,8 +14,8 @@ import { TemporalQuery as java_time_temporal_TemporalQuery, TemporalQueryInterfa
 import { TemporalUnit as java_time_temporal_TemporalUnit, TemporalUnitInterface as java_time_temporal_TemporalUnitInterface } from "./temporal/TemporalUnit";
 import { DateTimeFormatter as java_time_format_DateTimeFormatter } from "./format/DateTimeFormatter";
 import { TemporalField as java_time_temporal_TemporalField, TemporalFieldInterface as java_time_temporal_TemporalFieldInterface } from "./temporal/TemporalField";
-import { TemporalAmount as java_time_temporal_TemporalAmount, TemporalAmountInterface as java_time_temporal_TemporalAmountInterface } from "./temporal/TemporalAmount";
 import { Temporal as java_time_temporal_Temporal, TemporalInterface as java_time_temporal_TemporalInterface } from "./temporal/Temporal";
+import { TemporalAmount as java_time_temporal_TemporalAmount, TemporalAmountInterface as java_time_temporal_TemporalAmountInterface } from "./temporal/TemporalAmount";
 import { ChronoLocalDateTime as java_time_chrono_ChronoLocalDateTime } from "./chrono/ChronoLocalDateTime";
 import { OffsetDateTime as java_time_OffsetDateTime } from "./OffsetDateTime";
 import { Instant as java_time_Instant } from "./Instant";
@@ -111,6 +111,20 @@ export declare class ZonedDateTimeClass extends JavaClass {
      */
     getDayOfWeekSync(): java_time_DayOfWeek | null;
     /**
+     * @param var0 original type: 'java.time.LocalDateTime'
+     * @param var1 original type: 'java.time.ZoneOffset'
+     * @param var2 original type: 'java.time.ZoneId'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    static ofStrict(var0: java_time_LocalDateTime | null, var1: java_time_ZoneOffset | null, var2: java_time_ZoneId | null): Promise<ZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.LocalDateTime'
+     * @param var1 original type: 'java.time.ZoneOffset'
+     * @param var2 original type: 'java.time.ZoneId'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    static ofStrictSync(var0: java_time_LocalDateTime | null, var1: java_time_ZoneOffset | null, var2: java_time_ZoneId | null): ZonedDateTime | null;
+    /**
      * @return original return type: 'int'
      */
     getMinute(): Promise<number>;
@@ -128,20 +142,6 @@ export declare class ZonedDateTimeClass extends JavaClass {
      * @return original return type: 'java.time.ZonedDateTime'
      */
     plusSecondsSync(var0: java_lang_Long | bigint | number): ZonedDateTime | null;
-    /**
-     * @param var0 original type: 'java.time.LocalDateTime'
-     * @param var1 original type: 'java.time.ZoneOffset'
-     * @param var2 original type: 'java.time.ZoneId'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    static ofStrict(var0: java_time_LocalDateTime | null, var1: java_time_ZoneOffset | null, var2: java_time_ZoneId | null): Promise<ZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.LocalDateTime'
-     * @param var1 original type: 'java.time.ZoneOffset'
-     * @param var2 original type: 'java.time.ZoneId'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    static ofStrictSync(var0: java_time_LocalDateTime | null, var1: java_time_ZoneOffset | null, var2: java_time_ZoneId | null): ZonedDateTime | null;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalAccessor'
      * @return original return type: 'java.time.ZonedDateTime'
@@ -277,48 +277,6 @@ export declare class ZonedDateTimeClass extends JavaClass {
      */
     isSupportedSync(var0: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): boolean;
     /**
-     * @param var0 original type: 'java.time.temporal.TemporalAmount'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    plus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAmount'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    plusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAmount'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    plus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<ZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAmount'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    plusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): ZonedDateTime | null;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAmount'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    plus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<java_time_temporal_Temporal | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAmount'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    plusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): java_time_temporal_Temporal | null;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.time.temporal.TemporalUnit'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    plus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<java_time_temporal_Temporal | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.time.temporal.TemporalUnit'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    plusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_temporal_Temporal | null;
-    /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.time.temporal.TemporalUnit'
      * @return original return type: 'java.time.ZonedDateTime'
@@ -343,6 +301,48 @@ export declare class ZonedDateTimeClass extends JavaClass {
      */
     plusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
     /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.time.temporal.TemporalUnit'
+     * @return original return type: 'java.time.temporal.Temporal'
+     */
+    plus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<java_time_temporal_Temporal | null>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.time.temporal.TemporalUnit'
+     * @return original return type: 'java.time.temporal.Temporal'
+     */
+    plusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_temporal_Temporal | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAmount'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    plus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<ZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAmount'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    plusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): ZonedDateTime | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAmount'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    plus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAmount'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    plusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAmount'
+     * @return original return type: 'java.time.temporal.Temporal'
+     */
+    plus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<java_time_temporal_Temporal | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAmount'
+     * @return original return type: 'java.time.temporal.Temporal'
+     */
+    plusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): java_time_temporal_Temporal | null;
+    /**
      * @return original return type: 'int'
      */
     getYear(): Promise<number>;
@@ -359,14 +359,6 @@ export declare class ZonedDateTimeClass extends JavaClass {
      */
     toEpochSecondSync(): number;
     /**
-     * @return original return type: 'java.time.chrono.ChronoLocalDateTime'
-     */
-    toLocalDateTime(): Promise<java_time_chrono_ChronoLocalDateTime | null>;
-    /**
-     * @return original return type: 'java.time.chrono.ChronoLocalDateTime'
-     */
-    toLocalDateTimeSync(): java_time_chrono_ChronoLocalDateTime | null;
-    /**
      * @return original return type: 'java.time.LocalDateTime'
      */
     toLocalDateTime(): Promise<java_time_LocalDateTime | null>;
@@ -374,6 +366,14 @@ export declare class ZonedDateTimeClass extends JavaClass {
      * @return original return type: 'java.time.LocalDateTime'
      */
     toLocalDateTimeSync(): java_time_LocalDateTime | null;
+    /**
+     * @return original return type: 'java.time.chrono.ChronoLocalDateTime'
+     */
+    toLocalDateTime(): Promise<java_time_chrono_ChronoLocalDateTime | null>;
+    /**
+     * @return original return type: 'java.time.chrono.ChronoLocalDateTime'
+     */
+    toLocalDateTimeSync(): java_time_chrono_ChronoLocalDateTime | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.time.ZonedDateTime'
@@ -413,6 +413,18 @@ export declare class ZonedDateTimeClass extends JavaClass {
      */
     toOffsetDateTimeSync(): java_time_OffsetDateTime | null;
     /**
+     * @param var0 original type: 'java.time.Instant'
+     * @param var1 original type: 'java.time.ZoneId'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    static ofInstant(var0: java_time_Instant | null, var1: java_time_ZoneId | null): Promise<ZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.Instant'
+     * @param var1 original type: 'java.time.ZoneId'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    static ofInstantSync(var0: java_time_Instant | null, var1: java_time_ZoneId | null): ZonedDateTime | null;
+    /**
      * @param var0 original type: 'java.time.LocalDateTime'
      * @param var1 original type: 'java.time.ZoneOffset'
      * @param var2 original type: 'java.time.ZoneId'
@@ -427,29 +439,17 @@ export declare class ZonedDateTimeClass extends JavaClass {
      */
     static ofInstantSync(var0: java_time_LocalDateTime | null, var1: java_time_ZoneOffset | null, var2: java_time_ZoneId | null): ZonedDateTime | null;
     /**
-     * @param var0 original type: 'java.time.Instant'
-     * @param var1 original type: 'java.time.ZoneId'
-     * @return original return type: 'java.time.ZonedDateTime'
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'java.time.temporal.TemporalUnit'
+     * @return original return type: 'java.time.temporal.Temporal'
      */
-    static ofInstant(var0: java_time_Instant | null, var1: java_time_ZoneId | null): Promise<ZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.Instant'
-     * @param var1 original type: 'java.time.ZoneId'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    static ofInstantSync(var0: java_time_Instant | null, var1: java_time_ZoneId | null): ZonedDateTime | null;
+    minus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<java_time_temporal_Temporal | null>;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.time.temporal.TemporalUnit'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     * @return original return type: 'java.time.temporal.Temporal'
      */
-    minus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'java.time.temporal.TemporalUnit'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    minusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
+    minusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_temporal_Temporal | null;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.time.temporal.TemporalUnit'
@@ -465,15 +465,25 @@ export declare class ZonedDateTimeClass extends JavaClass {
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.time.temporal.TemporalUnit'
-     * @return original return type: 'java.time.temporal.Temporal'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
      */
-    minus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<java_time_temporal_Temporal | null>;
+    minus(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.time.temporal.TemporalUnit'
-     * @return original return type: 'java.time.temporal.Temporal'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
      */
-    minusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_temporal_Temporal | null;
+    minusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAmount'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    minus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<ZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAmount'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    minusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): ZonedDateTime | null;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalAmount'
      * @return original return type: 'java.time.temporal.Temporal'
@@ -494,26 +504,6 @@ export declare class ZonedDateTimeClass extends JavaClass {
      * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
      */
     minusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAmount'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    minus(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): Promise<ZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAmount'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    minusSync(var0: java_time_temporal_TemporalAmount | JavaInterfaceProxy<java_time_temporal_TemporalAmountInterface> | null): ZonedDateTime | null;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -536,14 +526,14 @@ export declare class ZonedDateTimeClass extends JavaClass {
     waitSync(): void;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'java.time.ZonedDateTime'
+     * @return original return type: 'void'
      */
-    minusHours(var0: java_lang_Long | bigint | number): Promise<ZonedDateTime | null>;
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'java.time.ZonedDateTime'
+     * @return original return type: 'void'
      */
-    minusHoursSync(var0: java_lang_Long | bigint | number): ZonedDateTime | null;
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.time.ZonedDateTime'
      */
@@ -552,6 +542,16 @@ export declare class ZonedDateTimeClass extends JavaClass {
      * @return original return type: 'java.time.ZonedDateTime'
      */
     withFixedOffsetZoneSync(): ZonedDateTime | null;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    minusHours(var0: java_lang_Long | bigint | number): Promise<ZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    minusHoursSync(var0: java_lang_Long | bigint | number): ZonedDateTime | null;
     /**
      * @return original return type: 'java.time.ZoneOffset'
      */
@@ -661,30 +661,6 @@ export declare class ZonedDateTimeClass extends JavaClass {
      */
     getSync(var0: java_time_temporal_TemporalField | JavaInterfaceProxy<java_time_temporal_TemporalFieldInterface> | null): number;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
-     * @param var6 original type: 'int'
-     * @param var7 original type: 'java.time.ZoneId'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    static of(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_time_ZoneId | null): Promise<ZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
-     * @param var6 original type: 'int'
-     * @param var7 original type: 'java.time.ZoneId'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    static ofSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_time_ZoneId | null): ZonedDateTime | null;
-    /**
      * @param var0 original type: 'java.time.LocalDate'
      * @param var1 original type: 'java.time.LocalTime'
      * @param var2 original type: 'java.time.ZoneId'
@@ -710,6 +686,30 @@ export declare class ZonedDateTimeClass extends JavaClass {
      * @return original return type: 'java.time.ZonedDateTime'
      */
     static ofSync(var0: java_time_LocalDateTime | null, var1: java_time_ZoneId | null): ZonedDateTime | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
+     * @param var6 original type: 'int'
+     * @param var7 original type: 'java.time.ZoneId'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    static of(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_time_ZoneId | null): Promise<ZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
+     * @param var6 original type: 'int'
+     * @param var7 original type: 'java.time.ZoneId'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    static ofSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_time_ZoneId | null): ZonedDateTime | null;
     /**
      * @return original return type: 'java.time.ZonedDateTime'
      */
@@ -838,16 +838,6 @@ export declare class ZonedDateTimeClass extends JavaClass {
     minusYearsSync(var0: java_lang_Long | bigint | number): ZonedDateTime | null;
     /**
      * @param var0 original type: 'java.time.ZoneId'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    withZoneSameInstant(var0: java_time_ZoneId | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.ZoneId'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    withZoneSameInstantSync(var0: java_time_ZoneId | null): java_time_chrono_ChronoZonedDateTime | null;
-    /**
-     * @param var0 original type: 'java.time.ZoneId'
      * @return original return type: 'java.time.ZonedDateTime'
      */
     withZoneSameInstant(var0: java_time_ZoneId | null): Promise<ZonedDateTime | null>;
@@ -856,6 +846,16 @@ export declare class ZonedDateTimeClass extends JavaClass {
      * @return original return type: 'java.time.ZonedDateTime'
      */
     withZoneSameInstantSync(var0: java_time_ZoneId | null): ZonedDateTime | null;
+    /**
+     * @param var0 original type: 'java.time.ZoneId'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    withZoneSameInstant(var0: java_time_ZoneId | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.ZoneId'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    withZoneSameInstantSync(var0: java_time_ZoneId | null): java_time_chrono_ChronoZonedDateTime | null;
     /**
      * @param var0 original type: 'long'
      * @return original return type: 'java.time.ZonedDateTime'
@@ -878,6 +878,16 @@ export declare class ZonedDateTimeClass extends JavaClass {
     withDayOfYearSync(var0: java_lang_Integer | number): ZonedDateTime | null;
     /**
      * @param var0 original type: 'java.lang.CharSequence'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    static parse(var0: java_lang_CharSequence | JavaInterfaceProxy<java_lang_CharSequenceInterface> | null): Promise<ZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.lang.CharSequence'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    static parseSync(var0: java_lang_CharSequence | JavaInterfaceProxy<java_lang_CharSequenceInterface> | null): ZonedDateTime | null;
+    /**
+     * @param var0 original type: 'java.lang.CharSequence'
      * @param var1 original type: 'java.time.format.DateTimeFormatter'
      * @return original return type: 'java.time.ZonedDateTime'
      */
@@ -888,16 +898,6 @@ export declare class ZonedDateTimeClass extends JavaClass {
      * @return original return type: 'java.time.ZonedDateTime'
      */
     static parseSync(var0: java_lang_CharSequence | JavaInterfaceProxy<java_lang_CharSequenceInterface> | null, var1: java_time_format_DateTimeFormatter | null): ZonedDateTime | null;
-    /**
-     * @param var0 original type: 'java.lang.CharSequence'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    static parse(var0: java_lang_CharSequence | JavaInterfaceProxy<java_lang_CharSequenceInterface> | null): Promise<ZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.lang.CharSequence'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    static parseSync(var0: java_lang_CharSequence | JavaInterfaceProxy<java_lang_CharSequenceInterface> | null): ZonedDateTime | null;
     /**
      * @return original return type: 'java.time.Instant'
      */
@@ -947,6 +947,36 @@ export declare class ZonedDateTimeClass extends JavaClass {
      */
     withNanoSync(var0: java_lang_Integer | number): ZonedDateTime | null;
     /**
+     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
+     * @return original return type: 'java.time.temporal.Temporal'
+     */
+    with(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): Promise<java_time_temporal_Temporal | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
+     * @return original return type: 'java.time.temporal.Temporal'
+     */
+    withSync(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): java_time_temporal_Temporal | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    with(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    withSync(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    with(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): Promise<ZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    withSync(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): ZonedDateTime | null;
+    /**
      * @param var0 original type: 'java.time.temporal.TemporalField'
      * @param var1 original type: 'long'
      * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
@@ -983,36 +1013,6 @@ export declare class ZonedDateTimeClass extends JavaClass {
      */
     withSync(var0: java_time_temporal_TemporalField | JavaInterfaceProxy<java_time_temporal_TemporalFieldInterface> | null, var1: java_lang_Long | bigint | number): ZonedDateTime | null;
     /**
-     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    with(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    withSync(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    with(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): Promise<java_time_temporal_Temporal | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
-     * @return original return type: 'java.time.temporal.Temporal'
-     */
-    withSync(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): java_time_temporal_Temporal | null;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    with(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): Promise<ZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAdjuster'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    withSync(var0: java_time_temporal_TemporalAdjuster | JavaInterfaceProxy<java_time_temporal_TemporalAdjusterInterface> | null): ZonedDateTime | null;
-    /**
      * @param var0 original type: 'long'
      * @return original return type: 'java.time.ZonedDateTime'
      */
@@ -1023,14 +1023,6 @@ export declare class ZonedDateTimeClass extends JavaClass {
      */
     minusMonthsSync(var0: java_lang_Long | bigint | number): ZonedDateTime | null;
     /**
-     * @return original return type: 'java.time.LocalDate'
-     */
-    toLocalDate(): Promise<java_time_LocalDate | null>;
-    /**
-     * @return original return type: 'java.time.LocalDate'
-     */
-    toLocalDateSync(): java_time_LocalDate | null;
-    /**
      * @return original return type: 'java.time.chrono.ChronoLocalDate'
      */
     toLocalDate(): Promise<java_time_chrono_ChronoLocalDate | null>;
@@ -1038,6 +1030,14 @@ export declare class ZonedDateTimeClass extends JavaClass {
      * @return original return type: 'java.time.chrono.ChronoLocalDate'
      */
     toLocalDateSync(): java_time_chrono_ChronoLocalDate | null;
+    /**
+     * @return original return type: 'java.time.LocalDate'
+     */
+    toLocalDate(): Promise<java_time_LocalDate | null>;
+    /**
+     * @return original return type: 'java.time.LocalDate'
+     */
+    toLocalDateSync(): java_time_LocalDate | null;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'

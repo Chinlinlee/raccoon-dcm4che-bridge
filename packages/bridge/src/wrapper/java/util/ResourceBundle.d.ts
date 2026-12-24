@@ -4,9 +4,9 @@ import { Long as java_lang_Long } from "./../lang/Long";
 import { Integer as java_lang_Integer } from "./../lang/Integer";
 import { Enumeration as java_util_Enumeration } from "./Enumeration";
 import { ClassLoader as java_lang_ClassLoader } from "./../lang/ClassLoader";
+import { Module as java_lang_Module } from "./../lang/Module";
 import { Locale as java_util_Locale } from "./Locale";
 import { ResourceBundle$Control as java_util_ResourceBundle$Control } from "./ResourceBundle$Control";
-import { Module as java_lang_Module } from "./../lang/Module";
 import { Set as java_util_Set } from "./Set";
 /**
  * This class just defines types, you should import {@link ResourceBundle} instead of this.
@@ -34,16 +34,6 @@ export declare class ResourceBundleClass extends JavaClass {
     getObjectSync(var0: string | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -62,6 +52,16 @@ export declare class ResourceBundleClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'boolean'
@@ -126,6 +126,18 @@ export declare class ResourceBundleClass extends JavaClass {
     static clearCacheSync(var0: java_lang_ClassLoader | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Module'
+     * @return original return type: 'java.util.ResourceBundle'
+     */
+    static getBundle(var0: string | null, var1: java_lang_Module | null): Promise<ResourceBundle | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Module'
+     * @return original return type: 'java.util.ResourceBundle'
+     */
+    static getBundleSync(var0: string | null, var1: java_lang_Module | null): ResourceBundle | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.util.Locale'
      * @return original return type: 'java.util.ResourceBundle'
      */
@@ -162,20 +174,6 @@ export declare class ResourceBundleClass extends JavaClass {
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.util.Locale'
      * @param var2 original type: 'java.lang.ClassLoader'
-     * @return original return type: 'java.util.ResourceBundle'
-     */
-    static getBundle(var0: string | null, var1: java_util_Locale | null, var2: java_lang_ClassLoader | null): Promise<ResourceBundle | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.Locale'
-     * @param var2 original type: 'java.lang.ClassLoader'
-     * @return original return type: 'java.util.ResourceBundle'
-     */
-    static getBundleSync(var0: string | null, var1: java_util_Locale | null, var2: java_lang_ClassLoader | null): ResourceBundle | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.Locale'
-     * @param var2 original type: 'java.lang.ClassLoader'
      * @param var3 original type: 'java.util.ResourceBundle$Control'
      * @return original return type: 'java.util.ResourceBundle'
      */
@@ -205,6 +203,20 @@ export declare class ResourceBundleClass extends JavaClass {
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.util.Locale'
+     * @param var2 original type: 'java.lang.ClassLoader'
+     * @return original return type: 'java.util.ResourceBundle'
+     */
+    static getBundle(var0: string | null, var1: java_util_Locale | null, var2: java_lang_ClassLoader | null): Promise<ResourceBundle | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.util.Locale'
+     * @param var2 original type: 'java.lang.ClassLoader'
+     * @return original return type: 'java.util.ResourceBundle'
+     */
+    static getBundleSync(var0: string | null, var1: java_util_Locale | null, var2: java_lang_ClassLoader | null): ResourceBundle | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.util.Locale'
      * @param var2 original type: 'java.lang.Module'
      * @return original return type: 'java.util.ResourceBundle'
      */
@@ -216,18 +228,6 @@ export declare class ResourceBundleClass extends JavaClass {
      * @return original return type: 'java.util.ResourceBundle'
      */
     static getBundleSync(var0: string | null, var1: java_util_Locale | null, var2: java_lang_Module | null): ResourceBundle | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Module'
-     * @return original return type: 'java.util.ResourceBundle'
-     */
-    static getBundle(var0: string | null, var1: java_lang_Module | null): Promise<ResourceBundle | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Module'
-     * @return original return type: 'java.util.ResourceBundle'
-     */
-    static getBundleSync(var0: string | null, var1: java_lang_Module | null): ResourceBundle | null;
     /**
      * @return original return type: 'void'
      */

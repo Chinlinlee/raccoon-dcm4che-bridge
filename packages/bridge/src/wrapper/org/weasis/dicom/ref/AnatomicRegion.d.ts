@@ -23,16 +23,6 @@ export declare class AnatomicRegionClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -51,6 +41,16 @@ export declare class AnatomicRegionClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @return original return type: 'org.weasis.dicom.ref.AnatomicRegion'
@@ -130,6 +130,16 @@ export declare class AnatomicRegionClass extends JavaClass {
      */
     getModifiersSync(): java_util_Set | null;
     /**
+     * @param var0 original type: 'org.weasis.dicom.ref.AnatomicModifier'
+     * @return original return type: 'void'
+     */
+    removeModifier(var0: org_weasis_dicom_ref_AnatomicModifier | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.weasis.dicom.ref.AnatomicModifier'
+     * @return original return type: 'void'
+     */
+    removeModifierSync(var0: org_weasis_dicom_ref_AnatomicModifier | null): void;
+    /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'org.weasis.dicom.ref.AnatomicRegion'
      * @return original return type: 'void'
@@ -141,25 +151,6 @@ export declare class AnatomicRegionClass extends JavaClass {
      * @return original return type: 'void'
      */
     static writeSync(var0: org_dcm4che3_data_Attributes | null, var1: AnatomicRegionClass | null): void;
-    /**
-     * @param var0 original type: 'org.weasis.dicom.ref.AnatomicModifier'
-     * @return original return type: 'void'
-     */
-    removeModifier(var0: org_weasis_dicom_ref_AnatomicModifier | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.weasis.dicom.ref.AnatomicModifier'
-     * @return original return type: 'void'
-     */
-    removeModifierSync(var0: org_weasis_dicom_ref_AnatomicModifier | null): void;
-    /**
-     * @param var0 original type: 'org.weasis.dicom.ref.AnatomicItem'
-     */
-    constructor(var0: org_weasis_dicom_ref_AnatomicItem | JavaInterfaceProxy<org_weasis_dicom_ref_AnatomicItemInterface> | null);
-    /**
-     * @param var0 original type: 'org.weasis.dicom.ref.AnatomicItem'
-     * @return original return type: 'org.weasis.dicom.ref.AnatomicRegion'
-     */
-    static newInstanceAsync(var0: org_weasis_dicom_ref_AnatomicItem | JavaInterfaceProxy<org_weasis_dicom_ref_AnatomicItemInterface> | null): Promise<AnatomicRegion>;
     /**
      * @param var0 original type: 'org.weasis.dicom.ref.AnatomicBuilder$CategoryBuilder'
      * @param var1 original type: 'org.weasis.dicom.ref.AnatomicItem'
@@ -173,6 +164,15 @@ export declare class AnatomicRegionClass extends JavaClass {
      * @return original return type: 'org.weasis.dicom.ref.AnatomicRegion'
      */
     static newInstanceAsync(var0: org_weasis_dicom_ref_AnatomicBuilder$CategoryBuilder | JavaInterfaceProxy<org_weasis_dicom_ref_AnatomicBuilder$CategoryBuilderInterface> | null, var1: org_weasis_dicom_ref_AnatomicItem | JavaInterfaceProxy<org_weasis_dicom_ref_AnatomicItemInterface> | null, var2: java_util_Set | JavaInterfaceProxy<java_util_SetInterface> | null): Promise<AnatomicRegion>;
+    /**
+     * @param var0 original type: 'org.weasis.dicom.ref.AnatomicItem'
+     */
+    constructor(var0: org_weasis_dicom_ref_AnatomicItem | JavaInterfaceProxy<org_weasis_dicom_ref_AnatomicItemInterface> | null);
+    /**
+     * @param var0 original type: 'org.weasis.dicom.ref.AnatomicItem'
+     * @return original return type: 'org.weasis.dicom.ref.AnatomicRegion'
+     */
+    static newInstanceAsync(var0: org_weasis_dicom_ref_AnatomicItem | JavaInterfaceProxy<org_weasis_dicom_ref_AnatomicItemInterface> | null): Promise<AnatomicRegion>;
 }
 declare const AnatomicRegion_base: typeof AnatomicRegionClass;
 /**

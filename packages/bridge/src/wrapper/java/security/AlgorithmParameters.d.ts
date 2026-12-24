@@ -12,16 +12,6 @@ import { Provider as java_security_Provider } from "./Provider";
 export declare class AlgorithmParametersClass extends JavaClass {
     /**
      * @param var0 original type: 'byte[]'
-     * @return original return type: 'void'
-     */
-    init(var0: Buffer | null): Promise<void>;
-    /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'void'
-     */
-    initSync(var0: Buffer | null): void;
-    /**
-     * @param var0 original type: 'byte[]'
      * @param var1 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -43,6 +33,16 @@ export declare class AlgorithmParametersClass extends JavaClass {
      */
     initSync(var0: java_security_spec_AlgorithmParameterSpec | JavaInterfaceProxy<java_security_spec_AlgorithmParameterSpecInterface> | null): void;
     /**
+     * @param var0 original type: 'byte[]'
+     * @return original return type: 'void'
+     */
+    init(var0: Buffer | null): Promise<void>;
+    /**
+     * @param var0 original type: 'byte[]'
+     * @return original return type: 'void'
+     */
+    initSync(var0: Buffer | null): void;
+    /**
      * @return original return type: 'java.lang.Class'
      */
     getClass(): Promise<java_lang_Class>;
@@ -50,16 +50,6 @@ export declare class AlgorithmParametersClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -81,13 +71,15 @@ export declare class AlgorithmParametersClass extends JavaClass {
      */
     waitSync(): void;
     /**
-     * @return original return type: 'byte[]'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    getEncoded(): Promise<Buffer | null>;
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
     /**
-     * @return original return type: 'byte[]'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    getEncodedSync(): Buffer | null;
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'byte[]'
@@ -98,6 +90,14 @@ export declare class AlgorithmParametersClass extends JavaClass {
      * @return original return type: 'byte[]'
      */
     getEncodedSync(var0: string | null): Buffer | null;
+    /**
+     * @return original return type: 'byte[]'
+     */
+    getEncoded(): Promise<Buffer | null>;
+    /**
+     * @return original return type: 'byte[]'
+     */
+    getEncodedSync(): Buffer | null;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -160,6 +160,16 @@ export declare class AlgorithmParametersClass extends JavaClass {
     getProviderSync(): java_security_Provider | null;
     /**
      * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.security.AlgorithmParameters'
+     */
+    static getInstance(var0: string | null): Promise<AlgorithmParameters | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.security.AlgorithmParameters'
+     */
+    static getInstanceSync(var0: string | null): AlgorithmParameters | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.security.Provider'
      * @return original return type: 'java.security.AlgorithmParameters'
      */
@@ -182,16 +192,6 @@ export declare class AlgorithmParametersClass extends JavaClass {
      * @return original return type: 'java.security.AlgorithmParameters'
      */
     static getInstanceSync(var0: string | null, var1: string | null): AlgorithmParameters | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.security.AlgorithmParameters'
-     */
-    static getInstance(var0: string | null): Promise<AlgorithmParameters | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.security.AlgorithmParameters'
-     */
-    static getInstanceSync(var0: string | null): AlgorithmParameters | null;
 }
 declare const AlgorithmParameters_base: typeof AlgorithmParametersClass;
 /**

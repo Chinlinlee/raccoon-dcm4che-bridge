@@ -5,10 +5,10 @@ import { Integer as java_lang_Integer } from "./../../../java/lang/Integer";
 import { List as java_util_List } from "./../../../java/util/List";
 import { Path as java_nio_file_Path, PathInterface as java_nio_file_PathInterface } from "./../../../java/nio/file/Path";
 import { ImageTranscodeParam as org_dcm4che3_img_ImageTranscodeParam } from "./ImageTranscodeParam";
-import { Editable as org_dcm4che3_img_util_Editable } from "./util/Editable";
-import { MaskArea as org_dcm4che3_img_op_MaskArea } from "./op/MaskArea";
 import { DicomTranscodeParam as org_dcm4che3_img_DicomTranscodeParam } from "./DicomTranscodeParam";
 import { OutputStream as java_io_OutputStream } from "./../../../java/io/OutputStream";
+import { Editable as org_dcm4che3_img_util_Editable } from "./util/Editable";
+import { MaskArea as org_dcm4che3_img_op_MaskArea } from "./op/MaskArea";
 import { DicomImageReaderSpi as org_dcm4che3_img_DicomImageReaderSpi } from "./DicomImageReaderSpi";
 /**
  * This class just defines types, you should import {@link Transcoder} instead of this.
@@ -24,16 +24,6 @@ export declare class TranscoderClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -54,6 +44,16 @@ export declare class TranscoderClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.nio.file.Path'
      * @param var1 original type: 'java.nio.file.Path'
@@ -95,16 +95,6 @@ export declare class TranscoderClass extends JavaClass {
      */
     notifyAllSync(): void;
     /**
-     * @param var0 original type: 'org.dcm4che3.img.op.MaskArea'
-     * @return original return type: 'org.dcm4che3.img.util.Editable'
-     */
-    static getMaskedImage(var0: org_dcm4che3_img_op_MaskArea | null): Promise<org_dcm4che3_img_util_Editable | null>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.img.op.MaskArea'
-     * @return original return type: 'org.dcm4che3.img.util.Editable'
-     */
-    static getMaskedImageSync(var0: org_dcm4che3_img_op_MaskArea | null): org_dcm4che3_img_util_Editable | null;
-    /**
      * @param var0 original type: 'java.nio.file.Path'
      * @param var1 original type: 'java.nio.file.Path'
      * @param var2 original type: 'org.dcm4che3.img.DicomTranscodeParam'
@@ -132,6 +122,16 @@ export declare class TranscoderClass extends JavaClass {
      * @return original return type: 'void'
      */
     static dcm2dcmSync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_io_OutputStream | null, var2: org_dcm4che3_img_DicomTranscodeParam | null): void;
+    /**
+     * @param var0 original type: 'org.dcm4che3.img.op.MaskArea'
+     * @return original return type: 'org.dcm4che3.img.util.Editable'
+     */
+    static getMaskedImage(var0: org_dcm4che3_img_op_MaskArea | null): Promise<org_dcm4che3_img_util_Editable | null>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.img.op.MaskArea'
+     * @return original return type: 'org.dcm4che3.img.util.Editable'
+     */
+    static getMaskedImageSync(var0: org_dcm4che3_img_op_MaskArea | null): org_dcm4che3_img_util_Editable | null;
     /**
      * @return original return type: 'void'
      */

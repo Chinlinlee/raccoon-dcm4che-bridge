@@ -20,16 +20,6 @@ export declare class ImageDescriptorClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -48,6 +38,16 @@ export declare class ImageDescriptorClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -73,14 +73,6 @@ export declare class ImageDescriptorClass extends JavaClass {
      */
     notifyAllSync(): void;
     /**
-     * @return original return type: 'int[]'
-     */
-    getEmbeddedOverlays(): Promise<(number)[] | null>;
-    /**
-     * @return original return type: 'int[]'
-     */
-    getEmbeddedOverlaysSync(): (number)[] | null;
-    /**
      * @return original return type: 'int'
      */
     getRows(): Promise<number>;
@@ -88,6 +80,14 @@ export declare class ImageDescriptorClass extends JavaClass {
      * @return original return type: 'int'
      */
     getRowsSync(): number;
+    /**
+     * @return original return type: 'int[]'
+     */
+    getEmbeddedOverlays(): Promise<(number)[] | null>;
+    /**
+     * @return original return type: 'int[]'
+     */
+    getEmbeddedOverlaysSync(): (number)[] | null;
     /**
      * @return original return type: 'int'
      */

@@ -23,16 +23,6 @@ export declare class OptionsClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -51,6 +41,16 @@ export declare class OptionsClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'void'
      */
@@ -114,29 +114,15 @@ export declare class OptionsClass extends JavaClass {
      */
     addRequiredOptionSync(var0: string | null, var1: string | null, var2: java_lang_Boolean | boolean, var3: string | null): Options | null;
     /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @return original return type: 'org.apache.commons.cli.Options'
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
      */
-    addOption(var0: org_apache_commons_cli_Option | null): Promise<Options | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @return original return type: 'org.apache.commons.cli.Options'
-     */
-    addOptionSync(var0: org_apache_commons_cli_Option | null): Options | null;
+    hasOption(var0: string | null): Promise<boolean>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'boolean'
-     * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'org.apache.commons.cli.Options'
+     * @return original return type: 'boolean'
      */
-    addOption(var0: string | null, var1: java_lang_Boolean | boolean, var2: string | null): Promise<Options | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'boolean'
-     * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'org.apache.commons.cli.Options'
-     */
-    addOptionSync(var0: string | null, var1: java_lang_Boolean | boolean, var2: string | null): Options | null;
+    hasOptionSync(var0: string | null): boolean;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -166,15 +152,29 @@ export declare class OptionsClass extends JavaClass {
      */
     addOptionSync(var0: string | null, var1: string | null): Options | null;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'boolean'
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @return original return type: 'org.apache.commons.cli.Options'
      */
-    hasOption(var0: string | null): Promise<boolean>;
+    addOption(var0: org_apache_commons_cli_Option | null): Promise<Options | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @return original return type: 'org.apache.commons.cli.Options'
+     */
+    addOptionSync(var0: org_apache_commons_cli_Option | null): Options | null;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'boolean'
+     * @param var1 original type: 'boolean'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'org.apache.commons.cli.Options'
      */
-    hasOptionSync(var0: string | null): boolean;
+    addOption(var0: string | null, var1: java_lang_Boolean | boolean, var2: string | null): Promise<Options | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'boolean'
+     * @param var2 original type: 'java.lang.String'
+     * @return original return type: 'org.apache.commons.cli.Options'
+     */
+    addOptionSync(var0: string | null, var1: java_lang_Boolean | boolean, var2: string | null): Options | null;
     /**
      * @return original return type: 'int'
      */

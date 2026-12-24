@@ -29,16 +29,6 @@ export declare class LutShapeClass extends JavaClass {
     getLookupSync(): org_weasis_opencv_data_LookupTableCV | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -57,6 +47,58 @@ export declare class LutShapeClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isFunction(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isFunctionSync(): boolean;
+    /**
+     * @return original return type: 'void'
+     */
+    notifyAll(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    notifyAllSync(): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'org.weasis.opencv.op.lut.LutShape'
+     */
+    static getLutShape(var0: string | null): Promise<LutShape | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'org.weasis.opencv.op.lut.LutShape'
+     */
+    static getLutShapeSync(var0: string | null): LutShape | null;
+    /**
+     * @return original return type: 'void'
+     */
+    notify(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    notifySync(): void;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getExplanation(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getExplanationSync(): string | null;
     /**
      * @return original return type: 'org.weasis.opencv.op.lut.LutShape$Function'
      */
@@ -84,31 +126,13 @@ export declare class LutShapeClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
-     * @return original return type: 'void'
+     * @return original return type: 'java.util.Set'
      */
-    notifyAll(): Promise<void>;
+    static getAllPredefined(): Promise<java_util_Set | null>;
     /**
-     * @return original return type: 'void'
+     * @return original return type: 'java.util.Set'
      */
-    notifyAllSync(): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'org.weasis.opencv.op.lut.LutShape'
-     */
-    static getLutShape(var0: string | null): Promise<LutShape | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'org.weasis.opencv.op.lut.LutShape'
-     */
-    static getLutShapeSync(var0: string | null): LutShape | null;
-    /**
-     * @return original return type: 'void'
-     */
-    notify(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    notifySync(): void;
+    static getAllPredefinedSync(): java_util_Set | null;
     /**
      * Original type: 'org.weasis.opencv.op.lut.LutShape'
      */
@@ -140,30 +164,6 @@ export declare class LutShapeClass extends JavaClass {
      * @return original return type: 'org.weasis.opencv.op.lut.LutShape'
      */
     static newInstanceAsync(var0: org_weasis_opencv_data_LookupTableCV | null, var1: string | null): Promise<LutShape>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isFunction(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isFunctionSync(): boolean;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getExplanation(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getExplanationSync(): string | null;
-    /**
-     * @return original return type: 'java.util.Set'
-     */
-    static getAllPredefined(): Promise<java_util_Set | null>;
-    /**
-     * @return original return type: 'java.util.Set'
-     */
-    static getAllPredefinedSync(): java_util_Set | null;
     /**
      * @param var0 original type: 'org.weasis.opencv.op.lut.LutShape$Function'
      */

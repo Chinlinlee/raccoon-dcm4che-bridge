@@ -41,16 +41,6 @@ export declare class EventIdentificationClass extends JavaClass {
     setEventOutcomeDescriptionSync(var0: string | null): void;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -69,6 +59,16 @@ export declare class EventIdentificationClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -166,14 +166,6 @@ export declare class EventIdentificationClass extends JavaClass {
      */
     setEventOutcomeIndicatorSync(var0: string | null): void;
     /**
-     * @return original return type: 'org.dcm4che3.audit.EventID'
-     */
-    getEventID(): Promise<org_dcm4che3_audit_EventID | null>;
-    /**
-     * @return original return type: 'org.dcm4che3.audit.EventID'
-     */
-    getEventIDSync(): org_dcm4che3_audit_EventID | null;
-    /**
      * @return original return type: 'java.lang.String'
      */
     getEventOutcomeDescription(): Promise<string | null>;
@@ -181,6 +173,14 @@ export declare class EventIdentificationClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getEventOutcomeDescriptionSync(): string | null;
+    /**
+     * @return original return type: 'org.dcm4che3.audit.EventID'
+     */
+    getEventID(): Promise<org_dcm4che3_audit_EventID | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.audit.EventID'
+     */
+    getEventIDSync(): org_dcm4che3_audit_EventID | null;
     constructor();
     /**
      * @return original return type: 'org.dcm4che3.audit.EventIdentification'

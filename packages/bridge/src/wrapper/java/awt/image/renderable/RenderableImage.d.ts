@@ -29,6 +29,14 @@ export declare class RenderableImageClass extends JavaClass {
      */
     getHeightSync(): number;
     /**
+     * @return original return type: 'boolean'
+     */
+    isDynamic(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isDynamicSync(): boolean;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.Object'
      */
@@ -38,14 +46,6 @@ export declare class RenderableImageClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     getPropertySync(var0: string | null): BasicOrJavaType | null;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isDynamic(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isDynamicSync(): boolean;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
@@ -69,14 +69,6 @@ export declare class RenderableImageClass extends JavaClass {
      */
     getPropertyNamesSync(): (string | null)[] | null;
     /**
-     * @return original return type: 'java.awt.image.RenderedImage'
-     */
-    createDefaultRendering(): Promise<java_awt_image_RenderedImage | null>;
-    /**
-     * @return original return type: 'java.awt.image.RenderedImage'
-     */
-    createDefaultRenderingSync(): java_awt_image_RenderedImage | null;
-    /**
      * @return original return type: 'java.util.Vector'
      */
     getSources(): Promise<java_util_Vector | null>;
@@ -84,6 +76,14 @@ export declare class RenderableImageClass extends JavaClass {
      * @return original return type: 'java.util.Vector'
      */
     getSourcesSync(): java_util_Vector | null;
+    /**
+     * @return original return type: 'java.awt.image.RenderedImage'
+     */
+    createDefaultRendering(): Promise<java_awt_image_RenderedImage | null>;
+    /**
+     * @return original return type: 'java.awt.image.RenderedImage'
+     */
+    createDefaultRenderingSync(): java_awt_image_RenderedImage | null;
     /**
      * @return original return type: 'float'
      */
@@ -135,14 +135,14 @@ export interface RenderableImageInterface {
      */
     getHeight(): number;
     /**
+     * @return original return type: 'boolean'
+     */
+    isDynamic(): boolean;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.Object'
      */
     getProperty(var0: string | null): BasicOrJavaType | null;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isDynamic(): boolean;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
@@ -155,13 +155,13 @@ export interface RenderableImageInterface {
      */
     getPropertyNames(): (string | null)[] | null;
     /**
-     * @return original return type: 'java.awt.image.RenderedImage'
-     */
-    createDefaultRendering(): java_awt_image_RenderedImage | null;
-    /**
      * @return original return type: 'java.util.Vector'
      */
     getSources(): java_util_Vector | null;
+    /**
+     * @return original return type: 'java.awt.image.RenderedImage'
+     */
+    createDefaultRendering(): java_awt_image_RenderedImage | null;
     /**
      * @return original return type: 'float'
      */

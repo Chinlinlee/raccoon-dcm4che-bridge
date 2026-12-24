@@ -160,14 +160,6 @@ export declare class ConnectionClass extends JavaClass {
      */
     getEndPointSync(): java_net_InetSocketAddress | null;
     /**
-     * @return original return type: 'int'
-     */
-    getReceivePDULength(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    getReceivePDULengthSync(): number;
-    /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'void'
      */
@@ -177,6 +169,14 @@ export declare class ConnectionClass extends JavaClass {
      * @return original return type: 'void'
      */
     setRetrieveTimeoutTotalSync(var0: java_lang_Boolean | boolean): void;
+    /**
+     * @return original return type: 'int'
+     */
+    getReceivePDULength(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    getReceivePDULengthSync(): number;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
@@ -225,16 +225,6 @@ export declare class ConnectionClass extends JavaClass {
     getHttpProxySync(): string | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -254,15 +244,15 @@ export declare class ConnectionClass extends JavaClass {
      */
     waitSync(): void;
     /**
-     * @param var0 original type: 'java.lang.Boolean'
+     * @param var0 original type: 'long'
      * @return original return type: 'void'
      */
-    setInstalled(var0: java_lang_Boolean | boolean | null): Promise<void>;
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
     /**
-     * @param var0 original type: 'java.lang.Boolean'
+     * @param var0 original type: 'long'
      * @return original return type: 'void'
      */
-    setInstalledSync(var0: java_lang_Boolean | boolean | null): void;
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'void'
@@ -273,6 +263,16 @@ export declare class ConnectionClass extends JavaClass {
      * @return original return type: 'void'
      */
     setPackPDVSync(var0: java_lang_Boolean | boolean): void;
+    /**
+     * @param var0 original type: 'java.lang.Boolean'
+     * @return original return type: 'void'
+     */
+    setInstalled(var0: java_lang_Boolean | boolean | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.Boolean'
+     * @return original return type: 'void'
+     */
+    setInstalledSync(var0: java_lang_Boolean | boolean | null): void;
     /**
      * @return original return type: 'int'
      */
@@ -330,14 +330,6 @@ export declare class ConnectionClass extends JavaClass {
      */
     setMaxOpsInvokedSync(var0: java_lang_Integer | number): void;
     /**
-     * @return original return type: 'int'
-     */
-    getSendTimeout(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    getSendTimeoutSync(): number;
-    /**
      * @return original return type: 'java.lang.String'
      */
     getHostname(): Promise<string | null>;
@@ -345,6 +337,14 @@ export declare class ConnectionClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getHostnameSync(): string | null;
+    /**
+     * @return original return type: 'int'
+     */
+    getSendTimeout(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    getSendTimeoutSync(): number;
     /**
      * @param var0 original type: 'java.lang.StringBuilder'
      * @param var1 original type: 'java.lang.String'
@@ -614,14 +614,6 @@ export declare class ConnectionClass extends JavaClass {
      */
     getBindPointSync(): java_net_InetSocketAddress | null;
     /**
-     * @return original return type: 'int'
-     */
-    getSendPDULength(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    getSendPDULengthSync(): number;
-    /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
      */
@@ -632,13 +624,13 @@ export declare class ConnectionClass extends JavaClass {
      */
     setBacklogSync(var0: java_lang_Integer | number): void;
     /**
-     * @return original return type: 'boolean'
+     * @return original return type: 'int'
      */
-    isTcpNoDelay(): Promise<boolean>;
+    getSendPDULength(): Promise<number>;
     /**
-     * @return original return type: 'boolean'
+     * @return original return type: 'int'
      */
-    isTcpNoDelaySync(): boolean;
+    getSendPDULengthSync(): number;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
@@ -652,11 +644,11 @@ export declare class ConnectionClass extends JavaClass {
     /**
      * @return original return type: 'boolean'
      */
-    useHttpProxy(): Promise<boolean>;
+    isTcpNoDelay(): Promise<boolean>;
     /**
      * @return original return type: 'boolean'
      */
-    useHttpProxySync(): boolean;
+    isTcpNoDelaySync(): boolean;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
@@ -677,6 +669,14 @@ export declare class ConnectionClass extends JavaClass {
      * @return original return type: 'void'
      */
     setReceiveBufferSizeSync(var0: java_net_DatagramSocket | null): void;
+    /**
+     * @return original return type: 'boolean'
+     */
+    useHttpProxy(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    useHttpProxySync(): boolean;
     /**
      * @return original return type: 'int'
      */
@@ -710,14 +710,6 @@ export declare class ConnectionClass extends JavaClass {
      */
     isPackPDVSync(): boolean;
     /**
-     * @return original return type: 'int'
-     */
-    getResponseTimeout(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    getResponseTimeoutSync(): number;
-    /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
      */
@@ -727,6 +719,14 @@ export declare class ConnectionClass extends JavaClass {
      * @return original return type: 'void'
      */
     setAbortTimeoutSync(var0: java_lang_Integer | number): void;
+    /**
+     * @return original return type: 'int'
+     */
+    getResponseTimeout(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    getResponseTimeoutSync(): number;
     /**
      * @return original return type: 'org.dcm4che3.net.Device'
      */
@@ -852,14 +852,6 @@ export declare class ConnectionClass extends JavaClass {
      */
     getProtocolSync(): org_dcm4che3_net_Connection$Protocol | null;
     /**
-     * @return original return type: 'java.lang.Boolean'
-     */
-    getInstalled(): Promise<boolean | null>;
-    /**
-     * @return original return type: 'java.lang.Boolean'
-     */
-    getInstalledSync(): boolean | null;
-    /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
      */
@@ -869,6 +861,14 @@ export declare class ConnectionClass extends JavaClass {
      * @return original return type: 'void'
      */
     setSocketCloseDelaySync(var0: java_lang_Integer | number): void;
+    /**
+     * @return original return type: 'java.lang.Boolean'
+     */
+    getInstalled(): Promise<boolean | null>;
+    /**
+     * @return original return type: 'java.lang.Boolean'
+     */
+    getInstalledSync(): boolean | null;
     /**
      * @param var0 original type: 'java.lang.String[]'
      * @return original return type: 'void'
@@ -973,6 +973,15 @@ export declare class ConnectionClass extends JavaClass {
      */
     static newInstanceAsync(): Promise<Connection>;
     /**
+     * @param var0 original type: 'org.dcm4che3.net.Connection'
+     */
+    constructor(var0: ConnectionClass | null);
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.Connection'
+     * @return original return type: 'org.dcm4che3.net.Connection'
+     */
+    static newInstanceAsync(var0: ConnectionClass | null): Promise<Connection>;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'int'
@@ -996,15 +1005,6 @@ export declare class ConnectionClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.Connection'
      */
     static newInstanceAsync(var0: string | null, var1: string | null): Promise<Connection>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.net.Connection'
-     */
-    constructor(var0: ConnectionClass | null);
-    /**
-     * @param var0 original type: 'org.dcm4che3.net.Connection'
-     * @return original return type: 'org.dcm4che3.net.Connection'
-     */
-    static newInstanceAsync(var0: ConnectionClass | null): Promise<Connection>;
 }
 declare const Connection_base: typeof ConnectionClass;
 /**

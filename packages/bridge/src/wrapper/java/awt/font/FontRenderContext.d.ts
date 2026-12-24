@@ -20,16 +20,6 @@ export declare class FontRenderContextClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -48,6 +38,16 @@ export declare class FontRenderContextClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -133,14 +133,6 @@ export declare class FontRenderContextClass extends JavaClass {
      */
     getFractionalMetricsHintSync(): BasicOrJavaType | null;
     /**
-     * @return original return type: 'boolean'
-     */
-    isAntiAliased(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isAntiAliasedSync(): boolean;
-    /**
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
     getTransform(): Promise<java_awt_geom_AffineTransform | null>;
@@ -148,6 +140,14 @@ export declare class FontRenderContextClass extends JavaClass {
      * @return original return type: 'java.awt.geom.AffineTransform'
      */
     getTransformSync(): java_awt_geom_AffineTransform | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isAntiAliased(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isAntiAliasedSync(): boolean;
     /**
      * @param var0 original type: 'java.awt.geom.AffineTransform'
      * @param var1 original type: 'boolean'

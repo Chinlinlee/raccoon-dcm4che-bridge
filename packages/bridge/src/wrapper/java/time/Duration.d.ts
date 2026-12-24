@@ -40,14 +40,6 @@ export declare class DurationClass extends JavaClass {
      */
     plusHoursSync(var0: java_lang_Long | bigint | number): Duration | null;
     /**
-     * @return original return type: 'boolean'
-     */
-    isPositive(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isPositiveSync(): boolean;
-    /**
      * @param var0 original type: 'java.time.Duration'
      * @return original return type: 'int'
      */
@@ -139,6 +131,16 @@ export declare class DurationClass extends JavaClass {
     static betweenSync(var0: java_time_temporal_Temporal | JavaInterfaceProxy<java_time_temporal_TemporalInterface> | null, var1: java_time_temporal_Temporal | JavaInterfaceProxy<java_time_temporal_TemporalInterface> | null): Duration | null;
     /**
      * @param var0 original type: 'long'
+     * @return original return type: 'java.time.Duration'
+     */
+    static ofSeconds(var0: java_lang_Long | bigint | number): Promise<Duration | null>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'java.time.Duration'
+     */
+    static ofSecondsSync(var0: java_lang_Long | bigint | number): Duration | null;
+    /**
+     * @param var0 original type: 'long'
      * @param var1 original type: 'long'
      * @return original return type: 'java.time.Duration'
      */
@@ -149,16 +151,6 @@ export declare class DurationClass extends JavaClass {
      * @return original return type: 'java.time.Duration'
      */
     static ofSecondsSync(var0: java_lang_Long | bigint | number, var1: java_lang_Long | bigint | number): Duration | null;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'java.time.Duration'
-     */
-    static ofSeconds(var0: java_lang_Long | bigint | number): Promise<Duration | null>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'java.time.Duration'
-     */
-    static ofSecondsSync(var0: java_lang_Long | bigint | number): Duration | null;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalUnit'
      * @return original return type: 'java.time.Duration'
@@ -196,6 +188,16 @@ export declare class DurationClass extends JavaClass {
      */
     toMillisPartSync(): number;
     /**
+     * @param var0 original type: 'java.time.Duration'
+     * @return original return type: 'java.time.Duration'
+     */
+    plus(var0: DurationClass | null): Promise<Duration | null>;
+    /**
+     * @param var0 original type: 'java.time.Duration'
+     * @return original return type: 'java.time.Duration'
+     */
+    plusSync(var0: DurationClass | null): Duration | null;
+    /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.time.temporal.TemporalUnit'
      * @return original return type: 'java.time.Duration'
@@ -207,16 +209,6 @@ export declare class DurationClass extends JavaClass {
      * @return original return type: 'java.time.Duration'
      */
     plusSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalUnit | JavaInterfaceProxy<java_time_temporal_TemporalUnitInterface> | null): Duration | null;
-    /**
-     * @param var0 original type: 'java.time.Duration'
-     * @return original return type: 'java.time.Duration'
-     */
-    plus(var0: DurationClass | null): Promise<Duration | null>;
-    /**
-     * @param var0 original type: 'java.time.Duration'
-     * @return original return type: 'java.time.Duration'
-     */
-    plusSync(var0: DurationClass | null): Duration | null;
     /**
      * @return original return type: 'long'
      */
@@ -311,16 +303,6 @@ export declare class DurationClass extends JavaClass {
     minusSync(var0: DurationClass | null): Duration | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -339,6 +321,16 @@ export declare class DurationClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @return original return type: 'java.time.Duration'

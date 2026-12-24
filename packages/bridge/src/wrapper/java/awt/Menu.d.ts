@@ -49,16 +49,6 @@ export declare class MenuClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -77,6 +67,16 @@ export declare class MenuClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -258,16 +258,6 @@ export declare class MenuClass extends JavaClass {
      */
     setFontSync(var0: java_awt_Font | null): void;
     /**
-     * @param var0 original type: 'java.awt.MenuItem'
-     * @return original return type: 'java.awt.MenuItem'
-     */
-    add(var0: java_awt_MenuItem | null): Promise<java_awt_MenuItem | null>;
-    /**
-     * @param var0 original type: 'java.awt.MenuItem'
-     * @return original return type: 'java.awt.MenuItem'
-     */
-    addSync(var0: java_awt_MenuItem | null): java_awt_MenuItem | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -277,6 +267,16 @@ export declare class MenuClass extends JavaClass {
      * @return original return type: 'void'
      */
     addSync(var0: string | null): void;
+    /**
+     * @param var0 original type: 'java.awt.MenuItem'
+     * @return original return type: 'java.awt.MenuItem'
+     */
+    add(var0: java_awt_MenuItem | null): Promise<java_awt_MenuItem | null>;
+    /**
+     * @param var0 original type: 'java.awt.MenuItem'
+     * @return original return type: 'java.awt.MenuItem'
+     */
+    addSync(var0: java_awt_MenuItem | null): java_awt_MenuItem | null;
     /**
      * @param var0 original type: 'java.awt.MenuShortcut'
      * @return original return type: 'void'

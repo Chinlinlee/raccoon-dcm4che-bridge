@@ -227,6 +227,14 @@ export declare class DicomImageReaderClass extends JavaClass {
      */
     readSync(var0: java_lang_Integer | number): java_awt_image_BufferedImage | null;
     /**
+     * @return original return type: 'org.weasis.opencv.data.PlanarImage'
+     */
+    getPlanarImage(): Promise<org_weasis_opencv_data_PlanarImage | null>;
+    /**
+     * @return original return type: 'org.weasis.opencv.data.PlanarImage'
+     */
+    getPlanarImageSync(): org_weasis_opencv_data_PlanarImage | null;
+    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'org.dcm4che3.img.DicomImageReadParam'
      * @return original return type: 'org.weasis.opencv.data.PlanarImage'
@@ -238,14 +246,6 @@ export declare class DicomImageReaderClass extends JavaClass {
      * @return original return type: 'org.weasis.opencv.data.PlanarImage'
      */
     getPlanarImageSync(var0: java_lang_Integer | number, var1: org_dcm4che3_img_DicomImageReadParam | null): org_weasis_opencv_data_PlanarImage | null;
-    /**
-     * @return original return type: 'org.weasis.opencv.data.PlanarImage'
-     */
-    getPlanarImage(): Promise<org_weasis_opencv_data_PlanarImage | null>;
-    /**
-     * @return original return type: 'org.weasis.opencv.data.PlanarImage'
-     */
-    getPlanarImageSync(): org_weasis_opencv_data_PlanarImage | null;
     /**
      * @return original return type: 'org.dcm4che3.img.DicomMetaData'
      */
@@ -422,16 +422,6 @@ export declare class DicomImageReaderClass extends JavaClass {
     getTileWidthSync(var0: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -450,6 +440,16 @@ export declare class DicomImageReaderClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'boolean'
@@ -479,6 +479,16 @@ export declare class DicomImageReaderClass extends JavaClass {
      */
     notifyAllSync(): void;
     /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getWidth(var0: java_lang_Integer | number): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'int'
+     */
+    getWidthSync(var0: java_lang_Integer | number): number;
+    /**
      * @param var0 original type: 'org.dcm4che3.img.DicomImageReadParam'
      * @param var1 original type: 'org.dcm4che3.img.util.Editable'
      * @return original return type: 'java.util.List'
@@ -490,16 +500,6 @@ export declare class DicomImageReaderClass extends JavaClass {
      * @return original return type: 'java.util.List'
      */
     getLazyPlanarImagesSync(var0: org_dcm4che3_img_DicomImageReadParam | null, var1: org_dcm4che3_img_util_Editable | JavaInterfaceProxy<org_dcm4che3_img_util_EditableInterface> | null): java_util_List | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getWidth(var0: java_lang_Integer | number): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'int'
-     */
-    getWidthSync(var0: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'int'
@@ -541,6 +541,14 @@ export declare class DicomImageReaderClass extends JavaClass {
      */
     notifySync(): void;
     /**
+     * @return original return type: 'java.util.List'
+     */
+    getPlanarImages(): Promise<java_util_List | null>;
+    /**
+     * @return original return type: 'java.util.List'
+     */
+    getPlanarImagesSync(): java_util_List | null;
+    /**
      * @param var0 original type: 'org.dcm4che3.img.DicomImageReadParam'
      * @return original return type: 'java.util.List'
      */
@@ -550,14 +558,6 @@ export declare class DicomImageReaderClass extends JavaClass {
      * @return original return type: 'java.util.List'
      */
     getPlanarImagesSync(var0: org_dcm4che3_img_DicomImageReadParam | null): java_util_List | null;
-    /**
-     * @return original return type: 'java.util.List'
-     */
-    getPlanarImages(): Promise<java_util_List | null>;
-    /**
-     * @return original return type: 'java.util.List'
-     */
-    getPlanarImagesSync(): java_util_List | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'int'
@@ -765,14 +765,6 @@ export declare class DicomImageReaderClass extends JavaClass {
      */
     getImageTypesSync(var0: java_lang_Integer | number): java_util_Iterator | null;
     /**
-     * @return original return type: 'java.util.Locale'
-     */
-    getLocale(): Promise<java_util_Locale | null>;
-    /**
-     * @return original return type: 'java.util.Locale'
-     */
-    getLocaleSync(): java_util_Locale | null;
-    /**
      * @param var0 original type: 'int'
      * @return original return type: 'int'
      */
@@ -782,6 +774,14 @@ export declare class DicomImageReaderClass extends JavaClass {
      * @return original return type: 'int'
      */
     getNumThumbnailsSync(var0: java_lang_Integer | number): number;
+    /**
+     * @return original return type: 'java.util.Locale'
+     */
+    getLocale(): Promise<java_util_Locale | null>;
+    /**
+     * @return original return type: 'java.util.Locale'
+     */
+    getLocaleSync(): java_util_Locale | null;
     /**
      * Original type: 'java.util.Set'
      */

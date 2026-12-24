@@ -26,10 +26,10 @@ import { Component as java_awt_Component } from "./Component";
 import { MouseMotionListener as java_awt_event_MouseMotionListener, MouseMotionListenerInterface as java_awt_event_MouseMotionListenerInterface } from "./event/MouseMotionListener";
 import { PopupMenu as java_awt_PopupMenu } from "./PopupMenu";
 import { KeyListener as java_awt_event_KeyListener, KeyListenerInterface as java_awt_event_KeyListenerInterface } from "./event/KeyListener";
-import { PrintStream as java_io_PrintStream } from "./../io/PrintStream";
 import { PrintWriter as java_io_PrintWriter } from "./../io/PrintWriter";
-import { DropTarget as java_awt_dnd_DropTarget } from "./dnd/DropTarget";
+import { PrintStream as java_io_PrintStream } from "./../io/PrintStream";
 import { PropertyChangeListener as java_beans_PropertyChangeListener, PropertyChangeListenerInterface as java_beans_PropertyChangeListenerInterface } from "./../beans/PropertyChangeListener";
+import { DropTarget as java_awt_dnd_DropTarget } from "./dnd/DropTarget";
 import { MenuComponent as java_awt_MenuComponent } from "./MenuComponent";
 import { Image as java_awt_Image } from "./Image";
 import { ImageObserver as java_awt_image_ImageObserver, ImageObserverInterface as java_awt_image_ImageObserverInterface } from "./image/ImageObserver";
@@ -41,9 +41,9 @@ import { ImageCapabilities as java_awt_ImageCapabilities } from "./ImageCapabili
 import { Locale as java_util_Locale } from "./../util/Locale";
 import { Float as java_lang_Float } from "./../lang/Float";
 import { Double as java_lang_Double } from "./../lang/Double";
+import { Short as java_lang_Short } from "./../lang/Short";
 import { Byte as java_lang_Byte } from "./../lang/Byte";
 import { Long as java_lang_Long } from "./../lang/Long";
-import { Short as java_lang_Short } from "./../lang/Short";
 import { EventListener as java_util_EventListener } from "./../util/EventListener";
 import { Class as java_lang_Class } from "./../lang/Class";
 import { FocusTraversalPolicy as java_awt_FocusTraversalPolicy } from "./FocusTraversalPolicy";
@@ -62,14 +62,6 @@ import { AccessibleContext as javax_accessibility_AccessibleContext } from "./..
  */
 export declare class ContainerClass extends JavaClass {
     /**
-     * @return original return type: 'boolean'
-     */
-    requestFocusInWindow(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    requestFocusInWindowSync(): boolean;
-    /**
      * @param var0 original type: 'java.awt.event.FocusEvent$Cause'
      * @return original return type: 'boolean'
      */
@@ -80,6 +72,22 @@ export declare class ContainerClass extends JavaClass {
      */
     requestFocusInWindowSync(var0: java_awt_event_FocusEvent$Cause | null): boolean;
     /**
+     * @return original return type: 'boolean'
+     */
+    requestFocusInWindow(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    requestFocusInWindowSync(): boolean;
+    /**
+     * @return original return type: 'java.awt.Point'
+     */
+    getLocation(): Promise<java_awt_Point | null>;
+    /**
+     * @return original return type: 'java.awt.Point'
+     */
+    getLocationSync(): java_awt_Point | null;
+    /**
      * @param var0 original type: 'java.awt.Point'
      * @return original return type: 'java.awt.Point'
      */
@@ -89,14 +97,6 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'java.awt.Point'
      */
     getLocationSync(var0: java_awt_Point | null): java_awt_Point | null;
-    /**
-     * @return original return type: 'java.awt.Point'
-     */
-    getLocation(): Promise<java_awt_Point | null>;
-    /**
-     * @return original return type: 'java.awt.Point'
-     */
-    getLocationSync(): java_awt_Point | null;
     /**
      * @return original return type: 'boolean'
      */
@@ -234,16 +234,6 @@ export declare class ContainerClass extends JavaClass {
      */
     postEventSync(var0: java_awt_Event | null): boolean;
     /**
-     * @param var0 original type: 'java.awt.Point'
-     * @return original return type: 'boolean'
-     */
-    contains(var0: java_awt_Point | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.awt.Point'
-     * @return original return type: 'boolean'
-     */
-    containsSync(var0: java_awt_Point | null): boolean;
-    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'boolean'
@@ -255,6 +245,16 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     containsSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): boolean;
+    /**
+     * @param var0 original type: 'java.awt.Point'
+     * @return original return type: 'boolean'
+     */
+    contains(var0: java_awt_Point | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.awt.Point'
+     * @return original return type: 'boolean'
+     */
+    containsSync(var0: java_awt_Point | null): boolean;
     /**
      * @return original return type: 'java.awt.Dimension'
      */
@@ -426,6 +426,16 @@ export declare class ContainerClass extends JavaClass {
      */
     setComponentOrientationSync(var0: java_awt_ComponentOrientation | null): void;
     /**
+     * @param var0 original type: 'java.awt.Rectangle'
+     * @return original return type: 'void'
+     */
+    setBounds(var0: java_awt_Rectangle | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.awt.Rectangle'
+     * @return original return type: 'void'
+     */
+    setBoundsSync(var0: java_awt_Rectangle | null): void;
+    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -441,16 +451,6 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'void'
      */
     setBoundsSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): void;
-    /**
-     * @param var0 original type: 'java.awt.Rectangle'
-     * @return original return type: 'void'
-     */
-    setBounds(var0: java_awt_Rectangle | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.awt.Rectangle'
-     * @return original return type: 'void'
-     */
-    setBoundsSync(var0: java_awt_Rectangle | null): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -612,6 +612,32 @@ export declare class ContainerClass extends JavaClass {
      */
     addSync(var0: java_awt_Component | null, var1: BasicOrJavaType | null): void;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.awt.Component'
+     * @return original return type: 'java.awt.Component'
+     */
+    add(var0: string | null, var1: java_awt_Component | null): Promise<java_awt_Component | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.awt.Component'
+     * @return original return type: 'java.awt.Component'
+     */
+    addSync(var0: string | null, var1: java_awt_Component | null): java_awt_Component | null;
+    /**
+     * @param var0 original type: 'java.awt.Component'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'int'
+     * @return original return type: 'void'
+     */
+    add(var0: java_awt_Component | null, var1: BasicOrJavaType | null, var2: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'java.awt.Component'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'int'
+     * @return original return type: 'void'
+     */
+    addSync(var0: java_awt_Component | null, var1: BasicOrJavaType | null, var2: java_lang_Integer | number): void;
+    /**
      * @param var0 original type: 'java.awt.Component'
      * @return original return type: 'java.awt.Component'
      */
@@ -633,32 +659,6 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'java.awt.Component'
      */
     addSync(var0: java_awt_Component | null, var1: java_lang_Integer | number): java_awt_Component | null;
-    /**
-     * @param var0 original type: 'java.awt.Component'
-     * @param var1 original type: 'java.lang.Object'
-     * @param var2 original type: 'int'
-     * @return original return type: 'void'
-     */
-    add(var0: java_awt_Component | null, var1: BasicOrJavaType | null, var2: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'java.awt.Component'
-     * @param var1 original type: 'java.lang.Object'
-     * @param var2 original type: 'int'
-     * @return original return type: 'void'
-     */
-    addSync(var0: java_awt_Component | null, var1: BasicOrJavaType | null, var2: java_lang_Integer | number): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.awt.Component'
-     * @return original return type: 'java.awt.Component'
-     */
-    add(var0: string | null, var1: java_awt_Component | null): Promise<java_awt_Component | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.awt.Component'
-     * @return original return type: 'java.awt.Component'
-     */
-    addSync(var0: string | null, var1: java_awt_Component | null): java_awt_Component | null;
     /**
      * @param var0 original type: 'java.awt.PopupMenu'
      * @return original return type: 'void'
@@ -708,18 +708,6 @@ export declare class ContainerClass extends JavaClass {
      */
     isVisibleSync(): boolean;
     /**
-     * @param var0 original type: 'java.io.PrintStream'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    list(var0: java_io_PrintStream | null, var1: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'java.io.PrintStream'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    listSync(var0: java_io_PrintStream | null, var1: java_lang_Integer | number): void;
-    /**
      * @param var0 original type: 'java.io.PrintWriter'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
@@ -733,6 +721,18 @@ export declare class ContainerClass extends JavaClass {
     listSync(var0: java_io_PrintWriter | null, var1: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'java.io.PrintStream'
+     * @param var1 original type: 'int'
+     * @return original return type: 'void'
+     */
+    list(var0: java_io_PrintStream | null, var1: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'java.io.PrintStream'
+     * @param var1 original type: 'int'
+     * @return original return type: 'void'
+     */
+    listSync(var0: java_io_PrintStream | null, var1: java_lang_Integer | number): void;
+    /**
+     * @param var0 original type: 'java.io.PrintStream'
      * @return original return type: 'void'
      */
     list(var0: java_io_PrintStream | null): Promise<void>;
@@ -741,14 +741,6 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'void'
      */
     listSync(var0: java_io_PrintStream | null): void;
-    /**
-     * @return original return type: 'void'
-     */
-    list(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    listSync(): void;
     /**
      * @param var0 original type: 'java.io.PrintWriter'
      * @return original return type: 'void'
@@ -760,25 +752,13 @@ export declare class ContainerClass extends JavaClass {
      */
     listSync(var0: java_io_PrintWriter | null): void;
     /**
-     * @param var0 original type: 'java.awt.dnd.DropTarget'
      * @return original return type: 'void'
      */
-    setDropTarget(var0: java_awt_dnd_DropTarget | null): Promise<void>;
+    list(): Promise<void>;
     /**
-     * @param var0 original type: 'java.awt.dnd.DropTarget'
      * @return original return type: 'void'
      */
-    setDropTargetSync(var0: java_awt_dnd_DropTarget | null): void;
-    /**
-     * @param var0 original type: 'java.beans.PropertyChangeListener'
-     * @return original return type: 'void'
-     */
-    removePropertyChangeListener(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.beans.PropertyChangeListener'
-     * @return original return type: 'void'
-     */
-    removePropertyChangeListenerSync(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
+    listSync(): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.beans.PropertyChangeListener'
@@ -791,6 +771,26 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'void'
      */
     removePropertyChangeListenerSync(var0: string | null, var1: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
+    /**
+     * @param var0 original type: 'java.beans.PropertyChangeListener'
+     * @return original return type: 'void'
+     */
+    removePropertyChangeListener(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.beans.PropertyChangeListener'
+     * @return original return type: 'void'
+     */
+    removePropertyChangeListenerSync(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
+    /**
+     * @param var0 original type: 'java.awt.dnd.DropTarget'
+     * @return original return type: 'void'
+     */
+    setDropTarget(var0: java_awt_dnd_DropTarget | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.awt.dnd.DropTarget'
+     * @return original return type: 'void'
+     */
+    setDropTargetSync(var0: java_awt_dnd_DropTarget | null): void;
     /**
      * @return original return type: 'void'
      */
@@ -922,16 +922,6 @@ export declare class ContainerClass extends JavaClass {
      */
     removeSync(var0: java_awt_MenuComponent | null): void;
     /**
-     * @param var0 original type: 'java.awt.event.MouseWheelListener'
-     * @return original return type: 'void'
-     */
-    addMouseWheelListener(var0: java_awt_event_MouseWheelListener | JavaInterfaceProxy<java_awt_event_MouseWheelListenerInterface> | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.awt.event.MouseWheelListener'
-     * @return original return type: 'void'
-     */
-    addMouseWheelListenerSync(var0: java_awt_event_MouseWheelListener | JavaInterfaceProxy<java_awt_event_MouseWheelListenerInterface> | null): void;
-    /**
      * @param var0 original type: 'java.awt.Image'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -952,6 +942,16 @@ export declare class ContainerClass extends JavaClass {
      */
     imageUpdateSync(var0: java_awt_Image | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number): boolean;
     /**
+     * @param var0 original type: 'java.awt.event.MouseWheelListener'
+     * @return original return type: 'void'
+     */
+    addMouseWheelListener(var0: java_awt_event_MouseWheelListener | JavaInterfaceProxy<java_awt_event_MouseWheelListenerInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.awt.event.MouseWheelListener'
+     * @return original return type: 'void'
+     */
+    addMouseWheelListenerSync(var0: java_awt_event_MouseWheelListener | JavaInterfaceProxy<java_awt_event_MouseWheelListenerInterface> | null): void;
+    /**
      * @return original return type: 'java.awt.LayoutManager'
      */
     getLayout(): Promise<java_awt_LayoutManager | null>;
@@ -959,18 +959,6 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'java.awt.LayoutManager'
      */
     getLayoutSync(): java_awt_LayoutManager | null;
-    /**
-     * @param var0 original type: 'java.awt.Image'
-     * @param var1 original type: 'java.awt.image.ImageObserver'
-     * @return original return type: 'int'
-     */
-    checkImage(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): Promise<number>;
-    /**
-     * @param var0 original type: 'java.awt.Image'
-     * @param var1 original type: 'java.awt.image.ImageObserver'
-     * @return original return type: 'int'
-     */
-    checkImageSync(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): number;
     /**
      * @param var0 original type: 'java.awt.Image'
      * @param var1 original type: 'int'
@@ -987,6 +975,18 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'int'
      */
     checkImageSync(var0: java_awt_Image | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): number;
+    /**
+     * @param var0 original type: 'java.awt.Image'
+     * @param var1 original type: 'java.awt.image.ImageObserver'
+     * @return original return type: 'int'
+     */
+    checkImage(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): Promise<number>;
+    /**
+     * @param var0 original type: 'java.awt.Image'
+     * @param var1 original type: 'java.awt.image.ImageObserver'
+     * @return original return type: 'int'
+     */
+    checkImageSync(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): number;
     /**
      * @return original return type: 'java.awt.event.ContainerListener[]'
      */
@@ -1022,16 +1022,6 @@ export declare class ContainerClass extends JavaClass {
      */
     getComponentListenersSync(): (java_awt_event_ComponentListener | null)[] | null;
     /**
-     * @param var0 original type: 'java.beans.PropertyChangeListener'
-     * @return original return type: 'void'
-     */
-    addPropertyChangeListener(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.beans.PropertyChangeListener'
-     * @return original return type: 'void'
-     */
-    addPropertyChangeListenerSync(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.beans.PropertyChangeListener'
      * @return original return type: 'void'
@@ -1043,6 +1033,16 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'void'
      */
     addPropertyChangeListenerSync(var0: string | null, var1: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
+    /**
+     * @param var0 original type: 'java.beans.PropertyChangeListener'
+     * @return original return type: 'void'
+     */
+    addPropertyChangeListener(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.beans.PropertyChangeListener'
+     * @return original return type: 'void'
+     */
+    addPropertyChangeListenerSync(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -1060,6 +1060,16 @@ export declare class ContainerClass extends JavaClass {
      */
     getCursorSync(): java_awt_Cursor | null;
     /**
+     * @param var0 original type: 'java.awt.image.ImageProducer'
+     * @return original return type: 'java.awt.Image'
+     */
+    createImage(var0: java_awt_image_ImageProducer | JavaInterfaceProxy<java_awt_image_ImageProducerInterface> | null): Promise<java_awt_Image | null>;
+    /**
+     * @param var0 original type: 'java.awt.image.ImageProducer'
+     * @return original return type: 'java.awt.Image'
+     */
+    createImageSync(var0: java_awt_image_ImageProducer | JavaInterfaceProxy<java_awt_image_ImageProducerInterface> | null): java_awt_Image | null;
+    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'java.awt.Image'
@@ -1071,16 +1081,6 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'java.awt.Image'
      */
     createImageSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_awt_Image | null;
-    /**
-     * @param var0 original type: 'java.awt.image.ImageProducer'
-     * @return original return type: 'java.awt.Image'
-     */
-    createImage(var0: java_awt_image_ImageProducer | JavaInterfaceProxy<java_awt_image_ImageProducerInterface> | null): Promise<java_awt_Image | null>;
-    /**
-     * @param var0 original type: 'java.awt.image.ImageProducer'
-     * @return original return type: 'java.awt.Image'
-     */
-    createImageSync(var0: java_awt_image_ImageProducer | JavaInterfaceProxy<java_awt_image_ImageProducerInterface> | null): java_awt_Image | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'boolean'
@@ -1162,27 +1162,19 @@ export declare class ContainerClass extends JavaClass {
      */
     getFocusListenersSync(): (java_awt_event_FocusListener | null)[] | null;
     /**
-     * @param var0 original type: 'java.awt.Dimension'
-     * @return original return type: 'void'
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'java.awt.ImageCapabilities'
+     * @return original return type: 'java.awt.image.VolatileImage'
      */
-    resize(var0: java_awt_Dimension | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.awt.Dimension'
-     * @return original return type: 'void'
-     */
-    resizeSync(var0: java_awt_Dimension | null): void;
+    createVolatileImage(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_awt_ImageCapabilities | null): Promise<java_awt_image_VolatileImage | null>;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
-     * @return original return type: 'void'
+     * @param var2 original type: 'java.awt.ImageCapabilities'
+     * @return original return type: 'java.awt.image.VolatileImage'
      */
-    resize(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    resizeSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): void;
+    createVolatileImageSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_awt_ImageCapabilities | null): java_awt_image_VolatileImage | null;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
@@ -1198,17 +1190,25 @@ export declare class ContainerClass extends JavaClass {
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'java.awt.ImageCapabilities'
-     * @return original return type: 'java.awt.image.VolatileImage'
+     * @return original return type: 'void'
      */
-    createVolatileImage(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_awt_ImageCapabilities | null): Promise<java_awt_image_VolatileImage | null>;
+    resize(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<void>;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
-     * @param var2 original type: 'java.awt.ImageCapabilities'
-     * @return original return type: 'java.awt.image.VolatileImage'
+     * @return original return type: 'void'
      */
-    createVolatileImageSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_awt_ImageCapabilities | null): java_awt_image_VolatileImage | null;
+    resizeSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): void;
+    /**
+     * @param var0 original type: 'java.awt.Dimension'
+     * @return original return type: 'void'
+     */
+    resize(var0: java_awt_Dimension | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.awt.Dimension'
+     * @return original return type: 'void'
+     */
+    resizeSync(var0: java_awt_Dimension | null): void;
     /**
      * @param var0 original type: 'java.awt.Event'
      * @param var1 original type: 'java.lang.Object'
@@ -1294,6 +1294,14 @@ export declare class ContainerClass extends JavaClass {
      */
     setPreferredSizeSync(var0: java_awt_Dimension | null): void;
     /**
+     * @return original return type: 'void'
+     */
+    enable(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    enableSync(): void;
+    /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'void'
      */
@@ -1303,14 +1311,6 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'void'
      */
     enableSync(var0: java_lang_Boolean | boolean): void;
-    /**
-     * @return original return type: 'void'
-     */
-    enable(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    enableSync(): void;
     /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'java.awt.Point'
@@ -1393,6 +1393,34 @@ export declare class ContainerClass extends JavaClass {
     firePropertyChangeSync(var0: string | null, var1: java_lang_Double | number, var2: java_lang_Double | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'char'
+     * @param var2 original type: 'char'
+     * @return original return type: 'void'
+     */
+    firePropertyChange(var0: string | null, var1: string | null, var2: string | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'char'
+     * @param var2 original type: 'char'
+     * @return original return type: 'void'
+     */
+    firePropertyChangeSync(var0: string | null, var1: string | null, var2: string | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'short'
+     * @param var2 original type: 'short'
+     * @return original return type: 'void'
+     */
+    firePropertyChange(var0: string | null, var1: java_lang_Short | number, var2: java_lang_Short | number): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'short'
+     * @param var2 original type: 'short'
+     * @return original return type: 'void'
+     */
+    firePropertyChangeSync(var0: string | null, var1: java_lang_Short | number, var2: java_lang_Short | number): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'byte'
      * @param var2 original type: 'byte'
      * @return original return type: 'void'
@@ -1419,34 +1447,6 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'void'
      */
     firePropertyChangeSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'short'
-     * @param var2 original type: 'short'
-     * @return original return type: 'void'
-     */
-    firePropertyChange(var0: string | null, var1: java_lang_Short | number, var2: java_lang_Short | number): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'short'
-     * @param var2 original type: 'short'
-     * @return original return type: 'void'
-     */
-    firePropertyChangeSync(var0: string | null, var1: java_lang_Short | number, var2: java_lang_Short | number): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'char'
-     * @param var2 original type: 'char'
-     * @return original return type: 'void'
-     */
-    firePropertyChange(var0: string | null, var1: string | null, var2: string | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'char'
-     * @param var2 original type: 'char'
-     * @return original return type: 'void'
-     */
-    firePropertyChangeSync(var0: string | null, var1: string | null, var2: string | null): void;
     /**
      * @param var0 original type: 'java.awt.event.MouseMotionListener'
      * @return original return type: 'void'
@@ -1502,6 +1502,16 @@ export declare class ContainerClass extends JavaClass {
      */
     isBackgroundSetSync(): boolean;
     /**
+     * @param var0 original type: 'java.awt.Point'
+     * @return original return type: 'java.awt.Component'
+     */
+    findComponentAt(var0: java_awt_Point | null): Promise<java_awt_Component | null>;
+    /**
+     * @param var0 original type: 'java.awt.Point'
+     * @return original return type: 'java.awt.Component'
+     */
+    findComponentAtSync(var0: java_awt_Point | null): java_awt_Component | null;
+    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'java.awt.Component'
@@ -1513,16 +1523,6 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'java.awt.Component'
      */
     findComponentAtSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_awt_Component | null;
-    /**
-     * @param var0 original type: 'java.awt.Point'
-     * @return original return type: 'java.awt.Component'
-     */
-    findComponentAt(var0: java_awt_Point | null): Promise<java_awt_Component | null>;
-    /**
-     * @param var0 original type: 'java.awt.Point'
-     * @return original return type: 'java.awt.Component'
-     */
-    findComponentAtSync(var0: java_awt_Point | null): java_awt_Component | null;
     /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'void'
@@ -1566,32 +1566,6 @@ export declare class ContainerClass extends JavaClass {
      */
     boundsSync(): java_awt_Rectangle | null;
     /**
-     * @return original return type: 'void'
-     */
-    repaint(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    repaintSync(): void;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
-     * @return original return type: 'void'
-     */
-    repaint(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
-     * @return original return type: 'void'
-     */
-    repaintSync(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
-    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -1617,6 +1591,32 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'void'
      */
     repaintSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @return original return type: 'void'
+     */
+    repaint(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @return original return type: 'void'
+     */
+    repaintSync(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
+    /**
+     * @return original return type: 'void'
+     */
+    repaint(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    repaintSync(): void;
     /**
      * @return original return type: 'java.awt.event.MouseMotionListener[]'
      */
@@ -1665,16 +1665,6 @@ export declare class ContainerClass extends JavaClass {
     getListenersSync(var0: java_lang_Class | null): (java_util_EventListener | null)[] | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -1693,6 +1683,16 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.awt.Dimension'
      */
@@ -1794,14 +1794,6 @@ export declare class ContainerClass extends JavaClass {
      */
     isDoubleBufferedSync(): boolean;
     /**
-     * @return original return type: 'java.awt.image.ColorModel'
-     */
-    getColorModel(): Promise<java_awt_image_ColorModel | null>;
-    /**
-     * @return original return type: 'java.awt.image.ColorModel'
-     */
-    getColorModelSync(): java_awt_image_ColorModel | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.beans.PropertyChangeListener[]'
      */
@@ -1819,6 +1811,14 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'java.beans.PropertyChangeListener[]'
      */
     getPropertyChangeListenersSync(): (java_beans_PropertyChangeListener | null)[] | null;
+    /**
+     * @return original return type: 'java.awt.image.ColorModel'
+     */
+    getColorModel(): Promise<java_awt_image_ColorModel | null>;
+    /**
+     * @return original return type: 'java.awt.image.ColorModel'
+     */
+    getColorModelSync(): java_awt_image_ColorModel | null;
     /**
      * @return original return type: 'boolean'
      */
@@ -1869,18 +1869,6 @@ export declare class ContainerClass extends JavaClass {
     disableSync(): void;
     /**
      * @param var0 original type: 'java.awt.Image'
-     * @param var1 original type: 'java.awt.image.ImageObserver'
-     * @return original return type: 'boolean'
-     */
-    prepareImage(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.awt.Image'
-     * @param var1 original type: 'java.awt.image.ImageObserver'
-     * @return original return type: 'boolean'
-     */
-    prepareImageSync(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): boolean;
-    /**
-     * @param var0 original type: 'java.awt.Image'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
      * @param var3 original type: 'java.awt.image.ImageObserver'
@@ -1895,6 +1883,18 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     prepareImageSync(var0: java_awt_Image | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): boolean;
+    /**
+     * @param var0 original type: 'java.awt.Image'
+     * @param var1 original type: 'java.awt.image.ImageObserver'
+     * @return original return type: 'boolean'
+     */
+    prepareImage(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.awt.Image'
+     * @param var1 original type: 'java.awt.image.ImageObserver'
+     * @return original return type: 'boolean'
+     */
+    prepareImageSync(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): boolean;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
@@ -2410,6 +2410,14 @@ export declare class ContainerClass extends JavaClass {
      */
     isFocusOwnerSync(): boolean;
     /**
+     * @return original return type: 'int'
+     */
+    getX(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    getXSync(): number;
+    /**
      * @return original return type: 'java.awt.Dimension'
      */
     getSize(): Promise<java_awt_Dimension | null>;
@@ -2430,11 +2438,11 @@ export declare class ContainerClass extends JavaClass {
     /**
      * @return original return type: 'int'
      */
-    getX(): Promise<number>;
+    getY(): Promise<number>;
     /**
      * @return original return type: 'int'
      */
-    getXSync(): number;
+    getYSync(): number;
     /**
      * @param var0 original type: 'java.awt.event.HierarchyBoundsListener'
      * @return original return type: 'void'
@@ -2445,14 +2453,6 @@ export declare class ContainerClass extends JavaClass {
      * @return original return type: 'void'
      */
     removeHierarchyBoundsListenerSync(var0: java_awt_event_HierarchyBoundsListener | JavaInterfaceProxy<java_awt_event_HierarchyBoundsListenerInterface> | null): void;
-    /**
-     * @return original return type: 'int'
-     */
-    getY(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    getYSync(): number;
     /**
      * @return original return type: 'java.awt.FocusTraversalPolicy'
      */
