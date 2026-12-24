@@ -1,6 +1,10 @@
 {
   "name": "raccoon-dcm4che-bridge-native-win32-x64",
   "version": "0.9.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chinlinlee/raccoon-dcm4che-bridge.git"
+  },
   "description": "OpenCV native library for raccoon-dcm4che-bridge on Windows x64",
   "os": [
     "win32"

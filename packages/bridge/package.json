@@ -2,6 +2,10 @@
   "name": "raccoon-dcm4che-bridge",
   "version": "0.9.0",
   "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chinlinlee/raccoon-dcm4che-bridge.git"
+  },
   "main": "src/index.js",
   "types": "src/index.d.ts",
   "scripts": {
