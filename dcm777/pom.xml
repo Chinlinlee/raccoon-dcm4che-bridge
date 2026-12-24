@@ -19,7 +19,7 @@
     <parent>
         <artifactId>dcm4che-parent</artifactId>
         <groupId>org.dcm4che</groupId>
-        <version>5.34.3</version>
+        <version>5.35.2</version>
     </parent>
 
     <groupId>org.github.chinlinlee.dcm777</groupId>

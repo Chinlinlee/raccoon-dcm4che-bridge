@@ -157,6 +157,14 @@ export declare class RenderedImageClass extends JavaClass {
      */
     getNumXTilesSync(): number;
     /**
+     * @return original return type: 'int'
+     */
+    getMinX(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    getMinXSync(): number;
+    /**
      * @return original return type: 'java.awt.image.Raster'
      */
     getData(): Promise<java_awt_image_Raster | null>;
@@ -174,14 +182,6 @@ export declare class RenderedImageClass extends JavaClass {
      * @return original return type: 'java.awt.image.Raster'
      */
     getDataSync(var0: java_awt_Rectangle | null): java_awt_image_Raster | null;
-    /**
-     * @return original return type: 'int'
-     */
-    getMinX(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    getMinXSync(): number;
     /**
      * @return original return type: 'int'
      */
@@ -276,6 +276,10 @@ export interface RenderedImageInterface {
      */
     getNumXTiles(): number;
     /**
+     * @return original return type: 'int'
+     */
+    getMinX(): number;
+    /**
      * @return original return type: 'java.awt.image.Raster'
      */
     getData(): java_awt_image_Raster | null;
@@ -284,10 +288,6 @@ export interface RenderedImageInterface {
      * @return original return type: 'java.awt.image.Raster'
      */
     getData(var0: java_awt_Rectangle | null): java_awt_image_Raster | null;
-    /**
-     * @return original return type: 'int'
-     */
-    getMinX(): number;
     /**
      * @return original return type: 'int'
      */

@@ -76,14 +76,6 @@ export declare class ChronologyClass extends JavaClass {
      */
     localDateTimeSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoLocalDateTime | null;
     /**
-     * @return original return type: 'boolean'
-     */
-    isIsoBased(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isIsoBasedSync(): boolean;
-    /**
      * @param var0 original type: 'java.util.Locale'
      * @return original return type: 'java.time.chrono.Chronology'
      */
@@ -182,6 +174,16 @@ export declare class ChronologyClass extends JavaClass {
      */
     prolepticYearSync(var0: java_time_chrono_Era | JavaInterfaceProxy<java_time_chrono_EraInterface> | null, var1: java_lang_Integer | number): number;
     /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    zonedDateTime(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    zonedDateTimeSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
+    /**
      * @param var0 original type: 'java.time.Instant'
      * @param var1 original type: 'java.time.ZoneId'
      * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
@@ -193,16 +195,6 @@ export declare class ChronologyClass extends JavaClass {
      * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
      */
     zonedDateTimeSync(var0: java_time_Instant | null, var1: java_time_ZoneId | null): java_time_chrono_ChronoZonedDateTime | null;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    zonedDateTime(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    zonedDateTimeSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
     /**
      * @return original return type: 'int'
      */
@@ -221,6 +213,28 @@ export declare class ChronologyClass extends JavaClass {
      * @return original return type: 'java.time.chrono.Chronology'
      */
     static ofSync(var0: string | null): Chronology | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
+     * @param var6 original type: 'java.time.ZoneOffset'
+     * @return original return type: 'long'
+     */
+    epochSecond(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_time_ZoneOffset | null): Promise<number>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
+     * @param var6 original type: 'java.time.ZoneOffset'
+     * @return original return type: 'long'
+     */
+    epochSecondSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_time_ZoneOffset | null): number;
     /**
      * @param var0 original type: 'java.time.chrono.Era'
      * @param var1 original type: 'int'
@@ -245,28 +259,6 @@ export declare class ChronologyClass extends JavaClass {
      * @return original return type: 'long'
      */
     epochSecondSync(var0: java_time_chrono_Era | JavaInterfaceProxy<java_time_chrono_EraInterface> | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_lang_Integer | number, var7: java_time_ZoneOffset | null): number;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
-     * @param var6 original type: 'java.time.ZoneOffset'
-     * @return original return type: 'long'
-     */
-    epochSecond(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_time_ZoneOffset | null): Promise<number>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
-     * @param var6 original type: 'java.time.ZoneOffset'
-     * @return original return type: 'long'
-     */
-    epochSecondSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_time_ZoneOffset | null): number;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalAccessor'
      * @return original return type: 'java.time.chrono.Chronology'
@@ -300,18 +292,6 @@ export declare class ChronologyClass extends JavaClass {
      */
     getCalendarTypeSync(): string | null;
     /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    dateYearDay(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<java_time_chrono_ChronoLocalDate | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    dateYearDaySync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_time_chrono_ChronoLocalDate | null;
-    /**
      * @param var0 original type: 'java.time.chrono.Era'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -325,6 +305,18 @@ export declare class ChronologyClass extends JavaClass {
      * @return original return type: 'java.time.chrono.ChronoLocalDate'
      */
     dateYearDaySync(var0: java_time_chrono_Era | JavaInterfaceProxy<java_time_chrono_EraInterface> | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): java_time_chrono_ChronoLocalDate | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    dateYearDay(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<java_time_chrono_ChronoLocalDate | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    dateYearDaySync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_time_chrono_ChronoLocalDate | null;
     /**
      * @param var0 original type: 'java.util.Map'
      * @param var1 original type: 'java.time.format.ResolverStyle'
@@ -438,10 +430,6 @@ export interface ChronologyInterface {
      */
     localDateTime?(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoLocalDateTime | null;
     /**
-     * @return original return type: 'boolean'
-     */
-    isIsoBased?(): boolean;
-    /**
      * @param var0 original type: 'java.time.temporal.ChronoField'
      * @return original return type: 'java.time.temporal.ValueRange'
      */
@@ -488,20 +476,31 @@ export interface ChronologyInterface {
      */
     prolepticYear(var0: java_time_chrono_Era | JavaInterfaceProxy<java_time_chrono_EraInterface> | null, var1: java_lang_Integer | number): number;
     /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    zonedDateTime?(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
+    /**
      * @param var0 original type: 'java.time.Instant'
      * @param var1 original type: 'java.time.ZoneId'
      * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
      */
     zonedDateTime?(var0: java_time_Instant | null, var1: java_time_ZoneId | null): java_time_chrono_ChronoZonedDateTime | null;
     /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    zonedDateTime?(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
-    /**
      * @return original return type: 'int'
      */
     hashCode(): number;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
+     * @param var6 original type: 'java.time.ZoneOffset'
+     * @return original return type: 'long'
+     */
+    epochSecond?(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_time_ZoneOffset | null): number;
     /**
      * @param var0 original type: 'java.time.chrono.Era'
      * @param var1 original type: 'int'
@@ -518,17 +517,6 @@ export interface ChronologyInterface {
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
-     * @param var6 original type: 'java.time.ZoneOffset'
-     * @return original return type: 'long'
-     */
-    epochSecond?(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number, var6: java_time_ZoneOffset | null): number;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
      * @return original return type: 'java.time.chrono.ChronoPeriod'
      */
     period?(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): java_time_chrono_ChronoPeriod | null;
@@ -537,6 +525,13 @@ export interface ChronologyInterface {
      */
     getCalendarType(): string | null;
     /**
+     * @param var0 original type: 'java.time.chrono.Era'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    dateYearDay?(var0: java_time_chrono_Era | JavaInterfaceProxy<java_time_chrono_EraInterface> | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): java_time_chrono_ChronoLocalDate | null;
+    /**
      * **Note: Although this method is marked as optional, it actually must be implemented.**
      *
      * @param var0 original type: 'int'
@@ -544,13 +539,6 @@ export interface ChronologyInterface {
      * @return original return type: 'java.time.chrono.ChronoLocalDate'
      */
     dateYearDay?(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_time_chrono_ChronoLocalDate | null;
-    /**
-     * @param var0 original type: 'java.time.chrono.Era'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    dateYearDay?(var0: java_time_chrono_Era | JavaInterfaceProxy<java_time_chrono_EraInterface> | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): java_time_chrono_ChronoLocalDate | null;
     /**
      * @param var0 original type: 'java.util.Map'
      * @param var1 original type: 'java.time.format.ResolverStyle'

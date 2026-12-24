@@ -23,16 +23,6 @@ export declare class PageAttributesClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -51,6 +41,16 @@ export declare class PageAttributesClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.awt.PageAttributes$OriginType'
      * @return original return type: 'void'
@@ -254,16 +254,6 @@ export declare class PageAttributesClass extends JavaClass {
      */
     setMediaSync(var0: java_awt_PageAttributes$MediaType | null): void;
     /**
-     * @param var0 original type: 'int[]'
-     * @return original return type: 'void'
-     */
-    setPrinterResolution(var0: (java_lang_Integer | number)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'int[]'
-     * @return original return type: 'void'
-     */
-    setPrinterResolutionSync(var0: (java_lang_Integer | number)[] | null): void;
-    /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
      */
@@ -274,6 +264,16 @@ export declare class PageAttributesClass extends JavaClass {
      */
     setPrinterResolutionSync(var0: java_lang_Integer | number): void;
     /**
+     * @param var0 original type: 'int[]'
+     * @return original return type: 'void'
+     */
+    setPrinterResolution(var0: (java_lang_Integer | number)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'int[]'
+     * @return original return type: 'void'
+     */
+    setPrinterResolutionSync(var0: (java_lang_Integer | number)[] | null): void;
+    /**
      * @param var0 original type: 'java.awt.PageAttributes'
      */
     constructor(var0: PageAttributesClass | null);
@@ -282,11 +282,6 @@ export declare class PageAttributesClass extends JavaClass {
      * @return original return type: 'java.awt.PageAttributes'
      */
     static newInstanceAsync(var0: PageAttributesClass | null): Promise<PageAttributes>;
-    constructor();
-    /**
-     * @return original return type: 'java.awt.PageAttributes'
-     */
-    static newInstanceAsync(): Promise<PageAttributes>;
     /**
      * @param var0 original type: 'java.awt.PageAttributes$ColorType'
      * @param var1 original type: 'java.awt.PageAttributes$MediaType'
@@ -306,6 +301,11 @@ export declare class PageAttributesClass extends JavaClass {
      * @return original return type: 'java.awt.PageAttributes'
      */
     static newInstanceAsync(var0: java_awt_PageAttributes$ColorType | null, var1: java_awt_PageAttributes$MediaType | null, var2: java_awt_PageAttributes$OrientationRequestedType | null, var3: java_awt_PageAttributes$OriginType | null, var4: java_awt_PageAttributes$PrintQualityType | null, var5: (java_lang_Integer | number)[] | null): Promise<PageAttributes>;
+    constructor();
+    /**
+     * @return original return type: 'java.awt.PageAttributes'
+     */
+    static newInstanceAsync(): Promise<PageAttributes>;
 }
 declare const PageAttributes_base: typeof PageAttributesClass;
 /**

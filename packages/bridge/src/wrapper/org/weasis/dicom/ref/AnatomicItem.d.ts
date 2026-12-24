@@ -31,6 +31,14 @@ export declare class AnatomicItemClass extends JavaClass {
      */
     getCodeValueSync(): string | null;
     /**
+     * @return original return type: 'boolean'
+     */
+    isContextGroupExtension(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isContextGroupExtensionSync(): boolean;
+    /**
      * @return original return type: 'java.lang.String'
      */
     getCodeMeaning(): Promise<string | null>;
@@ -71,6 +79,10 @@ export interface AnatomicItemInterface {
      * @return original return type: 'java.lang.String'
      */
     getCodeValue(): string | null;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isContextGroupExtension?(): boolean;
     /**
      * @return original return type: 'java.lang.String'
      */

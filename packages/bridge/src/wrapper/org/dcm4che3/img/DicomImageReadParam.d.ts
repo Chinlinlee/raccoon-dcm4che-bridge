@@ -241,6 +241,14 @@ export declare class DicomImageReadParamClass extends JavaClass {
      */
     getControllerSync(): javax_imageio_IIOParamController | null;
     /**
+     * @return original return type: 'java.util.Optional'
+     */
+    getApplySupplementalPalette(): Promise<java_util_Optional | null>;
+    /**
+     * @return original return type: 'java.util.Optional'
+     */
+    getApplySupplementalPaletteSync(): java_util_Optional | null;
+    /**
      * @return original return type: 'int'
      */
     getWindowIndex(): Promise<number>;
@@ -312,16 +320,6 @@ export declare class DicomImageReadParamClass extends JavaClass {
     getInverseLutSync(): java_util_Optional | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -340,6 +338,16 @@ export declare class DicomImageReadParamClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.awt.image.BufferedImage'
      */
@@ -374,6 +382,16 @@ export declare class DicomImageReadParamClass extends JavaClass {
      * @return original return type: 'java.util.Optional'
      */
     getApplyPixelPaddingSync(): java_util_Optional | null;
+    /**
+     * @param var0 original type: 'java.lang.Integer'
+     * @return original return type: 'void'
+     */
+    setOutputBits(var0: java_lang_Integer | number | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.Integer'
+     * @return original return type: 'void'
+     */
+    setOutputBitsSync(var0: java_lang_Integer | number | null): void;
     /**
      * @return original return type: 'void'
      */
@@ -439,6 +457,16 @@ export declare class DicomImageReadParamClass extends JavaClass {
      */
     setSourceBandsSync(var0: (java_lang_Integer | number)[] | null): void;
     /**
+     * @param var0 original type: 'java.lang.Boolean'
+     * @return original return type: 'void'
+     */
+    setApplySupplementalPalette(var0: java_lang_Boolean | boolean | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.Boolean'
+     * @return original return type: 'void'
+     */
+    setApplySupplementalPaletteSync(var0: java_lang_Boolean | boolean | null): void;
+    /**
      * @return original return type: 'int'
      */
     getOverlayActivationMask(): Promise<number>;
@@ -472,6 +500,14 @@ export declare class DicomImageReadParamClass extends JavaClass {
      * @return original return type: 'void'
      */
     setVoiLutShapeSync(var0: org_weasis_opencv_op_lut_LutShape | null): void;
+    /**
+     * @return original return type: 'java.util.Optional'
+     */
+    getOutputBits(): Promise<java_util_Optional | null>;
+    /**
+     * @return original return type: 'java.util.Optional'
+     */
+    getOutputBitsSync(): java_util_Optional | null;
     /**
      * @return original return type: 'int'
      */
@@ -567,6 +603,14 @@ export declare class DicomImageReadParamClass extends JavaClass {
      */
     getSourceRegionSync(): java_awt_Rectangle | null;
     /**
+     * @return original return type: 'java.util.Optional'
+     */
+    getFillOutsideLutRange(): Promise<java_util_Optional | null>;
+    /**
+     * @return original return type: 'java.util.Optional'
+     */
+    getFillOutsideLutRangeSync(): java_util_Optional | null;
+    /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
      */
@@ -576,14 +620,6 @@ export declare class DicomImageReadParamClass extends JavaClass {
      * @return original return type: 'void'
      */
     setOverlayActivationMaskSync(var0: java_lang_Integer | number): void;
-    /**
-     * @return original return type: 'java.util.Optional'
-     */
-    getFillOutsideLutRange(): Promise<java_util_Optional | null>;
-    /**
-     * @return original return type: 'java.util.Optional'
-     */
-    getFillOutsideLutRangeSync(): java_util_Optional | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
@@ -633,14 +669,6 @@ export declare class DicomImageReadParamClass extends JavaClass {
      */
     getReleaseImageAfterProcessingSync(): java_util_Optional | null;
     /**
-     * @return original return type: 'java.util.OptionalDouble'
-     */
-    getLevelMax(): Promise<java_util_OptionalDouble | null>;
-    /**
-     * @return original return type: 'java.util.OptionalDouble'
-     */
-    getLevelMaxSync(): java_util_OptionalDouble | null;
-    /**
      * @param var0 original type: 'javax.imageio.IIOParamController'
      * @return original return type: 'void'
      */
@@ -650,6 +678,14 @@ export declare class DicomImageReadParamClass extends JavaClass {
      * @return original return type: 'void'
      */
     setControllerSync(var0: javax_imageio_IIOParamController | JavaInterfaceProxy<javax_imageio_IIOParamControllerInterface> | null): void;
+    /**
+     * @return original return type: 'java.util.OptionalDouble'
+     */
+    getLevelMax(): Promise<java_util_OptionalDouble | null>;
+    /**
+     * @return original return type: 'java.util.OptionalDouble'
+     */
+    getLevelMaxSync(): java_util_OptionalDouble | null;
     /**
      * @return original return type: 'int'
      */

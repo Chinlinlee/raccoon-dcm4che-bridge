@@ -18,16 +18,6 @@ export declare class AuditMessages$ParticipantObjectTypeCodeRoleClass extends Ja
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -46,6 +36,16 @@ export declare class AuditMessages$ParticipantObjectTypeCodeRoleClass extends Ja
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'int'
      */
@@ -87,15 +87,7 @@ export declare class AuditMessages$ParticipantObjectTypeCodeRoleClass extends Ja
     /**
      * Original type: 'java.lang.String'
      */
-    static readonly Table: string | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
     static readonly Query: string | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
-    static readonly Report: string | null;
     /**
      * Original type: 'java.lang.String'
      */
@@ -103,19 +95,7 @@ export declare class AuditMessages$ParticipantObjectTypeCodeRoleClass extends Ja
     /**
      * Original type: 'java.lang.String'
      */
-    static readonly Resource: string | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
-    static readonly Patient: string | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
     static readonly RoutingCriteria: string | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
-    static readonly Doctor: string | null;
     /**
      * Original type: 'java.lang.String'
      */
@@ -124,10 +104,6 @@ export declare class AuditMessages$ParticipantObjectTypeCodeRoleClass extends Ja
      * Original type: 'java.lang.String'
      */
     static readonly SecurityGranualarityDefinition: string | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
-    static readonly Provider: string | null;
     /**
      * Original type: 'java.lang.String'
      */
@@ -143,23 +119,11 @@ export declare class AuditMessages$ParticipantObjectTypeCodeRoleClass extends Ja
     /**
      * Original type: 'java.lang.String'
      */
-    static readonly Schedule: string | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
     static readonly Guarantor: string | null;
     /**
      * Original type: 'java.lang.String'
      */
     static readonly List: string | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
-    static readonly JobStream: string | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
-    static readonly ReportDestination: string | null;
     /**
      * Original type: 'java.lang.String'
      */
@@ -171,16 +135,7 @@ export declare class AuditMessages$ParticipantObjectTypeCodeRoleClass extends Ja
     /**
      * Original type: 'java.lang.String'
      */
-    static readonly Location: string | null;
-    /**
-     * Original type: 'java.lang.String'
-     */
     static readonly SecurityResource: string | null;
-    constructor();
-    /**
-     * @return original return type: 'org.dcm4che3.audit.AuditMessages$ParticipantObjectTypeCodeRole'
-     */
-    static newInstanceAsync(): Promise<AuditMessages$ParticipantObjectTypeCodeRole>;
     /**
      * Original type: 'java.lang.String'
      */
@@ -188,7 +143,52 @@ export declare class AuditMessages$ParticipantObjectTypeCodeRoleClass extends Ja
     /**
      * Original type: 'java.lang.String'
      */
+    static readonly Table: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly Report: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly Resource: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly Patient: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly Doctor: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly Provider: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
     static readonly DataSource: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly Schedule: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly JobStream: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly ReportDestination: string | null;
+    /**
+     * Original type: 'java.lang.String'
+     */
+    static readonly Location: string | null;
+    constructor();
+    /**
+     * @return original return type: 'org.dcm4che3.audit.AuditMessages$ParticipantObjectTypeCodeRole'
+     */
+    static newInstanceAsync(): Promise<AuditMessages$ParticipantObjectTypeCodeRole>;
 }
 declare const AuditMessages$ParticipantObjectTypeCodeRole_base: typeof AuditMessages$ParticipantObjectTypeCodeRoleClass;
 /**

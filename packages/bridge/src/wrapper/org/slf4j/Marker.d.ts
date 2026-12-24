@@ -53,6 +53,14 @@ export declare class MarkerClass extends JavaClass {
      */
     getNameSync(): string | null;
     /**
+     * @return original return type: 'boolean'
+     */
+    hasChildren(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasChildrenSync(): boolean;
+    /**
      * @return original return type: 'int'
      */
     hashCode(): Promise<number>;
@@ -63,11 +71,11 @@ export declare class MarkerClass extends JavaClass {
     /**
      * @return original return type: 'boolean'
      */
-    hasChildren(): Promise<boolean>;
+    hasReferences(): Promise<boolean>;
     /**
      * @return original return type: 'boolean'
      */
-    hasChildrenSync(): boolean;
+    hasReferencesSync(): boolean;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
@@ -78,14 +86,6 @@ export declare class MarkerClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasReferences(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasReferencesSync(): boolean;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @return original return type: 'boolean'
@@ -141,22 +141,22 @@ export interface MarkerInterface {
      */
     getName(): string | null;
     /**
+     * @return original return type: 'boolean'
+     */
+    hasChildren(): boolean;
+    /**
      * @return original return type: 'int'
      */
     hashCode(): number;
     /**
      * @return original return type: 'boolean'
      */
-    hasChildren(): boolean;
+    hasReferences(): boolean;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
      */
     equals(var0: BasicOrJavaType | null): boolean;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasReferences(): boolean;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @return original return type: 'boolean'

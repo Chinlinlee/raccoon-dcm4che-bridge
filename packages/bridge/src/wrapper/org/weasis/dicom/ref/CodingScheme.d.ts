@@ -20,16 +20,6 @@ export declare class CodingSchemeClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -48,6 +38,16 @@ export declare class CodingSchemeClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.weasis.dicom.ref.CodingScheme'
@@ -86,6 +86,16 @@ export declare class CodingSchemeClass extends JavaClass {
      * @return original return type: 'void'
      */
     notifyAllSync(): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.util.Optional'
+     */
+    static fromDesignator(var0: string | null): Promise<java_util_Optional | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.util.Optional'
+     */
+    static fromDesignatorSync(var0: string | null): java_util_Optional | null;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'int'
@@ -154,6 +164,16 @@ export declare class CodingSchemeClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getCodeNameSync(): string | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.util.Optional'
+     */
+    static fromUid(var0: string | null): Promise<java_util_Optional | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.util.Optional'
+     */
+    static fromUidSync(var0: string | null): java_util_Optional | null;
     /**
      * @return original return type: 'int'
      */
@@ -387,6 +407,10 @@ export declare class CodingSchemeClass extends JavaClass {
     /**
      * Original type: 'org.weasis.dicom.ref.CodingScheme'
      */
+    static readonly UNKNOWN: CodingSchemeClass | null;
+    /**
+     * Original type: 'org.weasis.dicom.ref.CodingScheme'
+     */
     static readonly RRID: CodingSchemeClass | null;
     /**
      * Original type: 'org.weasis.dicom.ref.CodingScheme'
@@ -396,30 +420,6 @@ export declare class CodingSchemeClass extends JavaClass {
      * Original type: 'org.weasis.dicom.ref.CodingScheme'
      */
     static readonly NEU: CodingSchemeClass | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.util.Optional'
-     */
-    static fromDesignator(var0: string | null): Promise<java_util_Optional | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.util.Optional'
-     */
-    static fromDesignatorSync(var0: string | null): java_util_Optional | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.util.Optional'
-     */
-    static fromUid(var0: string | null): Promise<java_util_Optional | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.util.Optional'
-     */
-    static fromUidSync(var0: string | null): java_util_Optional | null;
-    /**
-     * Original type: 'org.weasis.dicom.ref.CodingScheme'
-     */
-    static readonly UNKNOWN: CodingSchemeClass | null;
 }
 declare const CodingScheme_base: typeof CodingSchemeClass;
 /**

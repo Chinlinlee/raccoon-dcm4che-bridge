@@ -39,16 +39,6 @@ export declare class DataFlavorClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -67,6 +57,16 @@ export declare class DataFlavorClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.lang.Class'
      */
@@ -100,16 +100,6 @@ export declare class DataFlavorClass extends JavaClass {
      */
     getSubTypeSync(): string | null;
     /**
-     * @param var0 original type: 'java.awt.datatransfer.DataFlavor'
-     * @return original return type: 'boolean'
-     */
-    isMimeTypeEqual(var0: DataFlavorClass | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.awt.datatransfer.DataFlavor'
-     * @return original return type: 'boolean'
-     */
-    isMimeTypeEqualSync(var0: DataFlavorClass | null): boolean;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'boolean'
      */
@@ -119,6 +109,16 @@ export declare class DataFlavorClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     isMimeTypeEqualSync(var0: string | null): boolean;
+    /**
+     * @param var0 original type: 'java.awt.datatransfer.DataFlavor'
+     * @return original return type: 'boolean'
+     */
+    isMimeTypeEqual(var0: DataFlavorClass | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.awt.datatransfer.DataFlavor'
+     * @return original return type: 'boolean'
+     */
+    isMimeTypeEqualSync(var0: DataFlavorClass | null): boolean;
     /**
      * @return original return type: 'void'
      */
@@ -300,16 +300,6 @@ export declare class DataFlavorClass extends JavaClass {
      */
     isFlavorRemoteObjectTypeSync(): boolean;
     /**
-     * @param var0 original type: 'java.lang.Object'
-     * @return original return type: 'boolean'
-     */
-    equals(var0: BasicOrJavaType | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.lang.Object'
-     * @return original return type: 'boolean'
-     */
-    equalsSync(var0: BasicOrJavaType | null): boolean;
-    /**
      * @param var0 original type: 'java.awt.datatransfer.DataFlavor'
      * @return original return type: 'boolean'
      */
@@ -319,6 +309,16 @@ export declare class DataFlavorClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     equalsSync(var0: DataFlavorClass | null): boolean;
+    /**
+     * @param var0 original type: 'java.lang.Object'
+     * @return original return type: 'boolean'
+     */
+    equals(var0: BasicOrJavaType | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.Object'
+     * @return original return type: 'boolean'
+     */
+    equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'boolean'
@@ -396,22 +396,6 @@ export declare class DataFlavorClass extends JavaClass {
      */
     static readonly fragmentHtmlFlavor: DataFlavorClass | null;
     /**
-     * @param var0 original type: 'java.lang.Class'
-     * @param var1 original type: 'java.lang.String'
-     */
-    constructor(var0: java_lang_Class | null, var1: string | null);
-    /**
-     * @param var0 original type: 'java.lang.Class'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.awt.datatransfer.DataFlavor'
-     */
-    static newInstanceAsync(var0: java_lang_Class | null, var1: string | null): Promise<DataFlavor>;
-    constructor();
-    /**
-     * @return original return type: 'java.awt.datatransfer.DataFlavor'
-     */
-    static newInstanceAsync(): Promise<DataFlavor>;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      */
@@ -422,6 +406,11 @@ export declare class DataFlavorClass extends JavaClass {
      * @return original return type: 'java.awt.datatransfer.DataFlavor'
      */
     static newInstanceAsync(var0: string | null, var1: string | null): Promise<DataFlavor>;
+    constructor();
+    /**
+     * @return original return type: 'java.awt.datatransfer.DataFlavor'
+     */
+    static newInstanceAsync(): Promise<DataFlavor>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -435,6 +424,17 @@ export declare class DataFlavorClass extends JavaClass {
      * @return original return type: 'java.awt.datatransfer.DataFlavor'
      */
     static newInstanceAsync(var0: string | null, var1: string | null, var2: java_lang_ClassLoader | null): Promise<DataFlavor>;
+    /**
+     * @param var0 original type: 'java.lang.Class'
+     * @param var1 original type: 'java.lang.String'
+     */
+    constructor(var0: java_lang_Class | null, var1: string | null);
+    /**
+     * @param var0 original type: 'java.lang.Class'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.awt.datatransfer.DataFlavor'
+     */
+    static newInstanceAsync(var0: java_lang_Class | null, var1: string | null): Promise<DataFlavor>;
     /**
      * @param var0 original type: 'java.lang.String'
      */

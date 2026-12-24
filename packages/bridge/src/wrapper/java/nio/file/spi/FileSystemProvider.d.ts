@@ -76,16 +76,6 @@ export declare class FileSystemProviderClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -104,6 +94,16 @@ export declare class FileSystemProviderClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.nio.file.Path'
      * @param var1 original type: 'java.lang.Class'
@@ -440,32 +440,6 @@ export declare class FileSystemProviderClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
-    /**
-     * @param var0 original type: 'java.nio.file.Path'
-     * @param var1 original type: 'java.nio.file.LinkOption[]'
-     * @return original return type: 'boolean'
-     */
-    exists(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: (java_nio_file_LinkOption | null)[] | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.nio.file.Path'
-     * @param var1 original type: 'java.nio.file.LinkOption[]'
-     * @return original return type: 'boolean'
-     */
-    existsSync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: (java_nio_file_LinkOption | null)[] | null): boolean;
-    /**
-     * @param var0 original type: 'java.nio.file.Path'
-     * @param var1 original type: 'java.lang.Class'
-     * @param var2 original type: 'java.nio.file.LinkOption[]'
-     * @return original return type: 'java.nio.file.attribute.BasicFileAttributes'
-     */
-    readAttributesIfExists(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_lang_Class | null, var2: (java_nio_file_LinkOption | null)[] | null): Promise<java_nio_file_attribute_BasicFileAttributes | null>;
-    /**
-     * @param var0 original type: 'java.nio.file.Path'
-     * @param var1 original type: 'java.lang.Class'
-     * @param var2 original type: 'java.nio.file.LinkOption[]'
-     * @return original return type: 'java.nio.file.attribute.BasicFileAttributes'
-     */
-    readAttributesIfExistsSync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: java_lang_Class | null, var2: (java_nio_file_LinkOption | null)[] | null): java_nio_file_attribute_BasicFileAttributes | null;
 }
 declare const FileSystemProvider_base: typeof FileSystemProviderClass;
 /**

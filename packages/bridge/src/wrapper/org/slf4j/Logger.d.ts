@@ -18,35 +18,91 @@ export declare class LoggerClass extends JavaClass {
      */
     getNameSync(): string | null;
     /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @param var3 original type: 'java.lang.Object'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): Promise<void>;
+    debug(var0: string | null, var1: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    debugSync(var0: string | null, var1: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @param var3 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debugSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
+    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): Promise<void>;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    debugSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    debug(var0: string | null, var1: java_lang_Throwable | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    debugSync(var0: string | null, var1: java_lang_Throwable | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
      * @param var2 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): Promise<void>;
+    debug(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    debugSync(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    debug(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    debugSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    debug(var0: string | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    debugSync(var0: string | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Throwable'
      * @return original return type: 'void'
      */
-    debugSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
+    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    debugSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -64,89 +120,33 @@ export declare class LoggerClass extends JavaClass {
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    debugSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    debug(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    debugSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
      * @param var2 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debug(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): Promise<void>;
+    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): Promise<void>;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debugSync(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    debug(var0: string | null, var1: BasicOrJavaType | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    debugSync(var0: string | null, var1: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    debug(var0: string | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    debugSync(var0: string | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    debug(var0: string | null, var1: java_lang_Throwable | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    debugSync(var0: string | null, var1: java_lang_Throwable | null): void;
+    debugSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object'
+     * @param var3 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): Promise<void>;
+    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): Promise<void>;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object'
+     * @param var3 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debugSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    debugSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
     /**
      * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
      */
@@ -190,22 +190,6 @@ export declare class LoggerClass extends JavaClass {
      */
     isWarnEnabledSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null): boolean;
     /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @param var3 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @param var3 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    errorSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.Throwable'
      * @return original return type: 'void'
@@ -218,59 +202,17 @@ export declare class LoggerClass extends JavaClass {
      */
     errorSync(var0: string | null, var1: java_lang_Throwable | null): void;
     /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
      * @return original return type: 'void'
      */
-    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    errorSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: (BasicOrJavaType | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    errorSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    errorSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
+    error(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
+     * @param var1 original type: 'java.lang.Object[]'
      * @return original return type: 'void'
      */
-    error(var0: string | null, var1: BasicOrJavaType | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    errorSync(var0: string | null, var1: BasicOrJavaType | null): void;
+    errorSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
@@ -283,16 +225,16 @@ export declare class LoggerClass extends JavaClass {
     errorSync(var0: string | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
+     * @param var1 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    error(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
+    error(var0: string | null, var1: BasicOrJavaType | null): Promise<void>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
+     * @param var1 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    errorSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    errorSync(var0: string | null, var1: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.Object'
@@ -310,6 +252,64 @@ export declare class LoggerClass extends JavaClass {
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    errorSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: (BasicOrJavaType | null)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    errorSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object'
+     * @param var3 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object'
+     * @param var3 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    errorSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    errorSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
     error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): Promise<void>;
@@ -319,6 +319,24 @@ export declare class LoggerClass extends JavaClass {
      * @return original return type: 'void'
      */
     errorSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    /**
+     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
+     */
+    atTrace(): Promise<org_slf4j_spi_LoggingEventBuilder | null>;
+    /**
+     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
+     */
+    atTraceSync(): org_slf4j_spi_LoggingEventBuilder | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    warn(var0: string | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    warnSync(var0: string | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -358,19 +376,29 @@ export declare class LoggerClass extends JavaClass {
      */
     warnSync(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
     /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
      * @return original return type: 'void'
      */
-    warn(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): Promise<void>;
+    warn(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
     /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
      * @return original return type: 'void'
      */
-    warnSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
+    warnSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    warn(var0: string | null, var1: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    warnSync(var0: string | null, var1: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -416,133 +444,19 @@ export declare class LoggerClass extends JavaClass {
      */
     warnSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    warn(var0: string | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    warnSync(var0: string | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    warn(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    warnSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    warn(var0: string | null, var1: BasicOrJavaType | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    warnSync(var0: string | null, var1: BasicOrJavaType | null): void;
-    /**
-     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
-     */
-    atTrace(): Promise<org_slf4j_spi_LoggingEventBuilder | null>;
-    /**
-     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
-     */
-    atTraceSync(): org_slf4j_spi_LoggingEventBuilder | null;
-    /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    traceSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    trace(var0: string | null, var1: BasicOrJavaType | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    traceSync(var0: string | null, var1: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
      * @param var2 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    trace(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): Promise<void>;
+    warn(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): Promise<void>;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    traceSync(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    trace(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    traceSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    trace(var0: string | null, var1: java_lang_Throwable | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    traceSync(var0: string | null, var1: java_lang_Throwable | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    trace(var0: string | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    traceSync(var0: string | null): void;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    traceSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    warnSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -557,6 +471,18 @@ export declare class LoggerClass extends JavaClass {
      * @return original return type: 'void'
      */
     traceSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    trace(var0: string | null, var1: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    traceSync(var0: string | null, var1: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -574,6 +500,54 @@ export declare class LoggerClass extends JavaClass {
      */
     traceSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    trace(var0: string | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    traceSync(var0: string | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    traceSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    traceSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    trace(var0: string | null, var1: java_lang_Throwable | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    traceSync(var0: string | null, var1: java_lang_Throwable | null): void;
+    /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.Object[]'
@@ -587,6 +561,32 @@ export declare class LoggerClass extends JavaClass {
      * @return original return type: 'void'
      */
     traceSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    trace(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    traceSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    trace(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    traceSync(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.event.Level'
      * @return original return type: 'boolean'
@@ -662,14 +662,6 @@ export declare class LoggerClass extends JavaClass {
      */
     isTraceEnabledSync(): boolean;
     /**
-     * @return original return type: 'boolean'
-     */
-    isDebugEnabled(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isDebugEnabledSync(): boolean;
-    /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @return original return type: 'boolean'
      */
@@ -680,13 +672,13 @@ export declare class LoggerClass extends JavaClass {
      */
     isDebugEnabledSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null): boolean;
     /**
-     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
+     * @return original return type: 'boolean'
      */
-    atDebug(): Promise<org_slf4j_spi_LoggingEventBuilder | null>;
+    isDebugEnabled(): Promise<boolean>;
     /**
-     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
+     * @return original return type: 'boolean'
      */
-    atDebugSync(): org_slf4j_spi_LoggingEventBuilder | null;
+    isDebugEnabledSync(): boolean;
     /**
      * @param var0 original type: 'org.slf4j.event.Level'
      * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
@@ -698,43 +690,13 @@ export declare class LoggerClass extends JavaClass {
      */
     atLevelSync(var0: org_slf4j_event_Level | null): org_slf4j_spi_LoggingEventBuilder | null;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @param var2 original type: 'java.lang.Object'
-     * @return original return type: 'void'
+     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
      */
-    info(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): Promise<void>;
+    atDebug(): Promise<org_slf4j_spi_LoggingEventBuilder | null>;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @param var2 original type: 'java.lang.Object'
-     * @return original return type: 'void'
+     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
      */
-    infoSync(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    info(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    infoSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    info(var0: string | null, var1: java_lang_Throwable | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    infoSync(var0: string | null, var1: java_lang_Throwable | null): void;
+    atDebugSync(): org_slf4j_spi_LoggingEventBuilder | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.Object'
@@ -760,17 +722,19 @@ export declare class LoggerClass extends JavaClass {
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
+     * @param var2 original type: 'java.lang.Object'
+     * @param var3 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    info(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): Promise<void>;
+    info(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): Promise<void>;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
+     * @param var2 original type: 'java.lang.Object'
+     * @param var3 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    infoSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
+    infoSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -788,19 +752,17 @@ export declare class LoggerClass extends JavaClass {
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @param var3 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Throwable'
      * @return original return type: 'void'
      */
-    info(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): Promise<void>;
+    info(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): Promise<void>;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @param var3 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Throwable'
      * @return original return type: 'void'
      */
-    infoSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
+    infoSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -828,6 +790,44 @@ export declare class LoggerClass extends JavaClass {
      */
     infoSync(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    info(var0: string | null, var1: java_lang_Throwable | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    infoSync(var0: string | null, var1: java_lang_Throwable | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    info(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    infoSync(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    info(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    infoSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    /**
      * Original type: 'java.lang.String'
      */
     static readonly ROOT_LOGGER_NAME: string | null;
@@ -849,20 +849,48 @@ export interface LoggerInterface {
      */
     getName(): string | null;
     /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @param var3 original type: 'java.lang.Object'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
+    debug(var0: string | null, var1: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    debug(var0: string | null, var1: java_lang_Throwable | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
      * @param var2 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
+    debug(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    debug(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    debug(var0: string | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -873,46 +901,18 @@ export interface LoggerInterface {
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    debug(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
      * @param var2 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debug(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    debug(var0: string | null, var1: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    debug(var0: string | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    debug(var0: string | null, var1: java_lang_Throwable | null): void;
+    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object'
+     * @param var3 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    debug(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
     /**
      * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
      */
@@ -935,46 +935,17 @@ export interface LoggerInterface {
      */
     isWarnEnabled(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null): boolean;
     /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @param var3 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.Throwable'
      * @return original return type: 'void'
      */
     error(var0: string | null, var1: java_lang_Throwable | null): void;
     /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
-    /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
+     * @param var1 original type: 'java.lang.Object[]'
      * @return original return type: 'void'
      */
-    error(var0: string | null, var1: BasicOrJavaType | null): void;
+    error(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
@@ -982,10 +953,10 @@ export interface LoggerInterface {
     error(var0: string | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
+     * @param var1 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    error(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    error(var0: string | null, var1: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.Object'
@@ -996,9 +967,47 @@ export interface LoggerInterface {
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object'
+     * @param var3 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
     error(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    /**
+     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
+     */
+    atTrace?(): org_slf4j_spi_LoggingEventBuilder | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    warn(var0: string | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -1019,12 +1028,17 @@ export interface LoggerInterface {
      */
     warn(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
     /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
      * @return original return type: 'void'
      */
-    warn(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
+    warn(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    warn(var0: string | null, var1: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -1048,69 +1062,12 @@ export interface LoggerInterface {
      */
     warn(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    warn(var0: string | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    warn(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    warn(var0: string | null, var1: BasicOrJavaType | null): void;
-    /**
-     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
-     */
-    atTrace?(): org_slf4j_spi_LoggingEventBuilder | null;
-    /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    trace(var0: string | null, var1: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
      * @param var2 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    trace(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    trace(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    trace(var0: string | null, var1: java_lang_Throwable | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    trace(var0: string | null): void;
-    /**
-     * @param var0 original type: 'org.slf4j.Marker'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'void'
-     */
-    trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    warn(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -1118,6 +1075,12 @@ export interface LoggerInterface {
      * @return original return type: 'void'
      */
     trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    trace(var0: string | null, var1: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -1127,12 +1090,49 @@ export interface LoggerInterface {
      */
     trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    trace(var0: string | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
+    /**
+     * @param var0 original type: 'org.slf4j.Marker'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'void'
+     */
+    trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    trace(var0: string | null, var1: java_lang_Throwable | null): void;
+    /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.Object[]'
      * @return original return type: 'void'
      */
     trace(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    trace(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    trace(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.event.Level'
      * @return original return type: 'boolean'
@@ -1171,42 +1171,23 @@ export interface LoggerInterface {
      */
     isTraceEnabled(): boolean;
     /**
-     * @return original return type: 'boolean'
-     */
-    isDebugEnabled(): boolean;
-    /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @return original return type: 'boolean'
      */
     isDebugEnabled(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null): boolean;
     /**
-     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
+     * @return original return type: 'boolean'
      */
-    atDebug?(): org_slf4j_spi_LoggingEventBuilder | null;
+    isDebugEnabled(): boolean;
     /**
      * @param var0 original type: 'org.slf4j.event.Level'
      * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
      */
     atLevel?(var0: org_slf4j_event_Level | null): org_slf4j_spi_LoggingEventBuilder | null;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @param var2 original type: 'java.lang.Object'
-     * @return original return type: 'void'
+     * @return original return type: 'org.slf4j.spi.LoggingEventBuilder'
      */
-    info(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'void'
-     */
-    info(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Throwable'
-     * @return original return type: 'void'
-     */
-    info(var0: string | null, var1: java_lang_Throwable | null): void;
+    atDebug?(): org_slf4j_spi_LoggingEventBuilder | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.Object'
@@ -1221,10 +1202,11 @@ export interface LoggerInterface {
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Throwable'
+     * @param var2 original type: 'java.lang.Object'
+     * @param var3 original type: 'java.lang.Object'
      * @return original return type: 'void'
      */
-    info(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
+    info(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -1235,11 +1217,10 @@ export interface LoggerInterface {
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.Object'
-     * @param var3 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Throwable'
      * @return original return type: 'void'
      */
-    info(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: BasicOrJavaType | null, var3: BasicOrJavaType | null): void;
+    info(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null, var2: java_lang_Throwable | null): void;
     /**
      * @param var0 original type: 'org.slf4j.Marker'
      * @param var1 original type: 'java.lang.String'
@@ -1253,6 +1234,25 @@ export interface LoggerInterface {
      * @return original return type: 'void'
      */
     info(var0: org_slf4j_Marker | JavaInterfaceProxy<org_slf4j_MarkerInterface> | null, var1: string | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Throwable'
+     * @return original return type: 'void'
+     */
+    info(var0: string | null, var1: java_lang_Throwable | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    info(var0: string | null, var1: BasicOrJavaType | null, var2: BasicOrJavaType | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'void'
+     */
+    info(var0: string | null, var1: (BasicOrJavaType | null)[] | null): void;
 }
 /**
  * Create a proxy for the {@link Logger} interface.

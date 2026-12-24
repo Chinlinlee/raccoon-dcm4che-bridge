@@ -3,8 +3,8 @@ import { ScheduledFuture as java_util_concurrent_ScheduledFuture } from "./Sched
 import { Runnable as java_lang_Runnable, RunnableInterface as java_lang_RunnableInterface } from "./../../lang/Runnable";
 import { Long as java_lang_Long } from "./../../lang/Long";
 import { TimeUnit as java_util_concurrent_TimeUnit } from "./TimeUnit";
-import { Future as java_util_concurrent_Future } from "./Future";
 import { Callable as java_util_concurrent_Callable, CallableInterface as java_util_concurrent_CallableInterface } from "./Callable";
+import { Future as java_util_concurrent_Future } from "./Future";
 import { List as java_util_List } from "./../List";
 import { Collection as java_util_Collection, CollectionInterface as java_util_CollectionInterface } from "./../Collection";
 /**
@@ -31,16 +31,32 @@ export declare class ScheduledExecutorServiceClass extends JavaClass {
     scheduleAtFixedRateSync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_lang_Long | bigint | number, var3: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
     /**
      * @param var0 original type: 'java.lang.Runnable'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'java.util.concurrent.Future'
+     * @param var1 original type: 'long'
+     * @param var2 original type: 'java.util.concurrent.TimeUnit'
+     * @return original return type: 'java.util.concurrent.ScheduledFuture'
      */
-    submit(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: BasicOrJavaType | null): Promise<java_util_concurrent_Future | null>;
+    schedule(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): Promise<java_util_concurrent_ScheduledFuture | null>;
     /**
      * @param var0 original type: 'java.lang.Runnable'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'java.util.concurrent.Future'
+     * @param var1 original type: 'long'
+     * @param var2 original type: 'java.util.concurrent.TimeUnit'
+     * @return original return type: 'java.util.concurrent.ScheduledFuture'
      */
-    submitSync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: BasicOrJavaType | null): java_util_concurrent_Future | null;
+    scheduleSync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
+    /**
+     * @param var0 original type: 'java.util.concurrent.Callable'
+     * @param var1 original type: 'long'
+     * @param var2 original type: 'java.util.concurrent.TimeUnit'
+     * @return original return type: 'java.util.concurrent.ScheduledFuture'
+     */
+    schedule(var0: java_util_concurrent_Callable | JavaInterfaceProxy<java_util_concurrent_CallableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): Promise<java_util_concurrent_ScheduledFuture | null>;
+    /**
+     * @param var0 original type: 'java.util.concurrent.Callable'
+     * @param var1 original type: 'long'
+     * @param var2 original type: 'java.util.concurrent.TimeUnit'
+     * @return original return type: 'java.util.concurrent.ScheduledFuture'
+     */
+    scheduleSync(var0: java_util_concurrent_Callable | JavaInterfaceProxy<java_util_concurrent_CallableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
     /**
      * @param var0 original type: 'java.lang.Runnable'
      * @return original return type: 'java.util.concurrent.Future'
@@ -51,6 +67,18 @@ export declare class ScheduledExecutorServiceClass extends JavaClass {
      * @return original return type: 'java.util.concurrent.Future'
      */
     submitSync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null): java_util_concurrent_Future | null;
+    /**
+     * @param var0 original type: 'java.lang.Runnable'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'java.util.concurrent.Future'
+     */
+    submit(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: BasicOrJavaType | null): Promise<java_util_concurrent_Future | null>;
+    /**
+     * @param var0 original type: 'java.lang.Runnable'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'java.util.concurrent.Future'
+     */
+    submitSync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: BasicOrJavaType | null): java_util_concurrent_Future | null;
     /**
      * @param var0 original type: 'java.util.concurrent.Callable'
      * @return original return type: 'java.util.concurrent.Future'
@@ -110,44 +138,6 @@ export declare class ScheduledExecutorServiceClass extends JavaClass {
      */
     invokeAllSync(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): java_util_List | null;
     /**
-     * @param var0 original type: 'java.lang.Runnable'
-     * @return original return type: 'void'
-     */
-    execute(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.Runnable'
-     * @return original return type: 'void'
-     */
-    executeSync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null): void;
-    /**
-     * @param var0 original type: 'java.lang.Runnable'
-     * @param var1 original type: 'long'
-     * @param var2 original type: 'java.util.concurrent.TimeUnit'
-     * @return original return type: 'java.util.concurrent.ScheduledFuture'
-     */
-    schedule(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): Promise<java_util_concurrent_ScheduledFuture | null>;
-    /**
-     * @param var0 original type: 'java.lang.Runnable'
-     * @param var1 original type: 'long'
-     * @param var2 original type: 'java.util.concurrent.TimeUnit'
-     * @return original return type: 'java.util.concurrent.ScheduledFuture'
-     */
-    scheduleSync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
-    /**
-     * @param var0 original type: 'java.util.concurrent.Callable'
-     * @param var1 original type: 'long'
-     * @param var2 original type: 'java.util.concurrent.TimeUnit'
-     * @return original return type: 'java.util.concurrent.ScheduledFuture'
-     */
-    schedule(var0: java_util_concurrent_Callable | JavaInterfaceProxy<java_util_concurrent_CallableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): Promise<java_util_concurrent_ScheduledFuture | null>;
-    /**
-     * @param var0 original type: 'java.util.concurrent.Callable'
-     * @param var1 original type: 'long'
-     * @param var2 original type: 'java.util.concurrent.TimeUnit'
-     * @return original return type: 'java.util.concurrent.ScheduledFuture'
-     */
-    scheduleSync(var0: java_util_concurrent_Callable | JavaInterfaceProxy<java_util_concurrent_CallableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
-    /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.util.concurrent.TimeUnit'
      * @return original return type: 'boolean'
@@ -159,16 +149,6 @@ export declare class ScheduledExecutorServiceClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     awaitTerminationSync(var0: java_lang_Long | bigint | number, var1: java_util_concurrent_TimeUnit | null): boolean;
-    /**
-     * @param var0 original type: 'java.util.Collection'
-     * @return original return type: 'java.lang.Object'
-     */
-    invokeAny(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'java.util.Collection'
-     * @return original return type: 'java.lang.Object'
-     */
-    invokeAnySync(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'java.util.Collection'
      * @param var1 original type: 'long'
@@ -184,6 +164,16 @@ export declare class ScheduledExecutorServiceClass extends JavaClass {
      */
     invokeAnySync(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): BasicOrJavaType | null;
     /**
+     * @param var0 original type: 'java.util.Collection'
+     * @return original return type: 'java.lang.Object'
+     */
+    invokeAny(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'java.util.Collection'
+     * @return original return type: 'java.lang.Object'
+     */
+    invokeAnySync(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null): BasicOrJavaType | null;
+    /**
      * @return original return type: 'java.util.List'
      */
     shutdownNow(): Promise<java_util_List | null>;
@@ -192,13 +182,15 @@ export declare class ScheduledExecutorServiceClass extends JavaClass {
      */
     shutdownNowSync(): java_util_List | null;
     /**
+     * @param var0 original type: 'java.lang.Runnable'
      * @return original return type: 'void'
      */
-    close(): Promise<void>;
+    execute(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null): Promise<void>;
     /**
+     * @param var0 original type: 'java.lang.Runnable'
      * @return original return type: 'void'
      */
-    closeSync(): void;
+    executeSync(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null): void;
     /**
      * @return original return type: 'void'
      */
@@ -238,15 +230,29 @@ export interface ScheduledExecutorServiceInterface {
     scheduleAtFixedRate(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_lang_Long | bigint | number, var3: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
     /**
      * @param var0 original type: 'java.lang.Runnable'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'java.util.concurrent.Future'
+     * @param var1 original type: 'long'
+     * @param var2 original type: 'java.util.concurrent.TimeUnit'
+     * @return original return type: 'java.util.concurrent.ScheduledFuture'
      */
-    submit(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: BasicOrJavaType | null): java_util_concurrent_Future | null;
+    schedule(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
+    /**
+     * @param var0 original type: 'java.util.concurrent.Callable'
+     * @param var1 original type: 'long'
+     * @param var2 original type: 'java.util.concurrent.TimeUnit'
+     * @return original return type: 'java.util.concurrent.ScheduledFuture'
+     */
+    schedule(var0: java_util_concurrent_Callable | JavaInterfaceProxy<java_util_concurrent_CallableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
     /**
      * @param var0 original type: 'java.lang.Runnable'
      * @return original return type: 'java.util.concurrent.Future'
      */
     submit(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null): java_util_concurrent_Future | null;
+    /**
+     * @param var0 original type: 'java.lang.Runnable'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'java.util.concurrent.Future'
+     */
+    submit(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: BasicOrJavaType | null): java_util_concurrent_Future | null;
     /**
      * @param var0 original type: 'java.util.concurrent.Callable'
      * @return original return type: 'java.util.concurrent.Future'
@@ -277,35 +283,11 @@ export interface ScheduledExecutorServiceInterface {
      */
     invokeAll(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): java_util_List | null;
     /**
-     * @param var0 original type: 'java.lang.Runnable'
-     * @return original return type: 'void'
-     */
-    execute(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null): void;
-    /**
-     * @param var0 original type: 'java.lang.Runnable'
-     * @param var1 original type: 'long'
-     * @param var2 original type: 'java.util.concurrent.TimeUnit'
-     * @return original return type: 'java.util.concurrent.ScheduledFuture'
-     */
-    schedule(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
-    /**
-     * @param var0 original type: 'java.util.concurrent.Callable'
-     * @param var1 original type: 'long'
-     * @param var2 original type: 'java.util.concurrent.TimeUnit'
-     * @return original return type: 'java.util.concurrent.ScheduledFuture'
-     */
-    schedule(var0: java_util_concurrent_Callable | JavaInterfaceProxy<java_util_concurrent_CallableInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): java_util_concurrent_ScheduledFuture | null;
-    /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'java.util.concurrent.TimeUnit'
      * @return original return type: 'boolean'
      */
     awaitTermination(var0: java_lang_Long | bigint | number, var1: java_util_concurrent_TimeUnit | null): boolean;
-    /**
-     * @param var0 original type: 'java.util.Collection'
-     * @return original return type: 'java.lang.Object'
-     */
-    invokeAny(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'java.util.Collection'
      * @param var1 original type: 'long'
@@ -314,13 +296,19 @@ export interface ScheduledExecutorServiceInterface {
      */
     invokeAny(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null, var1: java_lang_Long | bigint | number, var2: java_util_concurrent_TimeUnit | null): BasicOrJavaType | null;
     /**
+     * @param var0 original type: 'java.util.Collection'
+     * @return original return type: 'java.lang.Object'
+     */
+    invokeAny(var0: java_util_Collection | JavaInterfaceProxy<java_util_CollectionInterface> | null): BasicOrJavaType | null;
+    /**
      * @return original return type: 'java.util.List'
      */
     shutdownNow(): java_util_List | null;
     /**
+     * @param var0 original type: 'java.lang.Runnable'
      * @return original return type: 'void'
      */
-    close?(): void;
+    execute(var0: java_lang_Runnable | JavaInterfaceProxy<java_lang_RunnableInterface> | null): void;
     /**
      * @return original return type: 'void'
      */

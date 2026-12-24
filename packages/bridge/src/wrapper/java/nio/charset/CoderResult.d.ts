@@ -36,16 +36,6 @@ export declare class CoderResultClass extends JavaClass {
     isMalformedSync(): boolean;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -64,6 +54,16 @@ export declare class CoderResultClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -113,6 +113,14 @@ export declare class CoderResultClass extends JavaClass {
      */
     notifySync(): void;
     /**
+     * @return original return type: 'boolean'
+     */
+    isError(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isErrorSync(): boolean;
+    /**
      * @param var0 original type: 'int'
      * @return original return type: 'java.nio.charset.CoderResult'
      */
@@ -122,14 +130,6 @@ export declare class CoderResultClass extends JavaClass {
      * @return original return type: 'java.nio.charset.CoderResult'
      */
     static unmappableForLengthSync(var0: java_lang_Integer | number): CoderResult | null;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isError(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isErrorSync(): boolean;
     /**
      * @return original return type: 'int'
      */

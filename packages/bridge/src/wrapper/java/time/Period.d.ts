@@ -63,16 +63,6 @@ export declare class PeriodClass extends JavaClass {
     negatedSync(): java_time_chrono_ChronoPeriod | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -92,13 +82,15 @@ export declare class PeriodClass extends JavaClass {
      */
     waitSync(): void;
     /**
-     * @return original return type: 'java.time.chrono.ChronoPeriod'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    normalized(): Promise<java_time_chrono_ChronoPeriod | null>;
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
     /**
-     * @return original return type: 'java.time.chrono.ChronoPeriod'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    normalizedSync(): java_time_chrono_ChronoPeriod | null;
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.time.Period'
      */
@@ -107,6 +99,14 @@ export declare class PeriodClass extends JavaClass {
      * @return original return type: 'java.time.Period'
      */
     normalizedSync(): Period | null;
+    /**
+     * @return original return type: 'java.time.chrono.ChronoPeriod'
+     */
+    normalized(): Promise<java_time_chrono_ChronoPeriod | null>;
+    /**
+     * @return original return type: 'java.time.chrono.ChronoPeriod'
+     */
+    normalizedSync(): java_time_chrono_ChronoPeriod | null;
     /**
      * @return original return type: 'void'
      */

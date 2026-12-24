@@ -35,16 +35,6 @@ export declare class AreaClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -63,6 +53,16 @@ export declare class AreaClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.awt.geom.Area'
      * @return original return type: 'void'
@@ -176,17 +176,25 @@ export declare class AreaClass extends JavaClass {
      */
     createTransformedAreaSync(var0: java_awt_geom_AffineTransform | null): Area | null;
     /**
-     * @param var0 original type: 'double'
-     * @param var1 original type: 'double'
+     * @param var0 original type: 'java.awt.geom.Point2D'
      * @return original return type: 'boolean'
      */
-    contains(var0: java_lang_Double | number, var1: java_lang_Double | number): Promise<boolean>;
+    contains(var0: java_awt_geom_Point2D | null): Promise<boolean>;
     /**
-     * @param var0 original type: 'double'
-     * @param var1 original type: 'double'
+     * @param var0 original type: 'java.awt.geom.Point2D'
      * @return original return type: 'boolean'
      */
-    containsSync(var0: java_lang_Double | number, var1: java_lang_Double | number): boolean;
+    containsSync(var0: java_awt_geom_Point2D | null): boolean;
+    /**
+     * @param var0 original type: 'java.awt.geom.Rectangle2D'
+     * @return original return type: 'boolean'
+     */
+    contains(var0: java_awt_geom_Rectangle2D | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.awt.geom.Rectangle2D'
+     * @return original return type: 'boolean'
+     */
+    containsSync(var0: java_awt_geom_Rectangle2D | null): boolean;
     /**
      * @param var0 original type: 'double'
      * @param var1 original type: 'double'
@@ -204,25 +212,17 @@ export declare class AreaClass extends JavaClass {
      */
     containsSync(var0: java_lang_Double | number, var1: java_lang_Double | number, var2: java_lang_Double | number, var3: java_lang_Double | number): boolean;
     /**
-     * @param var0 original type: 'java.awt.geom.Rectangle2D'
+     * @param var0 original type: 'double'
+     * @param var1 original type: 'double'
      * @return original return type: 'boolean'
      */
-    contains(var0: java_awt_geom_Rectangle2D | null): Promise<boolean>;
+    contains(var0: java_lang_Double | number, var1: java_lang_Double | number): Promise<boolean>;
     /**
-     * @param var0 original type: 'java.awt.geom.Rectangle2D'
+     * @param var0 original type: 'double'
+     * @param var1 original type: 'double'
      * @return original return type: 'boolean'
      */
-    containsSync(var0: java_awt_geom_Rectangle2D | null): boolean;
-    /**
-     * @param var0 original type: 'java.awt.geom.Point2D'
-     * @return original return type: 'boolean'
-     */
-    contains(var0: java_awt_geom_Point2D | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.awt.geom.Point2D'
-     * @return original return type: 'boolean'
-     */
-    containsSync(var0: java_awt_geom_Point2D | null): boolean;
+    containsSync(var0: java_lang_Double | number, var1: java_lang_Double | number): boolean;
     /**
      * @param var0 original type: 'java.awt.geom.AffineTransform'
      * @return original return type: 'void'
@@ -294,14 +294,6 @@ export declare class AreaClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
-     * @return original return type: 'java.lang.Object'
-     */
-    clone(): Promise<BasicOrJavaType | null>;
-    /**
-     * @return original return type: 'java.lang.Object'
-     */
-    cloneSync(): BasicOrJavaType | null;
-    /**
      * @return original return type: 'java.awt.geom.Rectangle2D'
      */
     getBounds2D(): Promise<java_awt_geom_Rectangle2D | null>;
@@ -309,6 +301,14 @@ export declare class AreaClass extends JavaClass {
      * @return original return type: 'java.awt.geom.Rectangle2D'
      */
     getBounds2DSync(): java_awt_geom_Rectangle2D | null;
+    /**
+     * @return original return type: 'java.lang.Object'
+     */
+    clone(): Promise<BasicOrJavaType | null>;
+    /**
+     * @return original return type: 'java.lang.Object'
+     */
+    cloneSync(): BasicOrJavaType | null;
     /**
      * @return original return type: 'void'
      */

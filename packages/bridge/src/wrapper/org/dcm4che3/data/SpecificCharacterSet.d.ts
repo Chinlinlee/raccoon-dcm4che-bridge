@@ -21,13 +21,15 @@ export declare class SpecificCharacterSetClass extends JavaClass {
      */
     encodeSync(var0: string | null, var1: string | null): Buffer | null;
     /**
-     * @return original return type: 'boolean'
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
      */
-    isASCII(): Promise<boolean>;
+    static checkSpecificCharacterSet(var0: string | null): Promise<string | null>;
     /**
-     * @return original return type: 'boolean'
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
      */
-    isASCIISync(): boolean;
+    static checkSpecificCharacterSetSync(var0: string | null): string | null;
     /**
      * @param var0 original type: 'java.lang.String[]'
      * @return original return type: 'boolean'
@@ -39,15 +41,13 @@ export declare class SpecificCharacterSetClass extends JavaClass {
      */
     static trimISO2022Sync(var0: (string | null)[] | null): boolean;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
+     * @return original return type: 'boolean'
      */
-    static checkSpecificCharacterSet(var0: string | null): Promise<string | null>;
+    isASCII(): Promise<boolean>;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
+     * @return original return type: 'boolean'
      */
-    static checkSpecificCharacterSetSync(var0: string | null): string | null;
+    isASCIISync(): boolean;
     /**
      * @return original return type: 'java.lang.Class'
      */
@@ -56,16 +56,6 @@ export declare class SpecificCharacterSetClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -86,6 +76,16 @@ export declare class SpecificCharacterSetClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
@@ -143,6 +143,14 @@ export declare class SpecificCharacterSetClass extends JavaClass {
      */
     notifySync(): void;
     /**
+     * @return original return type: 'void'
+     */
+    static resetCharsetNameMappings(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    static resetCharsetNameMappingsSync(): void;
+    /**
      * @param var0 original type: 'org.dcm4che3.data.SpecificCharacterSet'
      * @return original return type: 'boolean'
      */
@@ -160,14 +168,6 @@ export declare class SpecificCharacterSetClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     isUTF8Sync(): boolean;
-    /**
-     * @return original return type: 'void'
-     */
-    static resetCharsetNameMappings(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    static resetCharsetNameMappingsSync(): void;
     /**
      * @return original return type: 'int'
      */
@@ -187,6 +187,14 @@ export declare class SpecificCharacterSetClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
+     * @return original return type: 'org.dcm4che3.data.SpecificCharacterSet'
+     */
+    static getDefaultCharacterSet(): Promise<SpecificCharacterSet | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.data.SpecificCharacterSet'
+     */
+    static getDefaultCharacterSetSync(): SpecificCharacterSet | null;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @return original return type: 'void'
@@ -198,14 +206,6 @@ export declare class SpecificCharacterSetClass extends JavaClass {
      * @return original return type: 'void'
      */
     static setCharsetNameMappingSync(var0: string | null, var1: string | null): void;
-    /**
-     * @return original return type: 'org.dcm4che3.data.SpecificCharacterSet'
-     */
-    static getDefaultCharacterSet(): Promise<SpecificCharacterSet | null>;
-    /**
-     * @return original return type: 'org.dcm4che3.data.SpecificCharacterSet'
-     */
-    static getDefaultCharacterSetSync(): SpecificCharacterSet | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'

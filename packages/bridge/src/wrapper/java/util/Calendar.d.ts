@@ -41,16 +41,6 @@ export declare class CalendarClass extends JavaClass {
     static getAvailableCalendarTypesSync(): java_util_Set | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -69,6 +59,16 @@ export declare class CalendarClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'int'
@@ -106,14 +106,6 @@ export declare class CalendarClass extends JavaClass {
      */
     getWeekYearSync(): number;
     /**
-     * @return original return type: 'java.util.Date'
-     */
-    getTime(): Promise<java_util_Date | null>;
-    /**
-     * @return original return type: 'java.util.Date'
-     */
-    getTimeSync(): java_util_Date | null;
-    /**
      * @return original return type: 'boolean'
      */
     isLenient(): Promise<boolean>;
@@ -121,6 +113,14 @@ export declare class CalendarClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     isLenientSync(): boolean;
+    /**
+     * @return original return type: 'java.util.Date'
+     */
+    getTime(): Promise<java_util_Date | null>;
+    /**
+     * @return original return type: 'java.util.Date'
+     */
+    getTimeSync(): java_util_Date | null;
     /**
      * @return original return type: 'void'
      */
@@ -164,16 +164,6 @@ export declare class CalendarClass extends JavaClass {
      */
     setMinimalDaysInFirstWeekSync(var0: java_lang_Integer | number): void;
     /**
-     * @param var0 original type: 'java.util.Calendar'
-     * @return original return type: 'int'
-     */
-    compareTo(var0: CalendarClass | null): Promise<number>;
-    /**
-     * @param var0 original type: 'java.util.Calendar'
-     * @return original return type: 'int'
-     */
-    compareToSync(var0: CalendarClass | null): number;
-    /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'int'
      */
@@ -183,6 +173,16 @@ export declare class CalendarClass extends JavaClass {
      * @return original return type: 'int'
      */
     compareToSync(var0: BasicOrJavaType | null): number;
+    /**
+     * @param var0 original type: 'java.util.Calendar'
+     * @return original return type: 'int'
+     */
+    compareTo(var0: CalendarClass | null): Promise<number>;
+    /**
+     * @param var0 original type: 'java.util.Calendar'
+     * @return original return type: 'int'
+     */
+    compareToSync(var0: CalendarClass | null): number;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'int'
@@ -327,26 +327,6 @@ export declare class CalendarClass extends JavaClass {
      * @param var2 original type: 'int'
      * @param var3 original type: 'int'
      * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
-     * @return original return type: 'void'
-     */
-    set(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
-     * @return original return type: 'void'
-     */
-    setSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number): void;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
      * @return original return type: 'void'
      */
     set(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number): Promise<void>;
@@ -385,6 +365,26 @@ export declare class CalendarClass extends JavaClass {
      * @return original return type: 'void'
      */
     setSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): void;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
+     * @return original return type: 'void'
+     */
+    set(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
+     * @return original return type: 'void'
+     */
+    setSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number): void;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -548,17 +548,15 @@ export declare class CalendarClass extends JavaClass {
      */
     static getInstanceSync(): Calendar | null;
     /**
-     * @param var0 original type: 'java.util.TimeZone'
-     * @param var1 original type: 'java.util.Locale'
+     * @param var0 original type: 'java.util.Locale'
      * @return original return type: 'java.util.Calendar'
      */
-    static getInstance(var0: java_util_TimeZone | null, var1: java_util_Locale | null): Promise<Calendar | null>;
+    static getInstance(var0: java_util_Locale | null): Promise<Calendar | null>;
     /**
-     * @param var0 original type: 'java.util.TimeZone'
-     * @param var1 original type: 'java.util.Locale'
+     * @param var0 original type: 'java.util.Locale'
      * @return original return type: 'java.util.Calendar'
      */
-    static getInstanceSync(var0: java_util_TimeZone | null, var1: java_util_Locale | null): Calendar | null;
+    static getInstanceSync(var0: java_util_Locale | null): Calendar | null;
     /**
      * @param var0 original type: 'java.util.TimeZone'
      * @return original return type: 'java.util.Calendar'
@@ -570,15 +568,17 @@ export declare class CalendarClass extends JavaClass {
      */
     static getInstanceSync(var0: java_util_TimeZone | null): Calendar | null;
     /**
-     * @param var0 original type: 'java.util.Locale'
+     * @param var0 original type: 'java.util.TimeZone'
+     * @param var1 original type: 'java.util.Locale'
      * @return original return type: 'java.util.Calendar'
      */
-    static getInstance(var0: java_util_Locale | null): Promise<Calendar | null>;
+    static getInstance(var0: java_util_TimeZone | null, var1: java_util_Locale | null): Promise<Calendar | null>;
     /**
-     * @param var0 original type: 'java.util.Locale'
+     * @param var0 original type: 'java.util.TimeZone'
+     * @param var1 original type: 'java.util.Locale'
      * @return original return type: 'java.util.Calendar'
      */
-    static getInstanceSync(var0: java_util_Locale | null): Calendar | null;
+    static getInstanceSync(var0: java_util_TimeZone | null, var1: java_util_Locale | null): Calendar | null;
     /**
      * Original type: 'int'
      */

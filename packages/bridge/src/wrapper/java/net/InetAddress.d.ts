@@ -19,16 +19,6 @@ export declare class InetAddressClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -47,6 +37,16 @@ export declare class InetAddressClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -162,6 +162,16 @@ export declare class InetAddressClass extends JavaClass {
      */
     isMCSiteLocalSync(): boolean;
     /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    isReachable(var0: java_lang_Integer | number): Promise<boolean>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'boolean'
+     */
+    isReachableSync(var0: java_lang_Integer | number): boolean;
+    /**
      * @param var0 original type: 'java.net.NetworkInterface'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -175,16 +185,6 @@ export declare class InetAddressClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     isReachableSync(var0: java_net_NetworkInterface | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): boolean;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    isReachable(var0: java_lang_Integer | number): Promise<boolean>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'boolean'
-     */
-    isReachableSync(var0: java_lang_Integer | number): boolean;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -254,16 +254,6 @@ export declare class InetAddressClass extends JavaClass {
      */
     equalsSync(var0: BasicOrJavaType | null): boolean;
     /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'java.net.InetAddress'
-     */
-    static getByAddress(var0: Buffer | null): Promise<InetAddress | null>;
-    /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'java.net.InetAddress'
-     */
-    static getByAddressSync(var0: Buffer | null): InetAddress | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'byte[]'
      * @return original return type: 'java.net.InetAddress'
@@ -275,6 +265,16 @@ export declare class InetAddressClass extends JavaClass {
      * @return original return type: 'java.net.InetAddress'
      */
     static getByAddressSync(var0: string | null, var1: Buffer | null): InetAddress | null;
+    /**
+     * @param var0 original type: 'byte[]'
+     * @return original return type: 'java.net.InetAddress'
+     */
+    static getByAddress(var0: Buffer | null): Promise<InetAddress | null>;
+    /**
+     * @param var0 original type: 'byte[]'
+     * @return original return type: 'java.net.InetAddress'
+     */
+    static getByAddressSync(var0: Buffer | null): InetAddress | null;
 }
 declare const InetAddress_base: typeof InetAddressClass;
 /**

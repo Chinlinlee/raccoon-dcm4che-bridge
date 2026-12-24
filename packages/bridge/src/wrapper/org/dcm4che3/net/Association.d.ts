@@ -4,9 +4,9 @@ import { PresentationContext as org_dcm4che3_net_pdu_PresentationContext } from 
 import { Attributes as org_dcm4che3_data_Attributes } from "./../data/Attributes";
 import { Integer as java_lang_Integer } from "./../../../java/lang/Integer";
 import { CancelRQHandler as org_dcm4che3_net_CancelRQHandler, CancelRQHandlerInterface as org_dcm4che3_net_CancelRQHandlerInterface } from "./CancelRQHandler";
-import { DimseRSP as org_dcm4che3_net_DimseRSP } from "./DimseRSP";
-import { DimseRSPHandler as org_dcm4che3_net_DimseRSPHandler } from "./DimseRSPHandler";
 import { DataWriter as org_dcm4che3_net_DataWriter, DataWriterInterface as org_dcm4che3_net_DataWriterInterface } from "./DataWriter";
+import { DimseRSPHandler as org_dcm4che3_net_DimseRSPHandler } from "./DimseRSPHandler";
+import { DimseRSP as org_dcm4che3_net_DimseRSP } from "./DimseRSP";
 import { Boolean as java_lang_Boolean } from "./../../../java/lang/Boolean";
 import { Dimse as org_dcm4che3_net_Dimse } from "./Dimse";
 import { Set as java_util_Set } from "./../../../java/util/Set";
@@ -40,6 +40,18 @@ export declare class AssociationClass extends JavaClass {
     /**
      * @param var0 original type: 'org.dcm4che3.net.pdu.PresentationContext'
      * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'boolean'
+     */
+    tryWriteDimseRSP(var0: org_dcm4che3_net_pdu_PresentationContext | null, var1: org_dcm4che3_data_Attributes | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.pdu.PresentationContext'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'boolean'
+     */
+    tryWriteDimseRSPSync(var0: org_dcm4che3_net_pdu_PresentationContext | null, var1: org_dcm4che3_data_Attributes | null): boolean;
+    /**
+     * @param var0 original type: 'org.dcm4che3.net.pdu.PresentationContext'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
      * @param var2 original type: 'org.dcm4che3.data.Attributes'
      * @return original return type: 'boolean'
      */
@@ -52,17 +64,13 @@ export declare class AssociationClass extends JavaClass {
      */
     tryWriteDimseRSPSync(var0: org_dcm4che3_net_pdu_PresentationContext | null, var1: org_dcm4che3_data_Attributes | null, var2: org_dcm4che3_data_Attributes | null): boolean;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.pdu.PresentationContext'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'boolean'
+     * @return original return type: 'void'
      */
-    tryWriteDimseRSP(var0: org_dcm4che3_net_pdu_PresentationContext | null, var1: org_dcm4che3_data_Attributes | null): Promise<boolean>;
+    release(): Promise<void>;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.pdu.PresentationContext'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'boolean'
+     * @return original return type: 'void'
      */
-    tryWriteDimseRSPSync(var0: org_dcm4che3_net_pdu_PresentationContext | null, var1: org_dcm4che3_data_Attributes | null): boolean;
+    releaseSync(): void;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'org.dcm4che3.net.CancelRQHandler'
@@ -76,13 +84,75 @@ export declare class AssociationClass extends JavaClass {
      */
     addCancelRQHandlerSync(var0: java_lang_Integer | number, var1: org_dcm4che3_net_CancelRQHandler | JavaInterfaceProxy<org_dcm4che3_net_CancelRQHandlerInterface> | null): void;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @param var3 original type: 'org.dcm4che3.net.DataWriter'
+     * @param var4 original type: 'java.lang.String'
+     * @param var5 original type: 'org.dcm4che3.net.DimseRSPHandler'
      * @return original return type: 'void'
      */
-    release(): Promise<void>;
+    nset(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var4: string | null, var5: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @param var3 original type: 'org.dcm4che3.net.DataWriter'
+     * @param var4 original type: 'java.lang.String'
+     * @param var5 original type: 'org.dcm4che3.net.DimseRSPHandler'
      * @return original return type: 'void'
      */
-    releaseSync(): void;
+    nsetSync(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var4: string | null, var5: org_dcm4che3_net_DimseRSPHandler | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'org.dcm4che3.net.DataWriter'
+     * @param var3 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    nset(var0: string | null, var1: string | null, var2: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var3: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'org.dcm4che3.net.DataWriter'
+     * @param var3 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    nsetSync(var0: string | null, var1: string | null, var2: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var3: string | null): org_dcm4che3_net_DimseRSP | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'org.dcm4che3.data.Attributes'
+     * @param var3 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    nset(var0: string | null, var1: string | null, var2: org_dcm4che3_data_Attributes | null, var3: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'org.dcm4che3.data.Attributes'
+     * @param var3 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    nsetSync(var0: string | null, var1: string | null, var2: org_dcm4che3_data_Attributes | null, var3: string | null): org_dcm4che3_net_DimseRSP | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @param var3 original type: 'org.dcm4che3.net.DataWriter'
+     * @param var4 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    nset(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var4: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @param var3 original type: 'org.dcm4che3.net.DataWriter'
+     * @param var4 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    nsetSync(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var4: string | null): org_dcm4che3_net_DimseRSP | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -104,19 +174,21 @@ export declare class AssociationClass extends JavaClass {
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'org.dcm4che3.data.Attributes'
+     * @param var2 original type: 'org.dcm4che3.net.DataWriter'
      * @param var3 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
      */
-    nset(var0: string | null, var1: string | null, var2: org_dcm4che3_data_Attributes | null, var3: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
+    nset(var0: string | null, var1: string | null, var2: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'org.dcm4che3.data.Attributes'
+     * @param var2 original type: 'org.dcm4che3.net.DataWriter'
      * @param var3 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
      */
-    nsetSync(var0: string | null, var1: string | null, var2: org_dcm4che3_data_Attributes | null, var3: string | null): org_dcm4che3_net_DimseRSP | null;
+    nsetSync(var0: string | null, var1: string | null, var2: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -155,78 +227,6 @@ export declare class AssociationClass extends JavaClass {
      * @return original return type: 'void'
      */
     nsetSync(var0: string | null, var1: string | null, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'org.dcm4che3.net.DataWriter'
-     * @param var4 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
-     */
-    nset(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var4: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'org.dcm4che3.net.DataWriter'
-     * @param var4 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
-     */
-    nsetSync(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var4: string | null): org_dcm4che3_net_DimseRSP | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'org.dcm4che3.net.DataWriter'
-     * @param var3 original type: 'java.lang.String'
-     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    nset(var0: string | null, var1: string | null, var2: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'org.dcm4che3.net.DataWriter'
-     * @param var3 original type: 'java.lang.String'
-     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    nsetSync(var0: string | null, var1: string | null, var2: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'org.dcm4che3.net.DataWriter'
-     * @param var4 original type: 'java.lang.String'
-     * @param var5 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    nset(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var4: string | null, var5: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'org.dcm4che3.net.DataWriter'
-     * @param var4 original type: 'java.lang.String'
-     * @param var5 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    nsetSync(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var4: string | null, var5: org_dcm4che3_net_DimseRSPHandler | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'org.dcm4che3.net.DataWriter'
-     * @param var3 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
-     */
-    nset(var0: string | null, var1: string | null, var2: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var3: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'org.dcm4che3.net.DataWriter'
-     * @param var3 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
-     */
-    nsetSync(var0: string | null, var1: string | null, var2: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var3: string | null): org_dcm4che3_net_DimseRSP | null;
     /**
      * @param var0 original type: 'org.dcm4che3.net.pdu.PresentationContext'
      * @param var1 original type: 'org.dcm4che3.data.Attributes'
@@ -356,16 +356,6 @@ export declare class AssociationClass extends JavaClass {
      */
     getPropertyNamesSync(): java_util_Set | null;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.Dimse'
-     * @return original return type: 'int'
-     */
-    getNumberOfSent(var0: org_dcm4che3_net_Dimse | null): Promise<number>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.net.Dimse'
-     * @return original return type: 'int'
-     */
-    getNumberOfSentSync(var0: org_dcm4che3_net_Dimse | null): number;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.String'
@@ -430,13 +420,15 @@ export declare class AssociationClass extends JavaClass {
      */
     ngetSync(var0: string | null, var1: string | null, var2: (java_lang_Integer | number)[] | null): org_dcm4che3_net_DimseRSP | null;
     /**
+     * @param var0 original type: 'org.dcm4che3.net.Dimse'
      * @return original return type: 'int'
      */
-    getSerialNo(): Promise<number>;
+    getNumberOfSent(var0: org_dcm4che3_net_Dimse | null): Promise<number>;
     /**
+     * @param var0 original type: 'org.dcm4che3.net.Dimse'
      * @return original return type: 'int'
      */
-    getSerialNoSync(): number;
+    getNumberOfSentSync(var0: org_dcm4che3_net_Dimse | null): number;
     /**
      * @return original return type: 'long'
      */
@@ -445,6 +437,14 @@ export declare class AssociationClass extends JavaClass {
      * @return original return type: 'long'
      */
     getConnectTimeInMillisSync(): number;
+    /**
+     * @return original return type: 'int'
+     */
+    getSerialNo(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    getSerialNoSync(): number;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -471,30 +471,6 @@ export declare class AssociationClass extends JavaClass {
      * @return original return type: 'java.io.IOException'
      */
     getExceptionSync(): java_io_IOException | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'java.lang.String'
-     * @param var4 original type: 'int'
-     * @param var5 original type: 'org.dcm4che3.net.DataWriter'
-     * @param var6 original type: 'java.lang.String'
-     * @param var7 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    cstore(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: string | null, var4: java_lang_Integer | number, var5: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var6: string | null, var7: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'java.lang.String'
-     * @param var4 original type: 'int'
-     * @param var5 original type: 'org.dcm4che3.net.DataWriter'
-     * @param var6 original type: 'java.lang.String'
-     * @param var7 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    cstoreSync(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: string | null, var4: java_lang_Integer | number, var5: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var6: string | null, var7: org_dcm4che3_net_DimseRSPHandler | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -556,6 +532,30 @@ export declare class AssociationClass extends JavaClass {
      */
     cstoreSync(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var4: string | null, var5: org_dcm4che3_net_DimseRSPHandler | null): void;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'java.lang.String'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'org.dcm4che3.net.DataWriter'
+     * @param var6 original type: 'java.lang.String'
+     * @param var7 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
+     */
+    cstore(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: string | null, var4: java_lang_Integer | number, var5: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var6: string | null, var7: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'java.lang.String'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'org.dcm4che3.net.DataWriter'
+     * @param var6 original type: 'java.lang.String'
+     * @param var7 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
+     */
+    cstoreSync(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: string | null, var4: java_lang_Integer | number, var5: org_dcm4che3_net_DataWriter | JavaInterfaceProxy<org_dcm4che3_net_DataWriterInterface> | null, var6: string | null, var7: org_dcm4che3_net_DimseRSPHandler | null): void;
+    /**
      * @return original return type: 'void'
      */
     waitForOutstandingRSP(): Promise<void>;
@@ -563,22 +563,6 @@ export declare class AssociationClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitForOutstandingRSPSync(): void;
-    /**
-     * @return original return type: 'void'
-     */
-    waitForSocketClose(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    waitForSocketCloseSync(): void;
-    /**
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
-     */
-    cecho(): Promise<org_dcm4che3_net_DimseRSP | null>;
-    /**
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
-     */
-    cechoSync(): org_dcm4che3_net_DimseRSP | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.net.DimseRSP'
@@ -589,6 +573,22 @@ export declare class AssociationClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.DimseRSP'
      */
     cechoSync(var0: string | null): org_dcm4che3_net_DimseRSP | null;
+    /**
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    cecho(): Promise<org_dcm4che3_net_DimseRSP | null>;
+    /**
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    cechoSync(): org_dcm4che3_net_DimseRSP | null;
+    /**
+     * @return original return type: 'void'
+     */
+    waitForSocketClose(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    waitForSocketCloseSync(): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -622,18 +622,6 @@ export declare class AssociationClass extends JavaClass {
      */
     abortSync(): void;
     /**
-     * @param var0 original type: 'java.lang.Class'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    setProperty(var0: java_lang_Class | null, var1: BasicOrJavaType | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.Class'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'void'
-     */
-    setPropertySync(var0: java_lang_Class | null, var1: BasicOrJavaType | null): void;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.Object'
      * @return original return type: 'java.lang.Object'
@@ -645,6 +633,18 @@ export declare class AssociationClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     setPropertySync(var0: string | null, var1: BasicOrJavaType | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'java.lang.Class'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    setProperty(var0: java_lang_Class | null, var1: BasicOrJavaType | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.Class'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'void'
+     */
+    setPropertySync(var0: java_lang_Class | null, var1: BasicOrJavaType | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -663,6 +663,26 @@ export declare class AssociationClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.DimseRSP'
      */
     nactionSync(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: org_dcm4che3_data_Attributes | null, var4: string | null): org_dcm4che3_net_DimseRSP | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'org.dcm4che3.data.Attributes'
+     * @param var5 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    naction(var0: string | null, var1: string | null, var2: string | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_Attributes | null, var5: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'org.dcm4che3.data.Attributes'
+     * @param var5 original type: 'java.lang.String'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    nactionSync(var0: string | null, var1: string | null, var2: string | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_Attributes | null, var5: string | null): org_dcm4che3_net_DimseRSP | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -709,32 +729,38 @@ export declare class AssociationClass extends JavaClass {
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'org.dcm4che3.data.Attributes'
-     * @param var5 original type: 'java.lang.String'
+     * @param var3 original type: 'org.dcm4che3.data.Attributes'
+     * @param var4 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.net.DimseRSP'
      */
-    naction(var0: string | null, var1: string | null, var2: string | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_Attributes | null, var5: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
+    ncreate(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_data_Attributes | null, var4: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'org.dcm4che3.data.Attributes'
-     * @param var5 original type: 'java.lang.String'
+     * @param var3 original type: 'org.dcm4che3.data.Attributes'
+     * @param var4 original type: 'java.lang.String'
      * @return original return type: 'org.dcm4che3.net.DimseRSP'
      */
-    nactionSync(var0: string | null, var1: string | null, var2: string | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_Attributes | null, var5: string | null): org_dcm4che3_net_DimseRSP | null;
+    ncreateSync(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_data_Attributes | null, var4: string | null): org_dcm4che3_net_DimseRSP | null;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.AssociationListener'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'org.dcm4che3.data.Attributes'
+     * @param var3 original type: 'java.lang.String'
+     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
      * @return original return type: 'void'
      */
-    removeAssociationListener(var0: org_dcm4che3_net_AssociationListener | JavaInterfaceProxy<org_dcm4che3_net_AssociationListenerInterface> | null): Promise<void>;
+    ncreate(var0: string | null, var1: string | null, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
     /**
-     * @param var0 original type: 'org.dcm4che3.net.AssociationListener'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'org.dcm4che3.data.Attributes'
+     * @param var3 original type: 'java.lang.String'
+     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
      * @return original return type: 'void'
      */
-    removeAssociationListenerSync(var0: org_dcm4che3_net_AssociationListener | JavaInterfaceProxy<org_dcm4che3_net_AssociationListenerInterface> | null): void;
+    ncreateSync(var0: string | null, var1: string | null, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -757,24 +783,6 @@ export declare class AssociationClass extends JavaClass {
      * @param var2 original type: 'java.lang.String'
      * @param var3 original type: 'org.dcm4che3.data.Attributes'
      * @param var4 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
-     */
-    ncreate(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_data_Attributes | null, var4: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'org.dcm4che3.data.Attributes'
-     * @param var4 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
-     */
-    ncreateSync(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_data_Attributes | null, var4: string | null): org_dcm4che3_net_DimseRSP | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'org.dcm4che3.data.Attributes'
-     * @param var4 original type: 'java.lang.String'
      * @param var5 original type: 'org.dcm4che3.net.DimseRSPHandler'
      * @return original return type: 'void'
      */
@@ -790,23 +798,15 @@ export declare class AssociationClass extends JavaClass {
      */
     ncreateSync(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_data_Attributes | null, var4: string | null, var5: org_dcm4che3_net_DimseRSPHandler | null): void;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'org.dcm4che3.data.Attributes'
-     * @param var3 original type: 'java.lang.String'
-     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @param var0 original type: 'org.dcm4che3.net.AssociationListener'
      * @return original return type: 'void'
      */
-    ncreate(var0: string | null, var1: string | null, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
+    removeAssociationListener(var0: org_dcm4che3_net_AssociationListener | JavaInterfaceProxy<org_dcm4che3_net_AssociationListenerInterface> | null): Promise<void>;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'org.dcm4che3.data.Attributes'
-     * @param var3 original type: 'java.lang.String'
-     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @param var0 original type: 'org.dcm4che3.net.AssociationListener'
      * @return original return type: 'void'
      */
-    ncreateSync(var0: string | null, var1: string | null, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): void;
+    removeAssociationListenerSync(var0: org_dcm4che3_net_AssociationListener | JavaInterfaceProxy<org_dcm4che3_net_AssociationListenerInterface> | null): void;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -823,32 +823,6 @@ export declare class AssociationClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getCalledAETSync(): string | null;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getLocalImplClassUID(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getLocalImplClassUIDSync(): string | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.Attributes'
-     * @param var3 original type: 'java.lang.String'
-     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    cget(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'org.dcm4che3.data.Attributes'
-     * @param var3 original type: 'java.lang.String'
-     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    cgetSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -870,19 +844,47 @@ export declare class AssociationClass extends JavaClass {
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.Attributes'
      * @param var3 original type: 'java.lang.String'
-     * @param var4 original type: 'int'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
      */
-    cfind(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: java_lang_Integer | number): Promise<org_dcm4che3_net_DimseRSP | null>;
+    cget(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.Attributes'
+     * @param var3 original type: 'java.lang.String'
+     * @param var4 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
+     */
+    cgetSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: org_dcm4che3_net_DimseRSPHandler | null): void;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getLocalImplClassUID(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getLocalImplClassUIDSync(): string | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.Attributes'
      * @param var3 original type: 'java.lang.String'
      * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
      * @return original return type: 'org.dcm4che3.net.DimseRSP'
      */
-    cfindSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: java_lang_Integer | number): org_dcm4che3_net_DimseRSP | null;
+    cfind(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: java_lang_Integer | number, var5: java_lang_Integer | number): Promise<org_dcm4che3_net_DimseRSP | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'org.dcm4che3.data.Attributes'
+     * @param var3 original type: 'java.lang.String'
+     * @param var4 original type: 'int'
+     * @param var5 original type: 'int'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     */
+    cfindSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: java_lang_Integer | number, var5: java_lang_Integer | number): org_dcm4che3_net_DimseRSP | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
@@ -907,20 +909,18 @@ export declare class AssociationClass extends JavaClass {
      * @param var2 original type: 'org.dcm4che3.data.Attributes'
      * @param var3 original type: 'java.lang.String'
      * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
      * @return original return type: 'org.dcm4che3.net.DimseRSP'
      */
-    cfind(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: java_lang_Integer | number, var5: java_lang_Integer | number): Promise<org_dcm4che3_net_DimseRSP | null>;
+    cfind(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: java_lang_Integer | number): Promise<org_dcm4che3_net_DimseRSP | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'int'
      * @param var2 original type: 'org.dcm4che3.data.Attributes'
      * @param var3 original type: 'java.lang.String'
      * @param var4 original type: 'int'
-     * @param var5 original type: 'int'
      * @return original return type: 'org.dcm4che3.net.DimseRSP'
      */
-    cfindSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: java_lang_Integer | number, var5: java_lang_Integer | number): org_dcm4che3_net_DimseRSP | null;
+    cfindSync(var0: string | null, var1: java_lang_Integer | number, var2: org_dcm4che3_data_Attributes | null, var3: string | null, var4: java_lang_Integer | number): org_dcm4che3_net_DimseRSP | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.util.EnumSet'
@@ -939,16 +939,6 @@ export declare class AssociationClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     getCallingAETSync(): string | null;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -970,6 +960,16 @@ export declare class AssociationClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
      * @return original return type: 'org.dcm4che3.net.pdu.AAssociateRQ'
      */
     getAAssociateRQ(): Promise<org_dcm4che3_net_pdu_AAssociateRQ | null>;
@@ -989,16 +989,18 @@ export declare class AssociationClass extends JavaClass {
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     * @param var3 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
      */
-    ndelete(var0: string | null, var1: string | null, var2: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
+    ndelete(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.String'
-     * @return original return type: 'org.dcm4che3.net.DimseRSP'
+     * @param var3 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
      */
-    ndeleteSync(var0: string | null, var1: string | null, var2: string | null): org_dcm4che3_net_DimseRSP | null;
+    ndeleteSync(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DimseRSPHandler | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -1015,18 +1017,16 @@ export declare class AssociationClass extends JavaClass {
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
      */
-    ndelete(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
+    ndelete(var0: string | null, var1: string | null, var2: string | null): Promise<org_dcm4che3_net_DimseRSP | null>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
+     * @return original return type: 'org.dcm4che3.net.DimseRSP'
      */
-    ndeleteSync(var0: string | null, var1: string | null, var2: string | null, var3: org_dcm4che3_net_DimseRSPHandler | null): void;
+    ndeleteSync(var0: string | null, var1: string | null, var2: string | null): org_dcm4che3_net_DimseRSP | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -1213,6 +1213,16 @@ export declare class AssociationClass extends JavaClass {
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'boolean'
      */
+    isSCUFor(var0: string | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
+     */
+    isSCUForSync(var0: string | null): boolean;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
+     */
     isSCPFor(var0: string | null): Promise<boolean>;
     /**
      * @param var0 original type: 'java.lang.String'
@@ -1221,14 +1231,46 @@ export declare class AssociationClass extends JavaClass {
     isSCPForSync(var0: string | null): boolean;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'boolean'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'org.dcm4che3.data.Attributes'
+     * @param var4 original type: 'java.lang.String'
+     * @param var5 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
      */
-    isSCUFor(var0: string | null): Promise<boolean>;
+    neventReport(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: org_dcm4che3_data_Attributes | null, var4: string | null, var5: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'boolean'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'org.dcm4che3.data.Attributes'
+     * @param var4 original type: 'java.lang.String'
+     * @param var5 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
      */
-    isSCUForSync(var0: string | null): boolean;
+    neventReportSync(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: org_dcm4che3_data_Attributes | null, var4: string | null, var5: org_dcm4che3_net_DimseRSPHandler | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'org.dcm4che3.data.Attributes'
+     * @param var5 original type: 'java.lang.String'
+     * @param var6 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
+     */
+    neventReport(var0: string | null, var1: string | null, var2: string | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_Attributes | null, var5: string | null, var6: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @param var2 original type: 'java.lang.String'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'org.dcm4che3.data.Attributes'
+     * @param var5 original type: 'java.lang.String'
+     * @param var6 original type: 'org.dcm4che3.net.DimseRSPHandler'
+     * @return original return type: 'void'
+     */
+    neventReportSync(var0: string | null, var1: string | null, var2: string | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_Attributes | null, var5: string | null, var6: org_dcm4che3_net_DimseRSPHandler | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -1267,48 +1309,6 @@ export declare class AssociationClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.net.DimseRSP'
      */
     neventReportSync(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: org_dcm4che3_data_Attributes | null, var4: string | null): org_dcm4che3_net_DimseRSP | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'org.dcm4che3.data.Attributes'
-     * @param var5 original type: 'java.lang.String'
-     * @param var6 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    neventReport(var0: string | null, var1: string | null, var2: string | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_Attributes | null, var5: string | null, var6: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'java.lang.String'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'org.dcm4che3.data.Attributes'
-     * @param var5 original type: 'java.lang.String'
-     * @param var6 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    neventReportSync(var0: string | null, var1: string | null, var2: string | null, var3: java_lang_Integer | number, var4: org_dcm4che3_data_Attributes | null, var5: string | null, var6: org_dcm4che3_net_DimseRSPHandler | null): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'org.dcm4che3.data.Attributes'
-     * @param var4 original type: 'java.lang.String'
-     * @param var5 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    neventReport(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: org_dcm4che3_data_Attributes | null, var4: string | null, var5: org_dcm4che3_net_DimseRSPHandler | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'org.dcm4che3.data.Attributes'
-     * @param var4 original type: 'java.lang.String'
-     * @param var5 original type: 'org.dcm4che3.net.DimseRSPHandler'
-     * @return original return type: 'void'
-     */
-    neventReportSync(var0: string | null, var1: string | null, var2: java_lang_Integer | number, var3: org_dcm4che3_data_Attributes | null, var4: string | null, var5: org_dcm4che3_net_DimseRSPHandler | null): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.util.EnumSet'

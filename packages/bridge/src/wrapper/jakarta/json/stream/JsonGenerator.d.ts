@@ -49,14 +49,6 @@ export declare class JsonGeneratorClass extends JavaClass {
      */
     writeStartObjectSync(): JsonGenerator | null;
     /**
-     * @return original return type: 'jakarta.json.stream.JsonGenerator'
-     */
-    writeStartArray(): Promise<JsonGenerator | null>;
-    /**
-     * @return original return type: 'jakarta.json.stream.JsonGenerator'
-     */
-    writeStartArraySync(): JsonGenerator | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
      */
@@ -69,11 +61,11 @@ export declare class JsonGeneratorClass extends JavaClass {
     /**
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
      */
-    writeNull(): Promise<JsonGenerator | null>;
+    writeStartArray(): Promise<JsonGenerator | null>;
     /**
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
      */
-    writeNullSync(): JsonGenerator | null;
+    writeStartArraySync(): JsonGenerator | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
@@ -84,6 +76,14 @@ export declare class JsonGeneratorClass extends JavaClass {
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
      */
     writeNullSync(var0: string | null): JsonGenerator | null;
+    /**
+     * @return original return type: 'jakarta.json.stream.JsonGenerator'
+     */
+    writeNull(): Promise<JsonGenerator | null>;
+    /**
+     * @return original return type: 'jakarta.json.stream.JsonGenerator'
+     */
+    writeNullSync(): JsonGenerator | null;
     /**
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
      */
@@ -312,10 +312,6 @@ export interface JsonGeneratorInterface {
      */
     writeStartObject(): JsonGenerator | null;
     /**
-     * @return original return type: 'jakarta.json.stream.JsonGenerator'
-     */
-    writeStartArray(): JsonGenerator | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
      */
@@ -323,12 +319,16 @@ export interface JsonGeneratorInterface {
     /**
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
      */
-    writeNull(): JsonGenerator | null;
+    writeStartArray(): JsonGenerator | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
      */
     writeNull(var0: string | null): JsonGenerator | null;
+    /**
+     * @return original return type: 'jakarta.json.stream.JsonGenerator'
+     */
+    writeNull(): JsonGenerator | null;
     /**
      * @return original return type: 'jakarta.json.stream.JsonGenerator'
      */

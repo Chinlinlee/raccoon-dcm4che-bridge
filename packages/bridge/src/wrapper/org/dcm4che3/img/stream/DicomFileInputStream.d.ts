@@ -86,6 +86,14 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     availableSync(): number;
     /**
+     * @return original return type: 'boolean'
+     */
+    hasImageDescriptor(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    hasImageDescriptorSync(): boolean;
+    /**
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     readItem(): Promise<org_dcm4che3_data_Attributes | null>;
@@ -130,19 +138,15 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     bigEndianSync(): boolean;
     /**
-     * @param var0 original type: 'short[]'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
+     * @param var0 original type: 'byte[]'
      * @return original return type: 'void'
      */
-    readFully(var0: (java_lang_Short | number)[] | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<void>;
+    readFully(var0: Buffer | null): Promise<void>;
     /**
-     * @param var0 original type: 'short[]'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
+     * @param var0 original type: 'byte[]'
      * @return original return type: 'void'
      */
-    readFullySync(var0: (java_lang_Short | number)[] | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): void;
+    readFullySync(var0: Buffer | null): void;
     /**
      * @param var0 original type: 'byte[]'
      * @param var1 original type: 'int'
@@ -158,15 +162,19 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     readFullySync(var0: Buffer | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): void;
     /**
-     * @param var0 original type: 'byte[]'
+     * @param var0 original type: 'short[]'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
      * @return original return type: 'void'
      */
-    readFully(var0: Buffer | null): Promise<void>;
+    readFully(var0: (java_lang_Short | number)[] | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<void>;
     /**
-     * @param var0 original type: 'byte[]'
+     * @param var0 original type: 'short[]'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
      * @return original return type: 'void'
      */
-    readFullySync(var0: Buffer | null): void;
+    readFullySync(var0: (java_lang_Short | number)[] | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'long'
@@ -236,6 +244,14 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     getMetadataSync(): org_dcm4che3_img_DicomMetaData | null;
     /**
+     * @return original return type: 'int'
+     */
+    read(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    readSync(): number;
+    /**
      * @param var0 original type: 'byte[]'
      * @return original return type: 'int'
      */
@@ -262,14 +278,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
     /**
      * @return original return type: 'int'
      */
-    read(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    readSync(): number;
-    /**
-     * @return original return type: 'int'
-     */
     level(): Promise<number>;
     /**
      * @return original return type: 'int'
@@ -284,16 +292,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     getPreambleSync(): Buffer | null;
     /**
-     * @param var0 original type: 'boolean'
-     * @return original return type: 'void'
-     */
-    setConcatenateBulkDataFiles(var0: java_lang_Boolean | boolean): Promise<void>;
-    /**
-     * @param var0 original type: 'boolean'
-     * @return original return type: 'void'
-     */
-    setConcatenateBulkDataFilesSync(var0: java_lang_Boolean | boolean): void;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'void'
      */
@@ -303,6 +301,16 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      * @return original return type: 'void'
      */
     setURISync(var0: string | null): void;
+    /**
+     * @param var0 original type: 'boolean'
+     * @return original return type: 'void'
+     */
+    setConcatenateBulkDataFiles(var0: java_lang_Boolean | boolean): Promise<void>;
+    /**
+     * @param var0 original type: 'boolean'
+     * @return original return type: 'void'
+     */
+    setConcatenateBulkDataFilesSync(var0: java_lang_Boolean | boolean): void;
     /**
      * @return original return type: 'org.dcm4che3.img.stream.ImageDescriptor'
      */
@@ -354,6 +362,16 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     resetSync(): void;
     /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'byte[]'
+     */
+    readNBytes(var0: java_lang_Integer | number): Promise<Buffer | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'byte[]'
+     */
+    readNBytesSync(var0: java_lang_Integer | number): Buffer | null;
+    /**
      * @param var0 original type: 'byte[]'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -368,15 +386,13 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     readNBytesSync(var0: Buffer | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number): number;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'byte[]'
+     * @return original return type: 'boolean'
      */
-    readNBytes(var0: java_lang_Integer | number): Promise<Buffer | null>;
+    isConcatenateBulkDataFiles(): Promise<boolean>;
     /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'byte[]'
+     * @return original return type: 'boolean'
      */
-    readNBytesSync(var0: java_lang_Integer | number): Buffer | null;
+    isConcatenateBulkDataFilesSync(): boolean;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'long'
@@ -389,14 +405,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      * @return original return type: 'void'
      */
     readItemValueSync(var0: org_dcm4che3_data_Attributes | null, var1: java_lang_Long | bigint | number): void;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isConcatenateBulkDataFiles(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isConcatenateBulkDataFilesSync(): boolean;
     /**
      * @return original return type: 'org.dcm4che3.data.VR'
      */
@@ -435,16 +443,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
     createBulkDataSync(var0: org_dcm4che3_io_DicomInputStream | null): org_dcm4che3_data_BulkData | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -463,6 +461,16 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
@@ -528,14 +536,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     skipSync(var0: java_lang_Long | bigint | number): number;
     /**
-     * @return original return type: 'long'
-     */
-    unsignedLength(): Promise<number>;
-    /**
-     * @return original return type: 'long'
-     */
-    unsignedLengthSync(): number;
-    /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @return original return type: 'void'
      */
@@ -556,6 +556,14 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     setAllocateLimitSync(var0: java_lang_Integer | number): void;
     /**
+     * @return original return type: 'long'
+     */
+    unsignedLength(): Promise<number>;
+    /**
+     * @return original return type: 'long'
+     */
+    unsignedLengthSync(): number;
+    /**
      * @param var0 original type: 'java.io.File'
      * @return original return type: 'void'
      */
@@ -566,14 +574,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     setBulkDataDirectorySync(var0: java_io_File | null): void;
     /**
-     * @return original return type: 'void'
-     */
-    readHeader(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    readHeaderSync(): void;
-    /**
      * @param var0 original type: 'java.util.function.Predicate'
      * @return original return type: 'void'
      */
@@ -583,6 +583,14 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      * @return original return type: 'void'
      */
     readHeaderSync(var0: java_util_function_Predicate | JavaInterfaceProxy<java_util_function_PredicateInterface> | null): void;
+    /**
+     * @return original return type: 'void'
+     */
+    readHeader(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    readHeaderSync(): void;
     /**
      * @param var0 original type: 'java.io.OutputStream'
      * @return original return type: 'long'
@@ -678,6 +686,26 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     getBulkDataFilePrefixSync(): string | null;
     /**
+     * @return original return type: 'byte[]'
+     */
+    readValue(): Promise<Buffer | null>;
+    /**
+     * @return original return type: 'byte[]'
+     */
+    readValueSync(): Buffer | null;
+    /**
+     * @param var0 original type: 'org.dcm4che3.io.DicomInputStream'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'void'
+     */
+    readValue(var0: org_dcm4che3_io_DicomInputStream | null, var1: org_dcm4che3_data_Attributes | null): Promise<void>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.io.DicomInputStream'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'void'
+     */
+    readValueSync(var0: org_dcm4che3_io_DicomInputStream | null, var1: org_dcm4che3_data_Attributes | null): void;
+    /**
      * @param var0 original type: 'org.dcm4che3.io.DicomInputStream'
      * @param var1 original type: 'org.dcm4che3.data.Sequence'
      * @return original return type: 'void'
@@ -701,26 +729,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      * @return original return type: 'void'
      */
     readValueSync(var0: org_dcm4che3_io_DicomInputStream | null, var1: org_dcm4che3_data_Fragments | null): void;
-    /**
-     * @return original return type: 'byte[]'
-     */
-    readValue(): Promise<Buffer | null>;
-    /**
-     * @return original return type: 'byte[]'
-     */
-    readValueSync(): Buffer | null;
-    /**
-     * @param var0 original type: 'org.dcm4che3.io.DicomInputStream'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'void'
-     */
-    readValue(var0: org_dcm4che3_io_DicomInputStream | null, var1: org_dcm4che3_data_Attributes | null): Promise<void>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.io.DicomInputStream'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'void'
-     */
-    readValueSync(var0: org_dcm4che3_io_DicomInputStream | null, var1: org_dcm4che3_data_Attributes | null): void;
     /**
      * @return original return type: 'org.dcm4che3.io.BulkDataDescriptor'
      */
@@ -780,26 +788,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     getTagPositionSync(): number;
     /**
-     * @param var0 original type: 'java.util.function.Predicate'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    readDataset(var0: java_util_function_Predicate | JavaInterfaceProxy<java_util_function_PredicateInterface> | null): Promise<org_dcm4che3_data_Attributes | null>;
-    /**
-     * @param var0 original type: 'java.util.function.Predicate'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    readDatasetSync(var0: java_util_function_Predicate | JavaInterfaceProxy<java_util_function_PredicateInterface> | null): org_dcm4che3_data_Attributes | null;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    readDataset(var0: java_lang_Integer | number): Promise<org_dcm4che3_data_Attributes | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    readDatasetSync(var0: java_lang_Integer | number): org_dcm4che3_data_Attributes | null;
-    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'org.dcm4che3.data.Attributes'
@@ -811,6 +799,16 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     readDatasetSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): org_dcm4che3_data_Attributes | null;
+    /**
+     * @param var0 original type: 'java.util.function.Predicate'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    readDataset(var0: java_util_function_Predicate | JavaInterfaceProxy<java_util_function_PredicateInterface> | null): Promise<org_dcm4che3_data_Attributes | null>;
+    /**
+     * @param var0 original type: 'java.util.function.Predicate'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    readDatasetSync(var0: java_util_function_Predicate | JavaInterfaceProxy<java_util_function_PredicateInterface> | null): org_dcm4che3_data_Attributes | null;
     /**
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
@@ -831,6 +829,16 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     readDatasetSync(var0: java_lang_Long | bigint | number, var1: java_util_function_Predicate | JavaInterfaceProxy<java_util_function_PredicateInterface> | null): org_dcm4che3_data_Attributes | null;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    readDataset(var0: java_lang_Integer | number): Promise<org_dcm4che3_data_Attributes | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    readDatasetSync(var0: java_lang_Integer | number): org_dcm4che3_data_Attributes | null;
     /**
      * @param var0 original type: 'long'
      * @return original return type: 'void'
@@ -854,22 +862,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      */
     static toAttributePathSync(var0: java_util_List | JavaInterfaceProxy<java_util_ListInterface> | null, var1: java_lang_Integer | number): string | null;
     /**
-     * @return original return type: 'boolean'
-     */
-    explicitVR(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    explicitVRSync(): boolean;
-    /**
-     * @return original return type: 'long'
-     */
-    getPosition(): Promise<number>;
-    /**
-     * @return original return type: 'long'
-     */
-    getPositionSync(): number;
-    /**
      * @param var0 original type: 'org.dcm4che3.io.DicomInputHandler'
      * @return original return type: 'void'
      */
@@ -879,6 +871,22 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      * @return original return type: 'void'
      */
     setDicomInputHandlerSync(var0: org_dcm4che3_io_DicomInputHandler | JavaInterfaceProxy<org_dcm4che3_io_DicomInputHandlerInterface> | null): void;
+    /**
+     * @return original return type: 'long'
+     */
+    getPosition(): Promise<number>;
+    /**
+     * @return original return type: 'long'
+     */
+    getPositionSync(): number;
+    /**
+     * @return original return type: 'boolean'
+     */
+    explicitVR(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    explicitVRSync(): boolean;
     /**
      * @return original return type: 'java.io.File'
      */
@@ -915,18 +923,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
     isExcludeBulkDataSync(): boolean;
     /**
      * @param var0 original type: 'java.io.InputStream'
-     * @param var1 original type: 'long'
-     * @return original return type: 'org.dcm4che3.io.DicomInputStream'
-     */
-    static createWithLimit(var0: java_io_InputStream | null, var1: java_lang_Long | bigint | number): Promise<org_dcm4che3_io_DicomInputStream | null>;
-    /**
-     * @param var0 original type: 'java.io.InputStream'
-     * @param var1 original type: 'long'
-     * @return original return type: 'org.dcm4che3.io.DicomInputStream'
-     */
-    static createWithLimitSync(var0: java_io_InputStream | null, var1: java_lang_Long | bigint | number): org_dcm4che3_io_DicomInputStream | null;
-    /**
-     * @param var0 original type: 'java.io.InputStream'
      * @param var1 original type: 'java.lang.String'
      * @param var2 original type: 'long'
      * @return original return type: 'org.dcm4che3.io.DicomInputStream'
@@ -939,6 +935,26 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.io.DicomInputStream'
      */
     static createWithLimitSync(var0: java_io_InputStream | null, var1: string | null, var2: java_lang_Long | bigint | number): org_dcm4che3_io_DicomInputStream | null;
+    /**
+     * @param var0 original type: 'java.io.InputStream'
+     * @param var1 original type: 'long'
+     * @return original return type: 'org.dcm4che3.io.DicomInputStream'
+     */
+    static createWithLimit(var0: java_io_InputStream | null, var1: java_lang_Long | bigint | number): Promise<org_dcm4che3_io_DicomInputStream | null>;
+    /**
+     * @param var0 original type: 'java.io.InputStream'
+     * @param var1 original type: 'long'
+     * @return original return type: 'org.dcm4che3.io.DicomInputStream'
+     */
+    static createWithLimitSync(var0: java_io_InputStream | null, var1: java_lang_Long | bigint | number): org_dcm4che3_io_DicomInputStream | null;
+    /**
+     * @return original return type: 'java.util.Optional'
+     */
+    getImageDescriptorOptional(): Promise<java_util_Optional | null>;
+    /**
+     * @return original return type: 'java.util.Optional'
+     */
+    getImageDescriptorOptionalSync(): java_util_Optional | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'void'
@@ -960,31 +976,6 @@ export declare class DicomFileInputStreamClass extends JavaClass {
     static newInstanceAsync(var0: string | null): Promise<DicomFileInputStream>;
     /**
      * @param var0 original type: 'java.nio.file.Path'
-     */
-    constructor(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null);
-    /**
-     * @param var0 original type: 'java.nio.file.Path'
-     * @return original return type: 'org.dcm4che3.img.stream.DicomFileInputStream'
-     */
-    static newInstanceAsync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): Promise<DicomFileInputStream>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasImageDescriptor(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    hasImageDescriptorSync(): boolean;
-    /**
-     * @return original return type: 'java.util.Optional'
-     */
-    getImageDescriptorOptional(): Promise<java_util_Optional | null>;
-    /**
-     * @return original return type: 'java.util.Optional'
-     */
-    getImageDescriptorOptionalSync(): java_util_Optional | null;
-    /**
-     * @param var0 original type: 'java.nio.file.Path'
      * @param var1 original type: 'org.dcm4che3.img.DicomMetaData'
      */
     constructor(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: org_dcm4che3_img_DicomMetaData | null);
@@ -994,6 +985,15 @@ export declare class DicomFileInputStreamClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.img.stream.DicomFileInputStream'
      */
     static newInstanceAsync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null, var1: org_dcm4che3_img_DicomMetaData | null): Promise<DicomFileInputStream>;
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     */
+    constructor(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null);
+    /**
+     * @param var0 original type: 'java.nio.file.Path'
+     * @return original return type: 'org.dcm4che3.img.stream.DicomFileInputStream'
+     */
+    static newInstanceAsync(var0: java_nio_file_Path | JavaInterfaceProxy<java_nio_file_PathInterface> | null): Promise<DicomFileInputStream>;
 }
 declare const DicomFileInputStream_base: typeof DicomFileInputStreamClass;
 /**

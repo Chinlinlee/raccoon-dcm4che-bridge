@@ -30,16 +30,6 @@ export declare class IssuerClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -59,6 +49,16 @@ export declare class IssuerClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
      * @return original return type: 'java.lang.String'
      */
     getLocalNamespaceEntityID(): Promise<string | null>;
@@ -70,22 +70,22 @@ export declare class IssuerClass extends JavaClass {
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @return original return type: 'org.dcm4che3.data.Issuer'
      */
-    static valueOf(var0: org_dcm4che3_data_Attributes | null): Promise<Issuer | null>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'org.dcm4che3.data.Issuer'
-     */
-    static valueOfSync(var0: org_dcm4che3_data_Attributes | null): Issuer | null;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @return original return type: 'org.dcm4che3.data.Issuer'
-     */
     static fromIssuerOfPatientID(var0: org_dcm4che3_data_Attributes | null): Promise<Issuer | null>;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @return original return type: 'org.dcm4che3.data.Issuer'
      */
     static fromIssuerOfPatientIDSync(var0: org_dcm4che3_data_Attributes | null): Issuer | null;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'org.dcm4che3.data.Issuer'
+     */
+    static valueOf(var0: org_dcm4che3_data_Attributes | null): Promise<Issuer | null>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'org.dcm4che3.data.Issuer'
+     */
+    static valueOfSync(var0: org_dcm4che3_data_Attributes | null): Issuer | null;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -102,6 +102,16 @@ export declare class IssuerClass extends JavaClass {
      * @return original return type: 'void'
      */
     notifyAllSync(): void;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Issuer'
+     * @return original return type: 'boolean'
+     */
+    isLesserQualifiedThan(var0: IssuerClass | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Issuer'
+     * @return original return type: 'boolean'
+     */
+    isLesserQualifiedThanSync(var0: IssuerClass | null): boolean;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Issuer'
      * @param var1 original type: 'boolean'
@@ -126,16 +136,6 @@ export declare class IssuerClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     matchesSync(var0: IssuerClass | null): boolean;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Issuer'
-     * @return original return type: 'boolean'
-     */
-    isLesserQualifiedThan(var0: IssuerClass | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Issuer'
-     * @return original return type: 'boolean'
-     */
-    isLesserQualifiedThanSync(var0: IssuerClass | null): boolean;
     /**
      * @return original return type: 'void'
      */
@@ -189,6 +189,24 @@ export declare class IssuerClass extends JavaClass {
      */
     toItemSync(): org_dcm4che3_data_Attributes | null;
     /**
+     * @param var0 original type: 'org.dcm4che3.data.Issuer'
+     */
+    constructor(var0: IssuerClass | null);
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Issuer'
+     * @return original return type: 'org.dcm4che3.data.Issuer'
+     */
+    static newInstanceAsync(var0: IssuerClass | null): Promise<Issuer>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     */
+    constructor(var0: org_dcm4che3_data_Attributes | null);
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @return original return type: 'org.dcm4che3.data.Issuer'
+     */
+    static newInstanceAsync(var0: org_dcm4che3_data_Attributes | null): Promise<Issuer>;
+    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'org.dcm4che3.data.Attributes'
      */
@@ -200,23 +218,16 @@ export declare class IssuerClass extends JavaClass {
      */
     static newInstanceAsync(var0: string | null, var1: org_dcm4che3_data_Attributes | null): Promise<Issuer>;
     /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'char'
      */
-    constructor(var0: org_dcm4che3_data_Attributes | null);
+    constructor(var0: string | null, var1: string | null);
     /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'char'
      * @return original return type: 'org.dcm4che3.data.Issuer'
      */
-    static newInstanceAsync(var0: org_dcm4che3_data_Attributes | null): Promise<Issuer>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Issuer'
-     */
-    constructor(var0: IssuerClass | null);
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Issuer'
-     * @return original return type: 'org.dcm4che3.data.Issuer'
-     */
-    static newInstanceAsync(var0: IssuerClass | null): Promise<Issuer>;
+    static newInstanceAsync(var0: string | null, var1: string | null): Promise<Issuer>;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
@@ -239,17 +250,6 @@ export declare class IssuerClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Issuer'
      */
     static newInstanceAsync(var0: string | null): Promise<Issuer>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'char'
-     */
-    constructor(var0: string | null, var1: string | null);
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'char'
-     * @return original return type: 'org.dcm4che3.data.Issuer'
-     */
-    static newInstanceAsync(var0: string | null, var1: string | null): Promise<Issuer>;
 }
 declare const Issuer_base: typeof IssuerClass;
 /**

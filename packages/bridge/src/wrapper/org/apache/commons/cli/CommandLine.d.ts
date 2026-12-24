@@ -16,16 +16,6 @@ import { List as java_util_List } from "./../../../../java/util/List";
  */
 export declare class CommandLineClass extends JavaClass {
     /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @return original return type: 'java.util.Properties'
-     */
-    getOptionProperties(var0: org_apache_commons_cli_Option | null): Promise<java_util_Properties | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @return original return type: 'java.util.Properties'
-     */
-    getOptionPropertiesSync(var0: org_apache_commons_cli_Option | null): java_util_Properties | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.util.Properties'
      */
@@ -36,6 +26,16 @@ export declare class CommandLineClass extends JavaClass {
      */
     getOptionPropertiesSync(var0: string | null): java_util_Properties | null;
     /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @return original return type: 'java.util.Properties'
+     */
+    getOptionProperties(var0: org_apache_commons_cli_Option | null): Promise<java_util_Properties | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @return original return type: 'java.util.Properties'
+     */
+    getOptionPropertiesSync(var0: org_apache_commons_cli_Option | null): java_util_Properties | null;
+    /**
      * @return original return type: 'java.lang.Class'
      */
     getClass(): Promise<java_lang_Class>;
@@ -43,16 +43,6 @@ export declare class CommandLineClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -74,6 +64,16 @@ export declare class CommandLineClass extends JavaClass {
      */
     waitSync(): void;
     /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
      * @return original return type: 'void'
      */
     notifyAll(): Promise<void>;
@@ -81,26 +81,6 @@ export declare class CommandLineClass extends JavaClass {
      * @return original return type: 'void'
      */
     notifyAllSync(): void;
-    /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'int'
-     */
-    getOptionCount(var0: string | null): Promise<number>;
-    /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'int'
-     */
-    getOptionCountSync(var0: string | null): number;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'int'
-     */
-    getOptionCount(var0: string | null): Promise<number>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'int'
-     */
-    getOptionCountSync(var0: string | null): number;
     /**
      * @param var0 original type: 'org.apache.commons.cli.Option'
      * @return original return type: 'int'
@@ -112,105 +92,25 @@ export declare class CommandLineClass extends JavaClass {
      */
     getOptionCountSync(var0: org_apache_commons_cli_Option | null): number;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'java.lang.Object'
+     * @param var0 original type: 'char'
+     * @return original return type: 'int'
      */
-    getParsedOptionValue(var0: string | null, var1: BasicOrJavaType | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValueSync(var0: string | null, var1: BasicOrJavaType | null): BasicOrJavaType | null;
+    getOptionCount(var0: string | null): Promise<number>;
     /**
      * @param var0 original type: 'char'
-     * @return original return type: 'java.lang.Object'
+     * @return original return type: 'int'
      */
-    getParsedOptionValue(var0: string | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValueSync(var0: string | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValue(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValueSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValue(var0: org_apache_commons_cli_OptionGroup | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValue(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): BasicOrJavaType | null;
+    getOptionCountSync(var0: string | null): number;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.Object'
+     * @return original return type: 'int'
      */
-    getParsedOptionValue(var0: string | null): Promise<BasicOrJavaType | null>;
+    getOptionCount(var0: string | null): Promise<number>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.Object'
+     * @return original return type: 'int'
      */
-    getParsedOptionValueSync(var0: string | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValue(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValueSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValue(var0: string | null, var1: BasicOrJavaType | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.lang.Object'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValueSync(var0: string | null, var1: BasicOrJavaType | null): BasicOrJavaType | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValue(var0: org_apache_commons_cli_Option | null): Promise<BasicOrJavaType | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @return original return type: 'java.lang.Object'
-     */
-    getParsedOptionValueSync(var0: org_apache_commons_cli_Option | null): BasicOrJavaType | null;
+    getOptionCountSync(var0: string | null): number;
     /**
      * @param var0 original type: 'org.apache.commons.cli.Option'
      * @param var1 original type: 'java.util.function.Supplier'
@@ -225,6 +125,16 @@ export declare class CommandLineClass extends JavaClass {
     getParsedOptionValueSync(var0: org_apache_commons_cli_Option | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValue(var0: org_apache_commons_cli_Option | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValueSync(var0: org_apache_commons_cli_Option | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
      * @param var1 original type: 'java.lang.Object'
      * @return original return type: 'java.lang.Object'
      */
@@ -235,6 +145,74 @@ export declare class CommandLineClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     getParsedOptionValueSync(var0: org_apache_commons_cli_Option | null, var1: BasicOrJavaType | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValue(var0: string | null, var1: BasicOrJavaType | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValueSync(var0: string | null, var1: BasicOrJavaType | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValue(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValueSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'char'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValue(var0: string | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'char'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValueSync(var0: string | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValue(var0: string | null, var1: BasicOrJavaType | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValueSync(var0: string | null, var1: BasicOrJavaType | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValue(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValueSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValue(var0: string | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValueSync(var0: string | null): BasicOrJavaType | null;
     /**
      * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
      * @param var1 original type: 'java.lang.Object'
@@ -247,6 +225,120 @@ export declare class CommandLineClass extends JavaClass {
      * @return original return type: 'java.lang.Object'
      */
     getParsedOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null, var1: BasicOrJavaType | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValue(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValue(var0: org_apache_commons_cli_OptionGroup | null): Promise<BasicOrJavaType | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @return original return type: 'java.lang.Object'
+     */
+    getParsedOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null): BasicOrJavaType | null;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValues(var0: org_apache_commons_cli_OptionGroup | null, var1: (BasicOrJavaType | null)[] | null): Promise<(BasicOrJavaType | null)[] | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValuesSync(var0: org_apache_commons_cli_OptionGroup | null, var1: (BasicOrJavaType | null)[] | null): (BasicOrJavaType | null)[] | null;
+    /**
+     * @param var0 original type: 'char'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValues(var0: string | null): Promise<(BasicOrJavaType | null)[] | null>;
+    /**
+     * @param var0 original type: 'char'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValuesSync(var0: string | null): (BasicOrJavaType | null)[] | null;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValues(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<(BasicOrJavaType | null)[] | null>;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValuesSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): (BasicOrJavaType | null)[] | null;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValues(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<(BasicOrJavaType | null)[] | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValuesSync(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): (BasicOrJavaType | null)[] | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValues(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<(BasicOrJavaType | null)[] | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValuesSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): (BasicOrJavaType | null)[] | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValues(var0: string | null): Promise<(BasicOrJavaType | null)[] | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValuesSync(var0: string | null): (BasicOrJavaType | null)[] | null;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValues(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<(BasicOrJavaType | null)[] | null>;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValuesSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): (BasicOrJavaType | null)[] | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValues(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<(BasicOrJavaType | null)[] | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.Object[]'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValuesSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): (BasicOrJavaType | null)[] | null;
     /**
      * @param var0 original type: 'org.apache.commons.cli.Option'
      * @return original return type: 'java.lang.Object[]'
@@ -270,6 +362,16 @@ export declare class CommandLineClass extends JavaClass {
      */
     getParsedOptionValuesSync(var0: org_apache_commons_cli_Option | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): (BasicOrJavaType | null)[] | null;
     /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValues(var0: org_apache_commons_cli_OptionGroup | null): Promise<(BasicOrJavaType | null)[] | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @return original return type: 'java.lang.Object[]'
+     */
+    getParsedOptionValuesSync(var0: org_apache_commons_cli_OptionGroup | null): (BasicOrJavaType | null)[] | null;
+    /**
      * @param var0 original type: 'org.apache.commons.cli.Option'
      * @param var1 original type: 'java.lang.Object[]'
      * @return original return type: 'java.lang.Object[]'
@@ -281,108 +383,6 @@ export declare class CommandLineClass extends JavaClass {
      * @return original return type: 'java.lang.Object[]'
      */
     getParsedOptionValuesSync(var0: org_apache_commons_cli_Option | null, var1: (BasicOrJavaType | null)[] | null): (BasicOrJavaType | null)[] | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValues(var0: org_apache_commons_cli_OptionGroup | null): Promise<(BasicOrJavaType | null)[] | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValuesSync(var0: org_apache_commons_cli_OptionGroup | null): (BasicOrJavaType | null)[] | null;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValues(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<(BasicOrJavaType | null)[] | null>;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValuesSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): (BasicOrJavaType | null)[] | null;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValues(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<(BasicOrJavaType | null)[] | null>;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValuesSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): (BasicOrJavaType | null)[] | null;
-    /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValues(var0: string | null): Promise<(BasicOrJavaType | null)[] | null>;
-    /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValuesSync(var0: string | null): (BasicOrJavaType | null)[] | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValues(var0: string | null, var1: (BasicOrJavaType | null)[] | null): Promise<(BasicOrJavaType | null)[] | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValuesSync(var0: string | null, var1: (BasicOrJavaType | null)[] | null): (BasicOrJavaType | null)[] | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValues(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<(BasicOrJavaType | null)[] | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValuesSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): (BasicOrJavaType | null)[] | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValues(var0: string | null): Promise<(BasicOrJavaType | null)[] | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValuesSync(var0: string | null): (BasicOrJavaType | null)[] | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValues(var0: org_apache_commons_cli_OptionGroup | null, var1: (BasicOrJavaType | null)[] | null): Promise<(BasicOrJavaType | null)[] | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @param var1 original type: 'java.lang.Object[]'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValuesSync(var0: org_apache_commons_cli_OptionGroup | null, var1: (BasicOrJavaType | null)[] | null): (BasicOrJavaType | null)[] | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValues(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<(BasicOrJavaType | null)[] | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.Object[]'
-     */
-    getParsedOptionValuesSync(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): (BasicOrJavaType | null)[] | null;
     /**
      * @return original return type: 'java.lang.String[]'
      */
@@ -428,16 +428,6 @@ export declare class CommandLineClass extends JavaClass {
      */
     hasOptionSync(var0: string | null): boolean;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'boolean'
-     */
-    hasOption(var0: string | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'boolean'
-     */
-    hasOptionSync(var0: string | null): boolean;
-    /**
      * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
      * @return original return type: 'boolean'
      */
@@ -448,6 +438,16 @@ export declare class CommandLineClass extends JavaClass {
      */
     hasOptionSync(var0: org_apache_commons_cli_OptionGroup | null): boolean;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
+     */
+    hasOption(var0: string | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'boolean'
+     */
+    hasOptionSync(var0: string | null): boolean;
+    /**
      * @return original return type: 'int'
      */
     hashCode(): Promise<number>;
@@ -457,24 +457,140 @@ export declare class CommandLineClass extends JavaClass {
     hashCodeSync(): number;
     /**
      * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @return original return type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.String'
      */
-    getOptionValues(var0: org_apache_commons_cli_OptionGroup | null): Promise<(string | null)[] | null>;
+    getOptionValue(var0: org_apache_commons_cli_OptionGroup | null): Promise<string | null>;
     /**
      * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @return original return type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.String'
      */
-    getOptionValuesSync(var0: org_apache_commons_cli_OptionGroup | null): (string | null)[] | null;
+    getOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null): string | null;
+    /**
+     * @param var0 original type: 'char'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValue(var0: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'char'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValueSync(var0: string | null): string | null;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValue(var0: string | null, var1: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValueSync(var0: string | null, var1: string | null): string | null;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValue(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'char'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValueSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): string | null;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValue(var0: org_apache_commons_cli_Option | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValueSync(var0: org_apache_commons_cli_Option | null): string | null;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValue(var0: org_apache_commons_cli_Option | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValueSync(var0: org_apache_commons_cli_Option | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): string | null;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValue(var0: org_apache_commons_cli_Option | null, var1: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.Option'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValueSync(var0: org_apache_commons_cli_Option | null, var1: string | null): string | null;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValue(var0: org_apache_commons_cli_OptionGroup | null, var1: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null, var1: string | null): string | null;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValue(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): string | null;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.String'
      */
-    getOptionValues(var0: string | null): Promise<(string | null)[] | null>;
+    getOptionValue(var0: string | null): Promise<string | null>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String[]'
+     * @return original return type: 'java.lang.String'
      */
-    getOptionValuesSync(var0: string | null): (string | null)[] | null;
+    getOptionValueSync(var0: string | null): string | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValue(var0: string | null, var1: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValueSync(var0: string | null, var1: string | null): string | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValue(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.util.function.Supplier'
+     * @return original return type: 'java.lang.String'
+     */
+    getOptionValueSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): string | null;
     /**
      * @param var0 original type: 'char'
      * @return original return type: 'java.lang.String[]'
@@ -496,141 +612,25 @@ export declare class CommandLineClass extends JavaClass {
      */
     getOptionValuesSync(var0: org_apache_commons_cli_Option | null): (string | null)[] | null;
     /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
+     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
+     * @return original return type: 'java.lang.String[]'
      */
-    getOptionValue(var0: string | null, var1: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: string | null, var1: string | null): string | null;
+    getOptionValues(var0: org_apache_commons_cli_OptionGroup | null): Promise<(string | null)[] | null>;
     /**
      * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
+     * @return original return type: 'java.lang.String[]'
      */
-    getOptionValue(var0: org_apache_commons_cli_OptionGroup | null, var1: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null, var1: string | null): string | null;
-    /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValue(var0: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'char'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: string | null): string | null;
+    getOptionValuesSync(var0: org_apache_commons_cli_OptionGroup | null): (string | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.String'
+     * @return original return type: 'java.lang.String[]'
      */
-    getOptionValue(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<string | null>;
+    getOptionValues(var0: string | null): Promise<(string | null)[] | null>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.String'
+     * @return original return type: 'java.lang.String[]'
      */
-    getOptionValueSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): string | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValue(var0: string | null, var1: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: string | null, var1: string | null): string | null;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValue(var0: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: string | null): string | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValue(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): string | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValue(var0: org_apache_commons_cli_Option | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: org_apache_commons_cli_Option | null): string | null;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValue(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'char'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: string | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): string | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValue(var0: org_apache_commons_cli_Option | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @param var1 original type: 'java.util.function.Supplier'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: org_apache_commons_cli_Option | null, var1: java_util_function_Supplier | JavaInterfaceProxy<java_util_function_SupplierInterface> | null): string | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValue(var0: org_apache_commons_cli_OptionGroup | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.OptionGroup'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: org_apache_commons_cli_OptionGroup | null): string | null;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValue(var0: org_apache_commons_cli_Option | null, var1: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'org.apache.commons.cli.Option'
-     * @param var1 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    getOptionValueSync(var0: org_apache_commons_cli_Option | null, var1: string | null): string | null;
+    getOptionValuesSync(var0: string | null): (string | null)[] | null;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
@@ -658,22 +658,22 @@ export declare class CommandLineClass extends JavaClass {
      */
     getOptionsSync(): (org_apache_commons_cli_Option | null)[] | null;
     /**
-     * @param var0 original type: 'char'
+     * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.Object'
      */
     getOptionObject(var0: string | null): Promise<BasicOrJavaType | null>;
     /**
-     * @param var0 original type: 'char'
+     * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.Object'
      */
     getOptionObjectSync(var0: string | null): BasicOrJavaType | null;
     /**
-     * @param var0 original type: 'java.lang.String'
+     * @param var0 original type: 'char'
      * @return original return type: 'java.lang.Object'
      */
     getOptionObject(var0: string | null): Promise<BasicOrJavaType | null>;
     /**
-     * @param var0 original type: 'java.lang.String'
+     * @param var0 original type: 'char'
      * @return original return type: 'java.lang.Object'
      */
     getOptionObjectSync(var0: string | null): BasicOrJavaType | null;

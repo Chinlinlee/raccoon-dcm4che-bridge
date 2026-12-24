@@ -22,16 +22,6 @@ export declare class DicomDirReaderClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -50,6 +40,16 @@ export declare class DicomDirReaderClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -209,16 +209,6 @@ export declare class DicomDirReaderClass extends JavaClass {
      */
     findNextStudyRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: org_dcm4che3_data_Attributes | null, var2: org_dcm4che3_media_RecordFactory | null, var3: java_lang_Boolean | boolean, var4: java_lang_Boolean | boolean): org_dcm4che3_data_Attributes | null;
     /**
-     * @param var0 original type: 'java.lang.String[]'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    findPatientRecord(var0: (string | null)[] | null): Promise<org_dcm4che3_data_Attributes | null>;
-    /**
-     * @param var0 original type: 'java.lang.String[]'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    findPatientRecordSync(var0: (string | null)[] | null): org_dcm4che3_data_Attributes | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'org.dcm4che3.media.RecordFactory'
      * @param var2 original type: 'boolean'
@@ -235,17 +225,15 @@ export declare class DicomDirReaderClass extends JavaClass {
      */
     findPatientRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: org_dcm4che3_media_RecordFactory | null, var2: java_lang_Boolean | boolean, var3: java_lang_Boolean | boolean): org_dcm4che3_data_Attributes | null;
     /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'java.lang.String[]'
+     * @param var0 original type: 'java.lang.String[]'
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
-    findNextSeriesRecord(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): Promise<org_dcm4che3_data_Attributes | null>;
+    findPatientRecord(var0: (string | null)[] | null): Promise<org_dcm4che3_data_Attributes | null>;
     /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'java.lang.String[]'
+     * @param var0 original type: 'java.lang.String[]'
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
-    findNextSeriesRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): org_dcm4che3_data_Attributes | null;
+    findPatientRecordSync(var0: (string | null)[] | null): org_dcm4che3_data_Attributes | null;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'org.dcm4che3.data.Attributes'
@@ -264,6 +252,18 @@ export declare class DicomDirReaderClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     findNextSeriesRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: org_dcm4che3_data_Attributes | null, var2: org_dcm4che3_media_RecordFactory | null, var3: java_lang_Boolean | boolean, var4: java_lang_Boolean | boolean): org_dcm4che3_data_Attributes | null;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'java.lang.String[]'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    findNextSeriesRecord(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): Promise<org_dcm4che3_data_Attributes | null>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'java.lang.String[]'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    findNextSeriesRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): org_dcm4che3_data_Attributes | null;
     /**
      * @param var0 original type: 'boolean'
      * @param var1 original type: 'java.lang.String[]'
@@ -295,14 +295,6 @@ export declare class DicomDirReaderClass extends JavaClass {
      */
     static inUseSync(var0: org_dcm4che3_data_Attributes | null): boolean;
     /**
-     * @return original return type: 'java.io.File'
-     */
-    getDescriptorFile(): Promise<java_io_File | null>;
-    /**
-     * @return original return type: 'java.io.File'
-     */
-    getDescriptorFileSync(): java_io_File | null;
-    /**
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     getFileMetaInformation(): Promise<org_dcm4che3_data_Attributes | null>;
@@ -310,6 +302,14 @@ export declare class DicomDirReaderClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     getFileMetaInformationSync(): org_dcm4che3_data_Attributes | null;
+    /**
+     * @return original return type: 'java.io.File'
+     */
+    getDescriptorFile(): Promise<java_io_File | null>;
+    /**
+     * @return original return type: 'java.io.File'
+     */
+    getDescriptorFileSync(): java_io_File | null;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'org.dcm4che3.data.Attributes'
@@ -343,22 +343,6 @@ export declare class DicomDirReaderClass extends JavaClass {
      */
     findNextInstanceRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: java_lang_Boolean | boolean, var2: (string | null)[] | null): org_dcm4che3_data_Attributes | null;
     /**
-     * @param var0 original type: 'boolean'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @param var2 original type: 'boolean'
-     * @param var3 original type: 'boolean'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    findRootDirectoryRecord(var0: java_lang_Boolean | boolean, var1: org_dcm4che3_data_Attributes | null, var2: java_lang_Boolean | boolean, var3: java_lang_Boolean | boolean): Promise<org_dcm4che3_data_Attributes | null>;
-    /**
-     * @param var0 original type: 'boolean'
-     * @param var1 original type: 'org.dcm4che3.data.Attributes'
-     * @param var2 original type: 'boolean'
-     * @param var3 original type: 'boolean'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    findRootDirectoryRecordSync(var0: java_lang_Boolean | boolean, var1: org_dcm4che3_data_Attributes | null, var2: java_lang_Boolean | boolean, var3: java_lang_Boolean | boolean): org_dcm4che3_data_Attributes | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'boolean'
      * @param var2 original type: 'boolean'
@@ -374,6 +358,22 @@ export declare class DicomDirReaderClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     findRootDirectoryRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: java_lang_Boolean | boolean, var2: java_lang_Boolean | boolean, var3: java_lang_Boolean | boolean): org_dcm4che3_data_Attributes | null;
+    /**
+     * @param var0 original type: 'boolean'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @param var2 original type: 'boolean'
+     * @param var3 original type: 'boolean'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    findRootDirectoryRecord(var0: java_lang_Boolean | boolean, var1: org_dcm4che3_data_Attributes | null, var2: java_lang_Boolean | boolean, var3: java_lang_Boolean | boolean): Promise<org_dcm4che3_data_Attributes | null>;
+    /**
+     * @param var0 original type: 'boolean'
+     * @param var1 original type: 'org.dcm4che3.data.Attributes'
+     * @param var2 original type: 'boolean'
+     * @param var3 original type: 'boolean'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    findRootDirectoryRecordSync(var0: java_lang_Boolean | boolean, var1: org_dcm4che3_data_Attributes | null, var2: java_lang_Boolean | boolean, var3: java_lang_Boolean | boolean): org_dcm4che3_data_Attributes | null;
     /**
      * @return original return type: 'void'
      */
@@ -392,6 +392,18 @@ export declare class DicomDirReaderClass extends JavaClass {
     knownInconsistenciesSync(): boolean;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'java.lang.String[]'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    findSeriesRecord(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): Promise<org_dcm4che3_data_Attributes | null>;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
+     * @param var1 original type: 'java.lang.String[]'
+     * @return original return type: 'org.dcm4che3.data.Attributes'
+     */
+    findSeriesRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): org_dcm4che3_data_Attributes | null;
+    /**
+     * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'org.dcm4che3.data.Attributes'
      * @param var2 original type: 'org.dcm4che3.media.RecordFactory'
      * @param var3 original type: 'boolean'
@@ -408,18 +420,6 @@ export declare class DicomDirReaderClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     findSeriesRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: org_dcm4che3_data_Attributes | null, var2: org_dcm4che3_media_RecordFactory | null, var3: java_lang_Boolean | boolean, var4: java_lang_Boolean | boolean): org_dcm4che3_data_Attributes | null;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'java.lang.String[]'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    findSeriesRecord(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): Promise<org_dcm4che3_data_Attributes | null>;
-    /**
-     * @param var0 original type: 'org.dcm4che3.data.Attributes'
-     * @param var1 original type: 'java.lang.String[]'
-     * @return original return type: 'org.dcm4che3.data.Attributes'
-     */
-    findSeriesRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): org_dcm4che3_data_Attributes | null;
     /**
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
@@ -543,19 +543,19 @@ export declare class DicomDirReaderClass extends JavaClass {
     /**
      * @return original return type: 'int'
      */
-    getOffsetOfLastRootDirectoryRecord(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    getOffsetOfLastRootDirectoryRecordSync(): number;
-    /**
-     * @return original return type: 'int'
-     */
     getOffsetOfFirstRootDirectoryRecord(): Promise<number>;
     /**
      * @return original return type: 'int'
      */
     getOffsetOfFirstRootDirectoryRecordSync(): number;
+    /**
+     * @return original return type: 'int'
+     */
+    getOffsetOfLastRootDirectoryRecord(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    getOffsetOfLastRootDirectoryRecordSync(): number;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
@@ -587,6 +587,14 @@ export declare class DicomDirReaderClass extends JavaClass {
      */
     readNextDirectoryRecordSync(var0: org_dcm4che3_data_Attributes | null): org_dcm4che3_data_Attributes | null;
     /**
+     * @return original return type: 'java.lang.String'
+     */
+    getTransferSyntaxUID(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getTransferSyntaxUIDSync(): string | null;
+    /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'org.dcm4che3.data.Attributes'
      * @param var2 original type: 'org.dcm4che3.media.RecordFactory'
@@ -616,14 +624,6 @@ export declare class DicomDirReaderClass extends JavaClass {
      * @return original return type: 'org.dcm4che3.data.Attributes'
      */
     findStudyRecordSync(var0: org_dcm4che3_data_Attributes | null, var1: (string | null)[] | null): org_dcm4che3_data_Attributes | null;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getTransferSyntaxUID(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    getTransferSyntaxUIDSync(): string | null;
     /**
      * @param var0 original type: 'java.io.File'
      */

@@ -40,16 +40,6 @@ export declare class CvTypeClass extends JavaClass {
     static makeTypeSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): number;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -68,6 +58,16 @@ export declare class CvTypeClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'int'
@@ -116,16 +116,6 @@ export declare class CvTypeClass extends JavaClass {
     notifySync(): void;
     /**
      * @param var0 original type: 'int'
-     * @return original return type: 'java.lang.String'
-     */
-    static typeToString(var0: java_lang_Integer | number): Promise<string | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'java.lang.String'
-     */
-    static typeToStringSync(var0: java_lang_Integer | number): string | null;
-    /**
-     * @param var0 original type: 'int'
      * @return original return type: 'int'
      */
     static CV_32SC(var0: java_lang_Integer | number): Promise<number>;
@@ -134,6 +124,16 @@ export declare class CvTypeClass extends JavaClass {
      * @return original return type: 'int'
      */
     static CV_32SCSync(var0: java_lang_Integer | number): number;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.lang.String'
+     */
+    static typeToString(var0: java_lang_Integer | number): Promise<string | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'java.lang.String'
+     */
+    static typeToStringSync(var0: java_lang_Integer | number): string | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'int'

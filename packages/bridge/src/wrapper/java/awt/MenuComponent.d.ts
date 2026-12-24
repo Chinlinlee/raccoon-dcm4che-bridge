@@ -41,16 +41,6 @@ export declare class MenuComponentClass extends JavaClass {
     getParentSync(): java_awt_MenuContainer | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -70,13 +60,15 @@ export declare class MenuComponentClass extends JavaClass {
      */
     waitSync(): void;
     /**
-     * @return original return type: 'java.lang.String'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    getName(): Promise<string | null>;
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
     /**
-     * @return original return type: 'java.lang.String'
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
      */
-    getNameSync(): string | null;
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.awt.AWTEvent'
      * @return original return type: 'void'
@@ -87,6 +79,14 @@ export declare class MenuComponentClass extends JavaClass {
      * @return original return type: 'void'
      */
     dispatchEventSync(var0: java_awt_AWTEvent | null): void;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getName(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    getNameSync(): string | null;
     /**
      * @return original return type: 'void'
      */

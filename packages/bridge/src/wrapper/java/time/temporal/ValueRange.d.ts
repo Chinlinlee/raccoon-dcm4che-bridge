@@ -19,16 +19,6 @@ export declare class ValueRangeClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -47,6 +37,16 @@ export declare class ValueRangeClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'void'
      */
@@ -198,6 +198,14 @@ export declare class ValueRangeClass extends JavaClass {
      */
     checkValidValueSync(var0: java_lang_Long | bigint | number, var1: java_time_temporal_TemporalField | JavaInterfaceProxy<java_time_temporal_TemporalFieldInterface> | null): number;
     /**
+     * @return original return type: 'boolean'
+     */
+    isFixed(): Promise<boolean>;
+    /**
+     * @return original return type: 'boolean'
+     */
+    isFixedSync(): boolean;
+    /**
      * @param var0 original type: 'long'
      * @return original return type: 'boolean'
      */
@@ -207,14 +215,6 @@ export declare class ValueRangeClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     isValidIntValueSync(var0: java_lang_Long | bigint | number): boolean;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isFixed(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isFixedSync(): boolean;
 }
 declare const ValueRange_base: typeof ValueRangeClass;
 /**

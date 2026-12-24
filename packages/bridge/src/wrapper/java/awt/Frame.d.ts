@@ -35,10 +35,10 @@ import { MenuBar as java_awt_MenuBar } from "./MenuBar";
 import { MouseMotionListener as java_awt_event_MouseMotionListener, MouseMotionListenerInterface as java_awt_event_MouseMotionListenerInterface } from "./event/MouseMotionListener";
 import { PopupMenu as java_awt_PopupMenu } from "./PopupMenu";
 import { KeyListener as java_awt_event_KeyListener, KeyListenerInterface as java_awt_event_KeyListenerInterface } from "./event/KeyListener";
-import { PrintStream as java_io_PrintStream } from "./../io/PrintStream";
 import { PrintWriter as java_io_PrintWriter } from "./../io/PrintWriter";
-import { DropTarget as java_awt_dnd_DropTarget } from "./dnd/DropTarget";
+import { PrintStream as java_io_PrintStream } from "./../io/PrintStream";
 import { PropertyChangeListener as java_beans_PropertyChangeListener, PropertyChangeListenerInterface as java_beans_PropertyChangeListenerInterface } from "./../beans/PropertyChangeListener";
+import { DropTarget as java_awt_dnd_DropTarget } from "./dnd/DropTarget";
 import { Shape as java_awt_Shape, ShapeInterface as java_awt_ShapeInterface } from "./Shape";
 import { MenuComponent as java_awt_MenuComponent } from "./MenuComponent";
 import { Image as java_awt_Image } from "./Image";
@@ -52,8 +52,8 @@ import { Locale as java_util_Locale } from "./../util/Locale";
 import { Float as java_lang_Float } from "./../lang/Float";
 import { List as java_util_List, ListInterface as java_util_ListInterface } from "./../util/List";
 import { Double as java_lang_Double } from "./../lang/Double";
-import { Byte as java_lang_Byte } from "./../lang/Byte";
 import { Long as java_lang_Long } from "./../lang/Long";
+import { Byte as java_lang_Byte } from "./../lang/Byte";
 import { Short as java_lang_Short } from "./../lang/Short";
 import { EventListener as java_util_EventListener } from "./../util/EventListener";
 import { Class as java_lang_Class } from "./../lang/Class";
@@ -92,6 +92,14 @@ export declare class FrameClass extends JavaClass {
      */
     requestFocusInWindowSync(var0: java_awt_event_FocusEvent$Cause | null): boolean;
     /**
+     * @return original return type: 'java.awt.Point'
+     */
+    getLocation(): Promise<java_awt_Point | null>;
+    /**
+     * @return original return type: 'java.awt.Point'
+     */
+    getLocationSync(): java_awt_Point | null;
+    /**
      * @param var0 original type: 'java.awt.Point'
      * @return original return type: 'java.awt.Point'
      */
@@ -101,14 +109,6 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'java.awt.Point'
      */
     getLocationSync(var0: java_awt_Point | null): java_awt_Point | null;
-    /**
-     * @return original return type: 'java.awt.Point'
-     */
-    getLocation(): Promise<java_awt_Point | null>;
-    /**
-     * @return original return type: 'java.awt.Point'
-     */
-    getLocationSync(): java_awt_Point | null;
     /**
      * @return original return type: 'java.awt.Frame[]'
      */
@@ -325,6 +325,16 @@ export declare class FrameClass extends JavaClass {
     toBackSync(): void;
     /**
      * @param var0 original type: 'int'
+     * @return original return type: 'void'
+     */
+    createBufferStrategy(var0: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'int'
+     * @return original return type: 'void'
+     */
+    createBufferStrategySync(var0: java_lang_Integer | number): void;
+    /**
+     * @param var0 original type: 'int'
      * @param var1 original type: 'java.awt.BufferCapabilities'
      * @return original return type: 'void'
      */
@@ -335,16 +345,6 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'void'
      */
     createBufferStrategySync(var0: java_lang_Integer | number, var1: java_awt_BufferCapabilities | null): void;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'void'
-     */
-    createBufferStrategy(var0: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'int'
-     * @return original return type: 'void'
-     */
-    createBufferStrategySync(var0: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'java.awt.Point'
      * @return original return type: 'boolean'
@@ -812,6 +812,32 @@ export declare class FrameClass extends JavaClass {
      */
     addSync(var0: java_awt_Component | null, var1: BasicOrJavaType | null): void;
     /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.awt.Component'
+     * @return original return type: 'java.awt.Component'
+     */
+    add(var0: string | null, var1: java_awt_Component | null): Promise<java_awt_Component | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.awt.Component'
+     * @return original return type: 'java.awt.Component'
+     */
+    addSync(var0: string | null, var1: java_awt_Component | null): java_awt_Component | null;
+    /**
+     * @param var0 original type: 'java.awt.Component'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'int'
+     * @return original return type: 'void'
+     */
+    add(var0: java_awt_Component | null, var1: BasicOrJavaType | null, var2: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'java.awt.Component'
+     * @param var1 original type: 'java.lang.Object'
+     * @param var2 original type: 'int'
+     * @return original return type: 'void'
+     */
+    addSync(var0: java_awt_Component | null, var1: BasicOrJavaType | null, var2: java_lang_Integer | number): void;
+    /**
      * @param var0 original type: 'java.awt.Component'
      * @return original return type: 'java.awt.Component'
      */
@@ -833,32 +859,6 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'java.awt.Component'
      */
     addSync(var0: java_awt_Component | null, var1: java_lang_Integer | number): java_awt_Component | null;
-    /**
-     * @param var0 original type: 'java.awt.Component'
-     * @param var1 original type: 'java.lang.Object'
-     * @param var2 original type: 'int'
-     * @return original return type: 'void'
-     */
-    add(var0: java_awt_Component | null, var1: BasicOrJavaType | null, var2: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'java.awt.Component'
-     * @param var1 original type: 'java.lang.Object'
-     * @param var2 original type: 'int'
-     * @return original return type: 'void'
-     */
-    addSync(var0: java_awt_Component | null, var1: BasicOrJavaType | null, var2: java_lang_Integer | number): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.awt.Component'
-     * @return original return type: 'java.awt.Component'
-     */
-    add(var0: string | null, var1: java_awt_Component | null): Promise<java_awt_Component | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.awt.Component'
-     * @return original return type: 'java.awt.Component'
-     */
-    addSync(var0: string | null, var1: java_awt_Component | null): java_awt_Component | null;
     /**
      * @param var0 original type: 'java.awt.PopupMenu'
      * @return original return type: 'void'
@@ -916,18 +916,6 @@ export declare class FrameClass extends JavaClass {
      */
     isVisibleSync(): boolean;
     /**
-     * @param var0 original type: 'java.io.PrintStream'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    list(var0: java_io_PrintStream | null, var1: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'java.io.PrintStream'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    listSync(var0: java_io_PrintStream | null, var1: java_lang_Integer | number): void;
-    /**
      * @param var0 original type: 'java.io.PrintWriter'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
@@ -939,6 +927,18 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'void'
      */
     listSync(var0: java_io_PrintWriter | null, var1: java_lang_Integer | number): void;
+    /**
+     * @param var0 original type: 'java.io.PrintStream'
+     * @param var1 original type: 'int'
+     * @return original return type: 'void'
+     */
+    list(var0: java_io_PrintStream | null, var1: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'java.io.PrintStream'
+     * @param var1 original type: 'int'
+     * @return original return type: 'void'
+     */
+    listSync(var0: java_io_PrintStream | null, var1: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'java.io.PrintStream'
      * @return original return type: 'void'
@@ -968,26 +968,6 @@ export declare class FrameClass extends JavaClass {
      */
     listSync(var0: java_io_PrintWriter | null): void;
     /**
-     * @param var0 original type: 'java.awt.dnd.DropTarget'
-     * @return original return type: 'void'
-     */
-    setDropTarget(var0: java_awt_dnd_DropTarget | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.awt.dnd.DropTarget'
-     * @return original return type: 'void'
-     */
-    setDropTargetSync(var0: java_awt_dnd_DropTarget | null): void;
-    /**
-     * @param var0 original type: 'java.beans.PropertyChangeListener'
-     * @return original return type: 'void'
-     */
-    removePropertyChangeListener(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.beans.PropertyChangeListener'
-     * @return original return type: 'void'
-     */
-    removePropertyChangeListenerSync(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.beans.PropertyChangeListener'
      * @return original return type: 'void'
@@ -999,6 +979,26 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'void'
      */
     removePropertyChangeListenerSync(var0: string | null, var1: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
+    /**
+     * @param var0 original type: 'java.beans.PropertyChangeListener'
+     * @return original return type: 'void'
+     */
+    removePropertyChangeListener(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.beans.PropertyChangeListener'
+     * @return original return type: 'void'
+     */
+    removePropertyChangeListenerSync(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
+    /**
+     * @param var0 original type: 'java.awt.dnd.DropTarget'
+     * @return original return type: 'void'
+     */
+    setDropTarget(var0: java_awt_dnd_DropTarget | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.awt.dnd.DropTarget'
+     * @return original return type: 'void'
+     */
+    setDropTargetSync(var0: java_awt_dnd_DropTarget | null): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -1172,16 +1172,6 @@ export declare class FrameClass extends JavaClass {
      */
     removeSync(var0: java_lang_Integer | number): void;
     /**
-     * @param var0 original type: 'java.awt.event.MouseWheelListener'
-     * @return original return type: 'void'
-     */
-    addMouseWheelListener(var0: java_awt_event_MouseWheelListener | JavaInterfaceProxy<java_awt_event_MouseWheelListenerInterface> | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.awt.event.MouseWheelListener'
-     * @return original return type: 'void'
-     */
-    addMouseWheelListenerSync(var0: java_awt_event_MouseWheelListener | JavaInterfaceProxy<java_awt_event_MouseWheelListenerInterface> | null): void;
-    /**
      * @param var0 original type: 'java.awt.Image'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -1202,6 +1192,16 @@ export declare class FrameClass extends JavaClass {
      */
     imageUpdateSync(var0: java_awt_Image | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number, var5: java_lang_Integer | number): boolean;
     /**
+     * @param var0 original type: 'java.awt.event.MouseWheelListener'
+     * @return original return type: 'void'
+     */
+    addMouseWheelListener(var0: java_awt_event_MouseWheelListener | JavaInterfaceProxy<java_awt_event_MouseWheelListenerInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.awt.event.MouseWheelListener'
+     * @return original return type: 'void'
+     */
+    addMouseWheelListenerSync(var0: java_awt_event_MouseWheelListener | JavaInterfaceProxy<java_awt_event_MouseWheelListenerInterface> | null): void;
+    /**
      * @return original return type: 'java.awt.LayoutManager'
      */
     getLayout(): Promise<java_awt_LayoutManager | null>;
@@ -1209,18 +1209,6 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'java.awt.LayoutManager'
      */
     getLayoutSync(): java_awt_LayoutManager | null;
-    /**
-     * @param var0 original type: 'java.awt.Image'
-     * @param var1 original type: 'java.awt.image.ImageObserver'
-     * @return original return type: 'int'
-     */
-    checkImage(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): Promise<number>;
-    /**
-     * @param var0 original type: 'java.awt.Image'
-     * @param var1 original type: 'java.awt.image.ImageObserver'
-     * @return original return type: 'int'
-     */
-    checkImageSync(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): number;
     /**
      * @param var0 original type: 'java.awt.Image'
      * @param var1 original type: 'int'
@@ -1237,6 +1225,18 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'int'
      */
     checkImageSync(var0: java_awt_Image | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): number;
+    /**
+     * @param var0 original type: 'java.awt.Image'
+     * @param var1 original type: 'java.awt.image.ImageObserver'
+     * @return original return type: 'int'
+     */
+    checkImage(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): Promise<number>;
+    /**
+     * @param var0 original type: 'java.awt.Image'
+     * @param var1 original type: 'java.awt.image.ImageObserver'
+     * @return original return type: 'int'
+     */
+    checkImageSync(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): number;
     /**
      * @return original return type: 'java.awt.event.ContainerListener[]'
      */
@@ -1272,16 +1272,6 @@ export declare class FrameClass extends JavaClass {
      */
     getComponentListenersSync(): (java_awt_event_ComponentListener | null)[] | null;
     /**
-     * @param var0 original type: 'java.beans.PropertyChangeListener'
-     * @return original return type: 'void'
-     */
-    addPropertyChangeListener(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.beans.PropertyChangeListener'
-     * @return original return type: 'void'
-     */
-    addPropertyChangeListenerSync(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.beans.PropertyChangeListener'
      * @return original return type: 'void'
@@ -1293,6 +1283,16 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'void'
      */
     addPropertyChangeListenerSync(var0: string | null, var1: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
+    /**
+     * @param var0 original type: 'java.beans.PropertyChangeListener'
+     * @return original return type: 'void'
+     */
+    addPropertyChangeListener(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.beans.PropertyChangeListener'
+     * @return original return type: 'void'
+     */
+    addPropertyChangeListenerSync(var0: java_beans_PropertyChangeListener | JavaInterfaceProxy<java_beans_PropertyChangeListenerInterface> | null): void;
     /**
      * @return original return type: 'boolean'
      */
@@ -1326,6 +1326,16 @@ export declare class FrameClass extends JavaClass {
      */
     getCursorSync(): java_awt_Cursor | null;
     /**
+     * @param var0 original type: 'java.awt.image.ImageProducer'
+     * @return original return type: 'java.awt.Image'
+     */
+    createImage(var0: java_awt_image_ImageProducer | JavaInterfaceProxy<java_awt_image_ImageProducerInterface> | null): Promise<java_awt_Image | null>;
+    /**
+     * @param var0 original type: 'java.awt.image.ImageProducer'
+     * @return original return type: 'java.awt.Image'
+     */
+    createImageSync(var0: java_awt_image_ImageProducer | JavaInterfaceProxy<java_awt_image_ImageProducerInterface> | null): java_awt_Image | null;
+    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'java.awt.Image'
@@ -1337,16 +1347,6 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'java.awt.Image'
      */
     createImageSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_awt_Image | null;
-    /**
-     * @param var0 original type: 'java.awt.image.ImageProducer'
-     * @return original return type: 'java.awt.Image'
-     */
-    createImage(var0: java_awt_image_ImageProducer | JavaInterfaceProxy<java_awt_image_ImageProducerInterface> | null): Promise<java_awt_Image | null>;
-    /**
-     * @param var0 original type: 'java.awt.image.ImageProducer'
-     * @return original return type: 'java.awt.Image'
-     */
-    createImageSync(var0: java_awt_image_ImageProducer | JavaInterfaceProxy<java_awt_image_ImageProducerInterface> | null): java_awt_Image | null;
     /**
      * @param var0 original type: 'int'
      * @return original return type: 'boolean'
@@ -1466,28 +1466,6 @@ export declare class FrameClass extends JavaClass {
      */
     isAutoRequestFocusSync(): boolean;
     /**
-     * @param var0 original type: 'java.awt.Dimension'
-     * @return original return type: 'void'
-     */
-    resize(var0: java_awt_Dimension | null): Promise<void>;
-    /**
-     * @param var0 original type: 'java.awt.Dimension'
-     * @return original return type: 'void'
-     */
-    resizeSync(var0: java_awt_Dimension | null): void;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    resize(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<void>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @return original return type: 'void'
-     */
-    resizeSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): void;
-    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'java.awt.image.VolatileImage'
@@ -1513,6 +1491,28 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'java.awt.image.VolatileImage'
      */
     createVolatileImageSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_awt_ImageCapabilities | null): java_awt_image_VolatileImage | null;
+    /**
+     * @param var0 original type: 'java.awt.Dimension'
+     * @return original return type: 'void'
+     */
+    resize(var0: java_awt_Dimension | null): Promise<void>;
+    /**
+     * @param var0 original type: 'java.awt.Dimension'
+     * @return original return type: 'void'
+     */
+    resizeSync(var0: java_awt_Dimension | null): void;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'void'
+     */
+    resize(var0: java_lang_Integer | number, var1: java_lang_Integer | number): Promise<void>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @return original return type: 'void'
+     */
+    resizeSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'java.awt.Event'
      * @param var1 original type: 'java.lang.Object'
@@ -1588,14 +1588,6 @@ export declare class FrameClass extends JavaClass {
      */
     getHierarchyBoundsListenersSync(): (java_awt_event_HierarchyBoundsListener | null)[] | null;
     /**
-     * @return original return type: 'java.awt.Rectangle'
-     */
-    getBounds(): Promise<java_awt_Rectangle | null>;
-    /**
-     * @return original return type: 'java.awt.Rectangle'
-     */
-    getBoundsSync(): java_awt_Rectangle | null;
-    /**
      * @param var0 original type: 'java.awt.Rectangle'
      * @return original return type: 'java.awt.Rectangle'
      */
@@ -1605,6 +1597,14 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'java.awt.Rectangle'
      */
     getBoundsSync(var0: java_awt_Rectangle | null): java_awt_Rectangle | null;
+    /**
+     * @return original return type: 'java.awt.Rectangle'
+     */
+    getBounds(): Promise<java_awt_Rectangle | null>;
+    /**
+     * @return original return type: 'java.awt.Rectangle'
+     */
+    getBoundsSync(): java_awt_Rectangle | null;
     /**
      * @param var0 original type: 'java.awt.Dimension'
      * @return original return type: 'void'
@@ -1697,20 +1697,6 @@ export declare class FrameClass extends JavaClass {
     setComponentZOrderSync(var0: java_awt_Component | null, var1: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'float'
-     * @param var2 original type: 'float'
-     * @return original return type: 'void'
-     */
-    firePropertyChange(var0: string | null, var1: java_lang_Float | number, var2: java_lang_Float | number): Promise<void>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'float'
-     * @param var2 original type: 'float'
-     * @return original return type: 'void'
-     */
-    firePropertyChangeSync(var0: string | null, var1: java_lang_Float | number, var2: java_lang_Float | number): void;
-    /**
-     * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'double'
      * @param var2 original type: 'double'
      * @return original return type: 'void'
@@ -1725,18 +1711,18 @@ export declare class FrameClass extends JavaClass {
     firePropertyChangeSync(var0: string | null, var1: java_lang_Double | number, var2: java_lang_Double | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'byte'
-     * @param var2 original type: 'byte'
+     * @param var1 original type: 'float'
+     * @param var2 original type: 'float'
      * @return original return type: 'void'
      */
-    firePropertyChange(var0: string | null, var1: java_lang_Byte | number, var2: java_lang_Byte | number): Promise<void>;
+    firePropertyChange(var0: string | null, var1: java_lang_Float | number, var2: java_lang_Float | number): Promise<void>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'byte'
-     * @param var2 original type: 'byte'
+     * @param var1 original type: 'float'
+     * @param var2 original type: 'float'
      * @return original return type: 'void'
      */
-    firePropertyChangeSync(var0: string | null, var1: java_lang_Byte | number, var2: java_lang_Byte | number): void;
+    firePropertyChangeSync(var0: string | null, var1: java_lang_Float | number, var2: java_lang_Float | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'long'
@@ -1753,18 +1739,18 @@ export declare class FrameClass extends JavaClass {
     firePropertyChangeSync(var0: string | null, var1: java_lang_Long | bigint | number, var2: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'short'
-     * @param var2 original type: 'short'
+     * @param var1 original type: 'byte'
+     * @param var2 original type: 'byte'
      * @return original return type: 'void'
      */
-    firePropertyChange(var0: string | null, var1: java_lang_Short | number, var2: java_lang_Short | number): Promise<void>;
+    firePropertyChange(var0: string | null, var1: java_lang_Byte | number, var2: java_lang_Byte | number): Promise<void>;
     /**
      * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'short'
-     * @param var2 original type: 'short'
+     * @param var1 original type: 'byte'
+     * @param var2 original type: 'byte'
      * @return original return type: 'void'
      */
-    firePropertyChangeSync(var0: string | null, var1: java_lang_Short | number, var2: java_lang_Short | number): void;
+    firePropertyChangeSync(var0: string | null, var1: java_lang_Byte | number, var2: java_lang_Byte | number): void;
     /**
      * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'char'
@@ -1779,6 +1765,20 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'void'
      */
     firePropertyChangeSync(var0: string | null, var1: string | null, var2: string | null): void;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'short'
+     * @param var2 original type: 'short'
+     * @return original return type: 'void'
+     */
+    firePropertyChange(var0: string | null, var1: java_lang_Short | number, var2: java_lang_Short | number): Promise<void>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'short'
+     * @param var2 original type: 'short'
+     * @return original return type: 'void'
+     */
+    firePropertyChangeSync(var0: string | null, var1: java_lang_Short | number, var2: java_lang_Short | number): void;
     /**
      * @param var0 original type: 'java.awt.event.MouseMotionListener'
      * @return original return type: 'void'
@@ -1834,6 +1834,16 @@ export declare class FrameClass extends JavaClass {
      */
     isBackgroundSetSync(): boolean;
     /**
+     * @param var0 original type: 'java.awt.Point'
+     * @return original return type: 'java.awt.Component'
+     */
+    findComponentAt(var0: java_awt_Point | null): Promise<java_awt_Component | null>;
+    /**
+     * @param var0 original type: 'java.awt.Point'
+     * @return original return type: 'java.awt.Component'
+     */
+    findComponentAtSync(var0: java_awt_Point | null): java_awt_Component | null;
+    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @return original return type: 'java.awt.Component'
@@ -1845,16 +1855,6 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'java.awt.Component'
      */
     findComponentAtSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number): java_awt_Component | null;
-    /**
-     * @param var0 original type: 'java.awt.Point'
-     * @return original return type: 'java.awt.Component'
-     */
-    findComponentAt(var0: java_awt_Point | null): Promise<java_awt_Component | null>;
-    /**
-     * @param var0 original type: 'java.awt.Point'
-     * @return original return type: 'java.awt.Component'
-     */
-    findComponentAtSync(var0: java_awt_Point | null): java_awt_Component | null;
     /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'void'
@@ -1917,22 +1917,14 @@ export declare class FrameClass extends JavaClass {
     repaintSync(): void;
     /**
      * @param var0 original type: 'long'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
      * @return original return type: 'void'
      */
-    repaint(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number): Promise<void>;
+    repaint(var0: java_lang_Long | bigint | number): Promise<void>;
     /**
      * @param var0 original type: 'long'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @param var3 original type: 'int'
-     * @param var4 original type: 'int'
      * @return original return type: 'void'
      */
-    repaintSync(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
+    repaintSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
@@ -1951,14 +1943,22 @@ export declare class FrameClass extends JavaClass {
     repaintSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): void;
     /**
      * @param var0 original type: 'long'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
      * @return original return type: 'void'
      */
-    repaint(var0: java_lang_Long | bigint | number): Promise<void>;
+    repaint(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number): Promise<void>;
     /**
      * @param var0 original type: 'long'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @param var3 original type: 'int'
+     * @param var4 original type: 'int'
      * @return original return type: 'void'
      */
-    repaintSync(var0: java_lang_Long | bigint | number): void;
+    repaintSync(var0: java_lang_Long | bigint | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number, var4: java_lang_Integer | number): void;
     /**
      * @return original return type: 'java.awt.event.MouseMotionListener[]'
      */
@@ -2015,16 +2015,6 @@ export declare class FrameClass extends JavaClass {
     getListenersSync(var0: java_lang_Class | null): (java_util_EventListener | null)[] | null;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -2043,6 +2033,16 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'java.awt.Dimension'
      */
@@ -2180,14 +2180,6 @@ export declare class FrameClass extends JavaClass {
      */
     isDoubleBufferedSync(): boolean;
     /**
-     * @return original return type: 'java.awt.image.ColorModel'
-     */
-    getColorModel(): Promise<java_awt_image_ColorModel | null>;
-    /**
-     * @return original return type: 'java.awt.image.ColorModel'
-     */
-    getColorModelSync(): java_awt_image_ColorModel | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.beans.PropertyChangeListener[]'
      */
@@ -2205,6 +2197,14 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'java.beans.PropertyChangeListener[]'
      */
     getPropertyChangeListenersSync(): (java_beans_PropertyChangeListener | null)[] | null;
+    /**
+     * @return original return type: 'java.awt.image.ColorModel'
+     */
+    getColorModel(): Promise<java_awt_image_ColorModel | null>;
+    /**
+     * @return original return type: 'java.awt.image.ColorModel'
+     */
+    getColorModelSync(): java_awt_image_ColorModel | null;
     /**
      * @return original return type: 'boolean'
      */
@@ -2273,18 +2273,6 @@ export declare class FrameClass extends JavaClass {
     disableSync(): void;
     /**
      * @param var0 original type: 'java.awt.Image'
-     * @param var1 original type: 'java.awt.image.ImageObserver'
-     * @return original return type: 'boolean'
-     */
-    prepareImage(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): Promise<boolean>;
-    /**
-     * @param var0 original type: 'java.awt.Image'
-     * @param var1 original type: 'java.awt.image.ImageObserver'
-     * @return original return type: 'boolean'
-     */
-    prepareImageSync(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): boolean;
-    /**
-     * @param var0 original type: 'java.awt.Image'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
      * @param var3 original type: 'java.awt.image.ImageObserver'
@@ -2299,6 +2287,18 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     prepareImageSync(var0: java_awt_Image | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): boolean;
+    /**
+     * @param var0 original type: 'java.awt.Image'
+     * @param var1 original type: 'java.awt.image.ImageObserver'
+     * @return original return type: 'boolean'
+     */
+    prepareImage(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'java.awt.Image'
+     * @param var1 original type: 'java.awt.image.ImageObserver'
+     * @return original return type: 'boolean'
+     */
+    prepareImageSync(var0: java_awt_Image | null, var1: java_awt_image_ImageObserver | JavaInterfaceProxy<java_awt_image_ImageObserverInterface> | null): boolean;
     /**
      * @param var0 original type: 'java.lang.Object'
      * @return original return type: 'boolean'
@@ -2596,14 +2596,6 @@ export declare class FrameClass extends JavaClass {
      */
     getComponentSync(var0: java_lang_Integer | number): java_awt_Component | null;
     /**
-     * @return original return type: 'java.awt.GraphicsConfiguration'
-     */
-    getGraphicsConfiguration(): Promise<java_awt_GraphicsConfiguration | null>;
-    /**
-     * @return original return type: 'java.awt.GraphicsConfiguration'
-     */
-    getGraphicsConfigurationSync(): java_awt_GraphicsConfiguration | null;
-    /**
      * @return original return type: 'boolean'
      */
     isDisplayable(): Promise<boolean>;
@@ -2611,6 +2603,14 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'boolean'
      */
     isDisplayableSync(): boolean;
+    /**
+     * @return original return type: 'java.awt.GraphicsConfiguration'
+     */
+    getGraphicsConfiguration(): Promise<java_awt_GraphicsConfiguration | null>;
+    /**
+     * @return original return type: 'java.awt.GraphicsConfiguration'
+     */
+    getGraphicsConfigurationSync(): java_awt_GraphicsConfiguration | null;
     /**
      * @param var0 original type: 'java.util.Locale'
      * @return original return type: 'void'
@@ -2632,6 +2632,14 @@ export declare class FrameClass extends JavaClass {
      */
     removeComponentListenerSync(var0: java_awt_event_ComponentListener | JavaInterfaceProxy<java_awt_event_ComponentListenerInterface> | null): void;
     /**
+     * @return original return type: 'void'
+     */
+    requestFocus(): Promise<void>;
+    /**
+     * @return original return type: 'void'
+     */
+    requestFocusSync(): void;
+    /**
      * @param var0 original type: 'java.awt.event.FocusEvent$Cause'
      * @return original return type: 'void'
      */
@@ -2641,14 +2649,6 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'void'
      */
     requestFocusSync(var0: java_awt_event_FocusEvent$Cause | null): void;
-    /**
-     * @return original return type: 'void'
-     */
-    requestFocus(): Promise<void>;
-    /**
-     * @return original return type: 'void'
-     */
-    requestFocusSync(): void;
     /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
@@ -2992,13 +2992,13 @@ export declare class FrameClass extends JavaClass {
      */
     isFocusOwnerSync(): boolean;
     /**
-     * @return original return type: 'java.awt.Dimension'
+     * @return original return type: 'int'
      */
-    getSize(): Promise<java_awt_Dimension | null>;
+    getX(): Promise<number>;
     /**
-     * @return original return type: 'java.awt.Dimension'
+     * @return original return type: 'int'
      */
-    getSizeSync(): java_awt_Dimension | null;
+    getXSync(): number;
     /**
      * @param var0 original type: 'java.awt.Dimension'
      * @return original return type: 'java.awt.Dimension'
@@ -3010,13 +3010,13 @@ export declare class FrameClass extends JavaClass {
      */
     getSizeSync(var0: java_awt_Dimension | null): java_awt_Dimension | null;
     /**
-     * @return original return type: 'int'
+     * @return original return type: 'java.awt.Dimension'
      */
-    getX(): Promise<number>;
+    getSize(): Promise<java_awt_Dimension | null>;
     /**
-     * @return original return type: 'int'
+     * @return original return type: 'java.awt.Dimension'
      */
-    getXSync(): number;
+    getSizeSync(): java_awt_Dimension | null;
     /**
      * @return original return type: 'int'
      */
@@ -3025,6 +3025,14 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'int'
      */
     getStateSync(): number;
+    /**
+     * @return original return type: 'int'
+     */
+    getY(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    getYSync(): number;
     /**
      * @param var0 original type: 'java.awt.event.HierarchyBoundsListener'
      * @return original return type: 'void'
@@ -3035,14 +3043,6 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'void'
      */
     removeHierarchyBoundsListenerSync(var0: java_awt_event_HierarchyBoundsListener | JavaInterfaceProxy<java_awt_event_HierarchyBoundsListenerInterface> | null): void;
-    /**
-     * @return original return type: 'int'
-     */
-    getY(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    getYSync(): number;
     /**
      * @param var0 original type: 'boolean'
      * @return original return type: 'void'
@@ -3225,22 +3225,6 @@ export declare class FrameClass extends JavaClass {
      * Original type: 'int'
      */
     static readonly MOVE_CURSOR: java_lang_Integer | number;
-    constructor();
-    /**
-     * @return original return type: 'java.awt.Frame'
-     */
-    static newInstanceAsync(): Promise<Frame>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.awt.GraphicsConfiguration'
-     */
-    constructor(var0: string | null, var1: java_awt_GraphicsConfiguration | null);
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @param var1 original type: 'java.awt.GraphicsConfiguration'
-     * @return original return type: 'java.awt.Frame'
-     */
-    static newInstanceAsync(var0: string | null, var1: java_awt_GraphicsConfiguration | null): Promise<Frame>;
     /**
      * @param var0 original type: 'java.awt.GraphicsConfiguration'
      */
@@ -3259,6 +3243,22 @@ export declare class FrameClass extends JavaClass {
      * @return original return type: 'java.awt.Frame'
      */
     static newInstanceAsync(var0: string | null): Promise<Frame>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.awt.GraphicsConfiguration'
+     */
+    constructor(var0: string | null, var1: java_awt_GraphicsConfiguration | null);
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @param var1 original type: 'java.awt.GraphicsConfiguration'
+     * @return original return type: 'java.awt.Frame'
+     */
+    static newInstanceAsync(var0: string | null, var1: java_awt_GraphicsConfiguration | null): Promise<Frame>;
+    constructor();
+    /**
+     * @return original return type: 'java.awt.Frame'
+     */
+    static newInstanceAsync(): Promise<Frame>;
 }
 declare const Frame_base: typeof FrameClass;
 /**

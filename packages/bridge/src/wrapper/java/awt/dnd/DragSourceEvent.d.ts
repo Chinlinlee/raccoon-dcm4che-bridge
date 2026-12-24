@@ -19,14 +19,6 @@ export declare class DragSourceEventClass extends JavaClass {
      */
     getClassSync(): java_lang_Class;
     /**
-     * @return original return type: 'java.awt.Point'
-     */
-    getLocation(): Promise<java_awt_Point | null>;
-    /**
-     * @return original return type: 'java.awt.Point'
-     */
-    getLocationSync(): java_awt_Point | null;
-    /**
      * @return original return type: 'int'
      */
     getX(): Promise<number>;
@@ -35,15 +27,13 @@ export declare class DragSourceEventClass extends JavaClass {
      */
     getXSync(): number;
     /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
+     * @return original return type: 'java.awt.Point'
      */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    getLocation(): Promise<java_awt_Point | null>;
     /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
+     * @return original return type: 'java.awt.Point'
      */
-    waitSync(var0: java_lang_Long | bigint | number): void;
+    getLocationSync(): java_awt_Point | null;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -64,6 +54,16 @@ export declare class DragSourceEventClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'int'
      */

@@ -13,6 +13,16 @@ import { StringBuilder as java_lang_StringBuilder } from "./../../../java/lang/S
 export declare class UIDUtilsClass extends JavaClass {
     /**
      * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    static remapUID(var0: string | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'java.lang.String'
+     * @return original return type: 'java.lang.String'
+     */
+    static remapUIDSync(var0: string | null): string | null;
+    /**
+     * @param var0 original type: 'java.lang.String'
      * @param var1 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
      */
@@ -24,16 +34,6 @@ export declare class UIDUtilsClass extends JavaClass {
      */
     static remapUIDSync(var0: string | null, var1: string | null): string | null;
     /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    static remapUID(var0: string | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'java.lang.String'
-     * @return original return type: 'java.lang.String'
-     */
-    static remapUIDSync(var0: string | null): string | null;
-    /**
      * @return original return type: 'java.lang.Class'
      */
     getClass(): Promise<java_lang_Class>;
@@ -41,16 +41,6 @@ export declare class UIDUtilsClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -71,6 +61,16 @@ export declare class UIDUtilsClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'org.dcm4che3.data.Attributes'
      * @param var1 original type: 'java.util.Map'
@@ -99,6 +99,16 @@ export declare class UIDUtilsClass extends JavaClass {
     static remapUIDsSync(var0: org_dcm4che3_data_Attributes | null, var1: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null, var2: org_dcm4che3_data_Attributes | null): number;
     /**
      * @param var0 original type: 'byte[]'
+     * @return original return type: 'java.lang.String'
+     */
+    static createNameBasedUID(var0: Buffer | null): Promise<string | null>;
+    /**
+     * @param var0 original type: 'byte[]'
+     * @return original return type: 'java.lang.String'
+     */
+    static createNameBasedUIDSync(var0: Buffer | null): string | null;
+    /**
+     * @param var0 original type: 'byte[]'
      * @param var1 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
      */
@@ -109,16 +119,6 @@ export declare class UIDUtilsClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     static createNameBasedUIDSync(var0: Buffer | null, var1: string | null): string | null;
-    /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'java.lang.String'
-     */
-    static createNameBasedUID(var0: Buffer | null): Promise<string | null>;
-    /**
-     * @param var0 original type: 'byte[]'
-     * @return original return type: 'java.lang.String'
-     */
-    static createNameBasedUIDSync(var0: Buffer | null): string | null;
     /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'boolean'
@@ -226,14 +226,6 @@ export declare class UIDUtilsClass extends JavaClass {
      */
     static createUIDIfNullSync(var0: string | null, var1: string | null): string | null;
     /**
-     * @return original return type: 'java.lang.String'
-     */
-    static createUID(): Promise<string | null>;
-    /**
-     * @return original return type: 'java.lang.String'
-     */
-    static createUIDSync(): string | null;
-    /**
      * @param var0 original type: 'java.lang.String'
      * @return original return type: 'java.lang.String'
      */
@@ -243,6 +235,14 @@ export declare class UIDUtilsClass extends JavaClass {
      * @return original return type: 'java.lang.String'
      */
     static createUIDSync(var0: string | null): string | null;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    static createUID(): Promise<string | null>;
+    /**
+     * @return original return type: 'java.lang.String'
+     */
+    static createUIDSync(): string | null;
     constructor();
     /**
      * @return original return type: 'org.dcm4che3.util.UIDUtils'

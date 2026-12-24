@@ -3,8 +3,8 @@ import { Class as java_lang_Class } from "./../../../java/lang/Class";
 import { Long as java_lang_Long } from "./../../../java/lang/Long";
 import { Integer as java_lang_Integer } from "./../../../java/lang/Integer";
 import { WlPresentation as org_weasis_opencv_op_lut_WlPresentation, WlPresentationInterface as org_weasis_opencv_op_lut_WlPresentationInterface } from "./../../weasis/opencv/op/lut/WlPresentation";
-import { LutShape as org_weasis_opencv_op_lut_LutShape } from "./../../weasis/opencv/op/lut/LutShape";
 import { PrDicomObject as org_dcm4che3_img_data_PrDicomObject } from "./data/PrDicomObject";
+import { LutShape as org_weasis_opencv_op_lut_LutShape } from "./../../weasis/opencv/op/lut/LutShape";
 import { PresetWindowLevel as org_dcm4che3_img_lut_PresetWindowLevel } from "./lut/PresetWindowLevel";
 import { Core$MinMaxLocResult as org_opencv_core_Core$MinMaxLocResult } from "./../../opencv/core/Core$MinMaxLocResult";
 import { PlanarImage as org_weasis_opencv_data_PlanarImage, PlanarImageInterface as org_weasis_opencv_data_PlanarImageInterface } from "./../../weasis/opencv/data/PlanarImage";
@@ -32,16 +32,6 @@ export declare class DicomImageAdapterClass extends JavaClass {
     getClassSync(): java_lang_Class;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -60,6 +50,16 @@ export declare class DicomImageAdapterClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'org.weasis.opencv.op.lut.WlPresentation'
      * @return original return type: 'double'
@@ -115,16 +115,6 @@ export declare class DicomImageAdapterClass extends JavaClass {
      */
     hashCodeSync(): number;
     /**
-     * @param var0 original type: 'org.weasis.opencv.op.lut.WlPresentation'
-     * @return original return type: 'org.weasis.opencv.op.lut.LutShape'
-     */
-    getDefaultShape(var0: org_weasis_opencv_op_lut_WlPresentation | JavaInterfaceProxy<org_weasis_opencv_op_lut_WlPresentationInterface> | null): Promise<org_weasis_opencv_op_lut_LutShape | null>;
-    /**
-     * @param var0 original type: 'org.weasis.opencv.op.lut.WlPresentation'
-     * @return original return type: 'org.weasis.opencv.op.lut.LutShape'
-     */
-    getDefaultShapeSync(var0: org_weasis_opencv_op_lut_WlPresentation | JavaInterfaceProxy<org_weasis_opencv_op_lut_WlPresentationInterface> | null): org_weasis_opencv_op_lut_LutShape | null;
-    /**
      * @param var0 original type: 'org.dcm4che3.img.data.PrDicomObject'
      * @return original return type: 'double'
      */
@@ -136,14 +126,14 @@ export declare class DicomImageAdapterClass extends JavaClass {
     getRescaleInterceptSync(var0: org_dcm4che3_img_data_PrDicomObject | null): number;
     /**
      * @param var0 original type: 'org.weasis.opencv.op.lut.WlPresentation'
-     * @return original return type: 'boolean'
+     * @return original return type: 'org.weasis.opencv.op.lut.LutShape'
      */
-    isModalityLutOutSigned(var0: org_weasis_opencv_op_lut_WlPresentation | JavaInterfaceProxy<org_weasis_opencv_op_lut_WlPresentationInterface> | null): Promise<boolean>;
+    getDefaultShape(var0: org_weasis_opencv_op_lut_WlPresentation | JavaInterfaceProxy<org_weasis_opencv_op_lut_WlPresentationInterface> | null): Promise<org_weasis_opencv_op_lut_LutShape | null>;
     /**
      * @param var0 original type: 'org.weasis.opencv.op.lut.WlPresentation'
-     * @return original return type: 'boolean'
+     * @return original return type: 'org.weasis.opencv.op.lut.LutShape'
      */
-    isModalityLutOutSignedSync(var0: org_weasis_opencv_op_lut_WlPresentation | JavaInterfaceProxy<org_weasis_opencv_op_lut_WlPresentationInterface> | null): boolean;
+    getDefaultShapeSync(var0: org_weasis_opencv_op_lut_WlPresentation | JavaInterfaceProxy<org_weasis_opencv_op_lut_WlPresentationInterface> | null): org_weasis_opencv_op_lut_LutShape | null;
     /**
      * @param var0 original type: 'org.weasis.opencv.op.lut.WlPresentation'
      * @return original return type: 'int'
@@ -154,6 +144,16 @@ export declare class DicomImageAdapterClass extends JavaClass {
      * @return original return type: 'int'
      */
     getMaxAllocatedValueSync(var0: org_weasis_opencv_op_lut_WlPresentation | JavaInterfaceProxy<org_weasis_opencv_op_lut_WlPresentationInterface> | null): number;
+    /**
+     * @param var0 original type: 'org.weasis.opencv.op.lut.WlPresentation'
+     * @return original return type: 'boolean'
+     */
+    isModalityLutOutSigned(var0: org_weasis_opencv_op_lut_WlPresentation | JavaInterfaceProxy<org_weasis_opencv_op_lut_WlPresentationInterface> | null): Promise<boolean>;
+    /**
+     * @param var0 original type: 'org.weasis.opencv.op.lut.WlPresentation'
+     * @return original return type: 'boolean'
+     */
+    isModalityLutOutSignedSync(var0: org_weasis_opencv_op_lut_WlPresentation | JavaInterfaceProxy<org_weasis_opencv_op_lut_WlPresentationInterface> | null): boolean;
     /**
      * @return original return type: 'int'
      */

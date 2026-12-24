@@ -4,8 +4,8 @@ import { Era as java_time_chrono_Era, EraInterface as java_time_chrono_EraInterf
 import { Integer as java_lang_Integer } from "./../../lang/Integer";
 import { ChronoLocalDate as java_time_chrono_ChronoLocalDate } from "./ChronoLocalDate";
 import { TemporalAccessor as java_time_temporal_TemporalAccessor, TemporalAccessorInterface as java_time_temporal_TemporalAccessorInterface } from "./../temporal/TemporalAccessor";
-import { ChronoLocalDateTime as java_time_chrono_ChronoLocalDateTime } from "./ChronoLocalDateTime";
 import { LocalDateTime as java_time_LocalDateTime } from "./../LocalDateTime";
+import { ChronoLocalDateTime as java_time_chrono_ChronoLocalDateTime } from "./ChronoLocalDateTime";
 import { Class as java_lang_Class } from "./../../lang/Class";
 import { Long as java_lang_Long } from "./../../lang/Long";
 import { ValueRange as java_time_temporal_ValueRange } from "./../temporal/ValueRange";
@@ -14,12 +14,12 @@ import { Chronology as java_time_chrono_Chronology, ChronologyInterface as java_
 import { Clock as java_time_Clock } from "./../Clock";
 import { ZoneId as java_time_ZoneId } from "./../ZoneId";
 import { IsoEra as java_time_chrono_IsoEra } from "./IsoEra";
-import { ZonedDateTime as java_time_ZonedDateTime } from "./../ZonedDateTime";
 import { ChronoZonedDateTime as java_time_chrono_ChronoZonedDateTime } from "./ChronoZonedDateTime";
 import { Instant as java_time_Instant } from "./../Instant";
+import { ZonedDateTime as java_time_ZonedDateTime } from "./../ZonedDateTime";
 import { ZoneOffset as java_time_ZoneOffset } from "./../ZoneOffset";
-import { ChronoPeriod as java_time_chrono_ChronoPeriod } from "./ChronoPeriod";
 import { Period as java_time_Period } from "./../Period";
+import { ChronoPeriod as java_time_chrono_ChronoPeriod } from "./ChronoPeriod";
 import { Map as java_util_Map, MapInterface as java_util_MapInterface } from "./../../util/Map";
 import { ResolverStyle as java_time_format_ResolverStyle } from "./../format/ResolverStyle";
 import { List as java_util_List } from "./../../util/List";
@@ -64,6 +64,26 @@ export declare class IsoChronologyClass extends JavaClass {
      */
     dateSync(var0: java_time_chrono_Era | JavaInterfaceProxy<java_time_chrono_EraInterface> | null, var1: java_lang_Integer | number, var2: java_lang_Integer | number, var3: java_lang_Integer | number): java_time_chrono_ChronoLocalDate | null;
     /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    date(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_chrono_ChronoLocalDate | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.chrono.ChronoLocalDate'
+     */
+    dateSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoLocalDate | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.LocalDate'
+     */
+    date(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_LocalDate | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.LocalDate'
+     */
+    dateSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_LocalDate | null;
+    /**
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
@@ -93,24 +113,14 @@ export declare class IsoChronologyClass extends JavaClass {
     dateSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): java_time_chrono_ChronoLocalDate | null;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.LocalDate'
+     * @return original return type: 'java.time.LocalDateTime'
      */
-    date(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_LocalDate | null>;
+    localDateTime(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_LocalDateTime | null>;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.LocalDate'
+     * @return original return type: 'java.time.LocalDateTime'
      */
-    dateSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_LocalDate | null;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    date(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_chrono_ChronoLocalDate | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.chrono.ChronoLocalDate'
-     */
-    dateSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoLocalDate | null;
+    localDateTimeSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_LocalDateTime | null;
     /**
      * @param var0 original type: 'java.time.temporal.TemporalAccessor'
      * @return original return type: 'java.time.chrono.ChronoLocalDateTime'
@@ -122,24 +132,6 @@ export declare class IsoChronologyClass extends JavaClass {
      */
     localDateTimeSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoLocalDateTime | null;
     /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.LocalDateTime'
-     */
-    localDateTime(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_LocalDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.LocalDateTime'
-     */
-    localDateTimeSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_LocalDateTime | null;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isIsoBased(): Promise<boolean>;
-    /**
-     * @return original return type: 'boolean'
-     */
-    isIsoBasedSync(): boolean;
-    /**
      * @return original return type: 'java.lang.Class'
      */
     getClass(): Promise<java_lang_Class>;
@@ -147,16 +139,6 @@ export declare class IsoChronologyClass extends JavaClass {
      * @return original return type: 'java.lang.Class'
      */
     getClassSync(): java_lang_Class;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @param var0 original type: 'long'
      * @param var1 original type: 'int'
@@ -177,6 +159,16 @@ export declare class IsoChronologyClass extends JavaClass {
      * @return original return type: 'void'
      */
     waitSync(): void;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
     /**
      * @return original return type: 'void'
      */
@@ -261,16 +253,6 @@ export declare class IsoChronologyClass extends JavaClass {
     dateNowSync(): java_time_chrono_ChronoLocalDate | null;
     /**
      * @param var0 original type: 'java.time.ZoneId'
-     * @return original return type: 'java.time.LocalDate'
-     */
-    dateNow(var0: java_time_ZoneId | null): Promise<java_time_LocalDate | null>;
-    /**
-     * @param var0 original type: 'java.time.ZoneId'
-     * @return original return type: 'java.time.LocalDate'
-     */
-    dateNowSync(var0: java_time_ZoneId | null): java_time_LocalDate | null;
-    /**
-     * @param var0 original type: 'java.time.ZoneId'
      * @return original return type: 'java.time.chrono.ChronoLocalDate'
      */
     dateNow(var0: java_time_ZoneId | null): Promise<java_time_chrono_ChronoLocalDate | null>;
@@ -279,6 +261,16 @@ export declare class IsoChronologyClass extends JavaClass {
      * @return original return type: 'java.time.chrono.ChronoLocalDate'
      */
     dateNowSync(var0: java_time_ZoneId | null): java_time_chrono_ChronoLocalDate | null;
+    /**
+     * @param var0 original type: 'java.time.ZoneId'
+     * @return original return type: 'java.time.LocalDate'
+     */
+    dateNow(var0: java_time_ZoneId | null): Promise<java_time_LocalDate | null>;
+    /**
+     * @param var0 original type: 'java.time.ZoneId'
+     * @return original return type: 'java.time.LocalDate'
+     */
+    dateNowSync(var0: java_time_ZoneId | null): java_time_LocalDate | null;
     /**
      * @return original return type: 'void'
      */
@@ -320,26 +312,6 @@ export declare class IsoChronologyClass extends JavaClass {
      */
     prolepticYearSync(var0: java_time_chrono_Era | JavaInterfaceProxy<java_time_chrono_EraInterface> | null, var1: java_lang_Integer | number): number;
     /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    zonedDateTime(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_ZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.ZonedDateTime'
-     */
-    zonedDateTimeSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_ZonedDateTime | null;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    zonedDateTime(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
-    /**
-     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
-     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
-     */
-    zonedDateTimeSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
-    /**
      * @param var0 original type: 'java.time.Instant'
      * @param var1 original type: 'java.time.ZoneId'
      * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
@@ -363,6 +335,26 @@ export declare class IsoChronologyClass extends JavaClass {
      * @return original return type: 'java.time.ZonedDateTime'
      */
     zonedDateTimeSync(var0: java_time_Instant | null, var1: java_time_ZoneId | null): java_time_ZonedDateTime | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    zonedDateTime(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_ZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.ZonedDateTime'
+     */
+    zonedDateTimeSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_ZonedDateTime | null;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    zonedDateTime(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): Promise<java_time_chrono_ChronoZonedDateTime | null>;
+    /**
+     * @param var0 original type: 'java.time.temporal.TemporalAccessor'
+     * @return original return type: 'java.time.chrono.ChronoZonedDateTime'
+     */
+    zonedDateTimeSync(var0: java_time_temporal_TemporalAccessor | JavaInterfaceProxy<java_time_temporal_TemporalAccessorInterface> | null): java_time_chrono_ChronoZonedDateTime | null;
     /**
      * @return original return type: 'int'
      */
@@ -421,20 +413,6 @@ export declare class IsoChronologyClass extends JavaClass {
      * @param var0 original type: 'int'
      * @param var1 original type: 'int'
      * @param var2 original type: 'int'
-     * @return original return type: 'java.time.chrono.ChronoPeriod'
-     */
-    period(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<java_time_chrono_ChronoPeriod | null>;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
-     * @return original return type: 'java.time.chrono.ChronoPeriod'
-     */
-    periodSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): java_time_chrono_ChronoPeriod | null;
-    /**
-     * @param var0 original type: 'int'
-     * @param var1 original type: 'int'
-     * @param var2 original type: 'int'
      * @return original return type: 'java.time.Period'
      */
     period(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<java_time_Period | null>;
@@ -445,6 +423,20 @@ export declare class IsoChronologyClass extends JavaClass {
      * @return original return type: 'java.time.Period'
      */
     periodSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): java_time_Period | null;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @return original return type: 'java.time.chrono.ChronoPeriod'
+     */
+    period(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): Promise<java_time_chrono_ChronoPeriod | null>;
+    /**
+     * @param var0 original type: 'int'
+     * @param var1 original type: 'int'
+     * @param var2 original type: 'int'
+     * @return original return type: 'java.time.chrono.ChronoPeriod'
+     */
+    periodSync(var0: java_lang_Integer | number, var1: java_lang_Integer | number, var2: java_lang_Integer | number): java_time_chrono_ChronoPeriod | null;
     /**
      * @return original return type: 'java.lang.String'
      */
@@ -508,18 +500,6 @@ export declare class IsoChronologyClass extends JavaClass {
     /**
      * @param var0 original type: 'java.util.Map'
      * @param var1 original type: 'java.time.format.ResolverStyle'
-     * @return original return type: 'java.time.LocalDate'
-     */
-    resolveDate(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null, var1: java_time_format_ResolverStyle | null): Promise<java_time_LocalDate | null>;
-    /**
-     * @param var0 original type: 'java.util.Map'
-     * @param var1 original type: 'java.time.format.ResolverStyle'
-     * @return original return type: 'java.time.LocalDate'
-     */
-    resolveDateSync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null, var1: java_time_format_ResolverStyle | null): java_time_LocalDate | null;
-    /**
-     * @param var0 original type: 'java.util.Map'
-     * @param var1 original type: 'java.time.format.ResolverStyle'
      * @return original return type: 'java.time.chrono.ChronoLocalDate'
      */
     resolveDate(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null, var1: java_time_format_ResolverStyle | null): Promise<java_time_chrono_ChronoLocalDate | null>;
@@ -529,6 +509,18 @@ export declare class IsoChronologyClass extends JavaClass {
      * @return original return type: 'java.time.chrono.ChronoLocalDate'
      */
     resolveDateSync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null, var1: java_time_format_ResolverStyle | null): java_time_chrono_ChronoLocalDate | null;
+    /**
+     * @param var0 original type: 'java.util.Map'
+     * @param var1 original type: 'java.time.format.ResolverStyle'
+     * @return original return type: 'java.time.LocalDate'
+     */
+    resolveDate(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null, var1: java_time_format_ResolverStyle | null): Promise<java_time_LocalDate | null>;
+    /**
+     * @param var0 original type: 'java.util.Map'
+     * @param var1 original type: 'java.time.format.ResolverStyle'
+     * @return original return type: 'java.time.LocalDate'
+     */
+    resolveDateSync(var0: java_util_Map | JavaInterfaceProxy<java_util_MapInterface> | null, var1: java_time_format_ResolverStyle | null): java_time_LocalDate | null;
     /**
      * @param var0 original type: 'long'
      * @return original return type: 'boolean'

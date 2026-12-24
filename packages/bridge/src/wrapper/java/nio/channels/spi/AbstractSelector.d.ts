@@ -3,8 +3,8 @@ import { Class as java_lang_Class } from "./../../../lang/Class";
 import { Consumer as java_util_function_Consumer, ConsumerInterface as java_util_function_ConsumerInterface } from "./../../../util/function/Consumer";
 import { Long as java_lang_Long } from "./../../../lang/Long";
 import { Integer as java_lang_Integer } from "./../../../lang/Integer";
-import { Set as java_util_Set } from "./../../../util/Set";
 import { Selector as java_nio_channels_Selector } from "./../Selector";
+import { Set as java_util_Set } from "./../../../util/Set";
 import { SelectorProvider as java_nio_channels_spi_SelectorProvider } from "./SelectorProvider";
 /**
  * This class just defines types, you should import {@link AbstractSelector} instead of this.
@@ -40,16 +40,6 @@ export declare class AbstractSelectorClass extends JavaClass {
     selectNowSync(): number;
     /**
      * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    wait(var0: java_lang_Long | bigint | number): Promise<void>;
-    /**
-     * @param var0 original type: 'long'
-     * @return original return type: 'void'
-     */
-    waitSync(var0: java_lang_Long | bigint | number): void;
-    /**
-     * @param var0 original type: 'long'
      * @param var1 original type: 'int'
      * @return original return type: 'void'
      */
@@ -70,6 +60,24 @@ export declare class AbstractSelectorClass extends JavaClass {
     waitSync(): void;
     /**
      * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    wait(var0: java_lang_Long | bigint | number): Promise<void>;
+    /**
+     * @param var0 original type: 'long'
+     * @return original return type: 'void'
+     */
+    waitSync(var0: java_lang_Long | bigint | number): void;
+    /**
+     * @return original return type: 'int'
+     */
+    select(): Promise<number>;
+    /**
+     * @return original return type: 'int'
+     */
+    selectSync(): number;
+    /**
+     * @param var0 original type: 'long'
      * @return original return type: 'int'
      */
     select(var0: java_lang_Long | bigint | number): Promise<number>;
@@ -78,6 +86,16 @@ export declare class AbstractSelectorClass extends JavaClass {
      * @return original return type: 'int'
      */
     selectSync(var0: java_lang_Long | bigint | number): number;
+    /**
+     * @param var0 original type: 'java.util.function.Consumer'
+     * @return original return type: 'int'
+     */
+    select(var0: java_util_function_Consumer | JavaInterfaceProxy<java_util_function_ConsumerInterface> | null): Promise<number>;
+    /**
+     * @param var0 original type: 'java.util.function.Consumer'
+     * @return original return type: 'int'
+     */
+    selectSync(var0: java_util_function_Consumer | JavaInterfaceProxy<java_util_function_ConsumerInterface> | null): number;
     /**
      * @param var0 original type: 'java.util.function.Consumer'
      * @param var1 original type: 'long'
@@ -91,23 +109,13 @@ export declare class AbstractSelectorClass extends JavaClass {
      */
     selectSync(var0: java_util_function_Consumer | JavaInterfaceProxy<java_util_function_ConsumerInterface> | null, var1: java_lang_Long | bigint | number): number;
     /**
-     * @param var0 original type: 'java.util.function.Consumer'
-     * @return original return type: 'int'
+     * @return original return type: 'java.nio.channels.Selector'
      */
-    select(var0: java_util_function_Consumer | JavaInterfaceProxy<java_util_function_ConsumerInterface> | null): Promise<number>;
+    wakeup(): Promise<java_nio_channels_Selector | null>;
     /**
-     * @param var0 original type: 'java.util.function.Consumer'
-     * @return original return type: 'int'
+     * @return original return type: 'java.nio.channels.Selector'
      */
-    selectSync(var0: java_util_function_Consumer | JavaInterfaceProxy<java_util_function_ConsumerInterface> | null): number;
-    /**
-     * @return original return type: 'int'
-     */
-    select(): Promise<number>;
-    /**
-     * @return original return type: 'int'
-     */
-    selectSync(): number;
+    wakeupSync(): java_nio_channels_Selector | null;
     /**
      * @return original return type: 'java.util.Set'
      */
@@ -116,14 +124,6 @@ export declare class AbstractSelectorClass extends JavaClass {
      * @return original return type: 'java.util.Set'
      */
     keysSync(): java_util_Set | null;
-    /**
-     * @return original return type: 'java.nio.channels.Selector'
-     */
-    wakeup(): Promise<java_nio_channels_Selector | null>;
-    /**
-     * @return original return type: 'java.nio.channels.Selector'
-     */
-    wakeupSync(): java_nio_channels_Selector | null;
     /**
      * @return original return type: 'java.util.Set'
      */
