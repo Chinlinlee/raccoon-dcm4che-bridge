@@ -1,9 +1,15 @@
 {
   "name": "raccoon-dcm4che-bridge-native-darwin-arm64",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "OpenCV native library for raccoon-dcm4che-bridge on macOS arm64",
-  "os": ["darwin"],
-  "cpu": ["arm64"],
-  "files": ["libopencv_java.dylib"],
+  "os": [
+    "darwin"
+  ],
+  "cpu": [
+    "arm64"
+  ],
+  "files": [
+    "libopencv_java.dylib"
+  ],
   "license": "MIT"
 }
