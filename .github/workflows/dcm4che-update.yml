@@ -131,7 +131,7 @@ jobs:
           git checkout -B chore/dcm4che-auto-update
           git add dcm777/pom.xml dcm777-aggregator/pom.xml packages/bridge/src/javaNode packages/bridge/src/wrapper .changeset
           git commit -m "chore: update dcm4che $OLD_VERSION -> $NEW_VERSION"
-          git push --force-with-lease origin chore/dcm4che-auto-update
+          git push --force origin chore/dcm4che-auto-update
           gh pr create \
             --base main \
             --head chore/dcm4che-auto-update \
